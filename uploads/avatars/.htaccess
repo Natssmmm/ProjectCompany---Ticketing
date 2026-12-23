@@ -1,0 +1,5 @@
+# Profile pictures only: block any script from running here
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

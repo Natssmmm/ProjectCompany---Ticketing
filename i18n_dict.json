@@ -1,0 +1,5290 @@
+{
+  "IT Equipment Monitoring System": {
+    "tl": "Sistema sa Pagmomonitor ng IT Equipment",
+    "zh": "IT 设备监控系统",
+    "ko": "IT 장비 모니터링 시스템",
+    "th": "ระบบติดตามอุปกรณ์ IT",
+    "de": "IT-Equipment-Überwachungssystem"
+  },
+  "Admin-only access · Local-host deployment · Protected configuration": {
+    "tl": "Admin lang ang may access · Local-host deployment · Protektadong configuration",
+    "zh": "仅限管理员访问 · 本地主机部署 · 受保护的配置",
+    "ko": "관리자 전용 접근 · 로컬 호스트 배포 · 보호된 설정",
+    "th": "เข้าถึงได้เฉพาะผู้ดูแล · ติดตั้งบนโลคัลโฮสต์ · การตั้งค่าที่ป้องกันไว้",
+    "de": "Nur Administratorzugriff · Lokale Bereitstellung · Geschützte Konfiguration"
+  },
+  "Monitor, manage, and optimize every IT asset from a centralized platform.": {
+    "tl": "I-monitor, pamahalaan, at i-optimize ang bawat IT asset mula sa iisang platform.",
+    "zh": "通过集中式平台监控、管理和优化每一项 IT 资产。",
+    "ko": "중앙 플랫폼에서 모든 IT 자산을 모니터링, 관리, 최적화하세요.",
+    "th": "ติดตาม จัดการ และเพิ่มประสิทธิภาพทรัพย์สิน IT ทั้งหมดจากแพลตฟอร์มเดียว",
+    "de": "Überwachen, verwalten und optimieren Sie alle IT-Assets über eine zentrale Plattform."
+  },
+  "Dark mode": {
+    "tl": "Dark mode",
+    "zh": "深色模式",
+    "ko": "다크 모드",
+    "th": "โหมดมืด",
+    "de": "Dunkelmodus"
+  },
+  "Light mode": {
+    "tl": "Light mode",
+    "zh": "浅色模式",
+    "ko": "라이트 모드",
+    "th": "โหมดสว่าง",
+    "de": "Hellmodus"
+  },
+  "Dark": {
+    "tl": "Dark",
+    "zh": "深色",
+    "ko": "다크",
+    "th": "มืด",
+    "de": "Dunkel"
+  },
+  "Light": {
+    "tl": "Light",
+    "zh": "浅色",
+    "ko": "라이트",
+    "th": "สว่าง",
+    "de": "Hell"
+  },
+  "Logout": {
+    "tl": "Mag-logout",
+    "zh": "退出登录",
+    "ko": "로그아웃",
+    "th": "ออกจากระบบ",
+    "de": "Abmelden"
+  },
+  "Import CSV": {
+    "tl": "Mag-import ng CSV",
+    "zh": "导入 CSV",
+    "ko": "CSV 가져오기",
+    "th": "นำเข้า CSV",
+    "de": "CSV importieren"
+  },
+  "Export CSV": {
+    "tl": "Mag-export ng CSV",
+    "zh": "导出 CSV",
+    "ko": "CSV 내보내기",
+    "th": "ส่งออก CSV",
+    "de": "CSV exportieren"
+  },
+  "Import finished:": {
+    "tl": "Natapos ang import:",
+    "zh": "导入完成：",
+    "ko": "가져오기 완료:",
+    "th": "นำเข้าเสร็จสิ้น:",
+    "de": "Import abgeschlossen:"
+  },
+  "asset(s) added,": {
+    "tl": "asset ang naidagdag,",
+    "zh": "项资产已添加，",
+    "ko": "개 자산 추가됨,",
+    "th": "รายการทรัพย์สินถูกเพิ่ม,",
+    "de": "Asset(s) hinzugefügt,"
+  },
+  "skipped (empty or already existing Asset ID).": {
+    "tl": "nilaktawan (walang laman o may Asset ID na).",
+    "zh": "已跳过（空白或资产 ID 已存在）。",
+    "ko": "건너뜀 (비어 있거나 이미 존재하는 자산 ID).",
+    "th": "ข้าม (ว่างเปล่าหรือมี Asset ID อยู่แล้ว)",
+    "de": "übersprungen (leer oder Asset-ID bereits vorhanden)."
+  },
+  "The file could not be uploaded.": {
+    "tl": "Hindi na-upload ang file.",
+    "zh": "无法上传文件。",
+    "ko": "파일을 업로드할 수 없습니다.",
+    "th": "ไม่สามารถอัปโหลดไฟล์ได้",
+    "de": "Die Datei konnte nicht hochgeladen werden."
+  },
+  "Please choose a .csv file under 2 MB.": {
+    "tl": "Pumili ng .csv file na wala pang 2 MB.",
+    "zh": "请选择小于 2 MB 的 .csv 文件。",
+    "ko": "2MB 미만의 .csv 파일을 선택하세요.",
+    "th": "กรุณาเลือกไฟล์ .csv ที่มีขนาดไม่เกิน 2 MB",
+    "de": "Bitte wählen Sie eine .csv-Datei mit weniger als 2 MB."
+  },
+  "The file is empty.": {
+    "tl": "Walang laman ang file.",
+    "zh": "文件为空。",
+    "ko": "파일이 비어 있습니다.",
+    "th": "ไฟล์ว่างเปล่า",
+    "de": "Die Datei ist leer."
+  },
+  "The file needs an \"Asset ID\" column.": {
+    "tl": "Kailangan ng file ng \"Asset ID\" na column.",
+    "zh": "文件需要包含 \"Asset ID\" 列。",
+    "ko": "파일에 \"Asset ID\" 열이 있어야 합니다.",
+    "th": "ไฟล์ต้องมีคอลัมน์ \"Asset ID\"",
+    "de": "Die Datei benötigt eine Spalte „Asset ID“."
+  },
+  "Import failed.": {
+    "tl": "Nabigo ang import.",
+    "zh": "导入失败。",
+    "ko": "가져오기에 실패했습니다.",
+    "th": "การนำเข้าล้มเหลว",
+    "de": "Import fehlgeschlagen."
+  },
+  "Total Equipment": {
+    "tl": "Kabuuang Kagamitan",
+    "zh": "设备总数",
+    "ko": "전체 장비",
+    "th": "อุปกรณ์ทั้งหมด",
+    "de": "Gesamte Ausrüstung"
+  },
+  "All registered assets": {
+    "tl": "Lahat ng nakarehistrong asset",
+    "zh": "所有已登记资产",
+    "ko": "등록된 모든 자산",
+    "th": "ทรัพย์สินที่ลงทะเบียนทั้งหมด",
+    "de": "Alle erfassten Assets"
+  },
+  "Damaged Assets": {
+    "tl": "Mga Sirang Asset",
+    "zh": "损坏资产",
+    "ko": "손상된 자산",
+    "th": "ทรัพย์สินที่ชำรุด",
+    "de": "Beschädigte Assets"
+  },
+  "Assets marked damaged": {
+    "tl": "Mga asset na minarkahang sira",
+    "zh": "标记为损坏的资产",
+    "ko": "손상으로 표시된 자산",
+    "th": "ทรัพย์สินที่ทำเครื่องหมายว่าชำรุด",
+    "de": "Als beschädigt markierte Assets"
+  },
+  "Active Equipment": {
+    "tl": "Aktibong Kagamitan",
+    "zh": "在用设备",
+    "ko": "사용 중인 장비",
+    "th": "อุปกรณ์ที่ใช้งานอยู่",
+    "de": "Aktive Ausrüstung"
+  },
+  "Assets currently active": {
+    "tl": "Mga asset na aktibo ngayon",
+    "zh": "当前在用的资产",
+    "ko": "현재 활성 상태인 자산",
+    "th": "ทรัพย์สินที่กำลังใช้งาน",
+    "de": "Derzeit aktive Assets"
+  },
+  "Available PCs": {
+    "tl": "Available na PC",
+    "zh": "可用电脑",
+    "ko": "사용 가능한 PC",
+    "th": "พีซีที่พร้อมใช้งาน",
+    "de": "Verfügbare PCs"
+  },
+  "Active PCs ready for use": {
+    "tl": "Mga aktibong PC na handa nang gamitin",
+    "zh": "可立即使用的在用电脑",
+    "ko": "바로 사용할 수 있는 활성 PC",
+    "th": "พีซีที่ใช้งานได้และพร้อมใช้",
+    "de": "Aktive PCs einsatzbereit"
+  },
+  "Accountability Records": {
+    "tl": "Mga Talaan ng Accountability",
+    "zh": "责任记录",
+    "ko": "책임 기록",
+    "th": "บันทึกความรับผิดชอบ",
+    "de": "Verantwortungsnachweise"
+  },
+  "Submitted accountability forms": {
+    "tl": "Mga naisumiteng accountability form",
+    "zh": "已提交的责任表单",
+    "ko": "제출된 책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบที่ส่งแล้ว",
+    "de": "Eingereichte Verantwortungsformulare"
+  },
+  "Total Assets": {
+    "tl": "Kabuuang Asset",
+    "zh": "资产总数",
+    "ko": "전체 자산",
+    "th": "ทรัพย์สินทั้งหมด",
+    "de": "Assets gesamt"
+  },
+  "Monthly asset trend and volume growth.": {
+    "tl": "Buwanang trend at paglago ng asset.",
+    "zh": "每月资产趋势和数量增长。",
+    "ko": "월별 자산 추세 및 수량 증가.",
+    "th": "แนวโน้มทรัพย์สินรายเดือนและการเติบโตของจำนวน",
+    "de": "Monatlicher Asset-Trend und Volumenwachstum."
+  },
+  "this month": {
+    "tl": "ngayong buwan",
+    "zh": "本月",
+    "ko": "이번 달",
+    "th": "เดือนนี้",
+    "de": "diesen Monat"
+  },
+  "Realtime Monitoring": {
+    "tl": "Real-time na Pagmomonitor",
+    "zh": "实时监控",
+    "ko": "실시간 모니터링",
+    "th": "การติดตามแบบเรียลไทม์",
+    "de": "Echtzeit-Überwachung"
+  },
+  "Current asset availability and live status.": {
+    "tl": "Kasalukuyang availability at live status ng mga asset.",
+    "zh": "当前资产可用性和实时状态。",
+    "ko": "현재 자산 가용성 및 실시간 상태.",
+    "th": "สถานะความพร้อมใช้งานและสถานะสดของทรัพย์สิน",
+    "de": "Aktuelle Verfügbarkeit und Live-Status der Assets."
+  },
+  "Assets last seen in 7 days": {
+    "tl": "Mga asset na nakita sa loob ng 7 araw",
+    "zh": "7 天内有过活动的资产",
+    "ko": "최근 7일 내 확인된 자산",
+    "th": "ทรัพย์สินที่พบล่าสุดภายใน 7 วัน",
+    "de": "Assets zuletzt in den letzten 7 Tagen gesehen"
+  },
+  "Online asset ratio": {
+    "tl": "Ratio ng online na asset",
+    "zh": "在线资产比例",
+    "ko": "온라인 자산 비율",
+    "th": "สัดส่วนทรัพย์สินออนไลน์",
+    "de": "Online-Asset-Quote"
+  },
+  "Inactive inventory": {
+    "tl": "Hindi aktibong imbentaryo",
+    "zh": "非活动库存",
+    "ko": "비활성 재고",
+    "th": "สินค้าคงคลังที่ไม่ได้ใช้งาน",
+    "de": "Inaktiver Bestand"
+  },
+  "Upcoming maintenance alerts": {
+    "tl": "Mga paparating na maintenance alert",
+    "zh": "即将到来的维护提醒",
+    "ko": "예정된 유지보수 알림",
+    "th": "การแจ้งเตือนการบำรุงรักษาที่กำลังจะถึง",
+    "de": "Anstehende Wartungswarnungen"
+  },
+  "Accountability Property Form": {
+    "tl": "Form ng Accountability sa Property",
+    "zh": "财产责任表单",
+    "ko": "자산 책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบทรัพย์สิน",
+    "de": "Formular zur Verantwortung für Eigentum"
+  },
+  "Fill equipment assigned to employees": {
+    "tl": "Punan ang kagamitang itinalaga sa mga empleyado",
+    "zh": "填写分配给员工的设备",
+    "ko": "직원에게 지급된 장비를 입력하세요",
+    "th": "กรอกข้อมูลอุปกรณ์ที่มอบให้พนักงาน",
+    "de": "Den Mitarbeitern zugewiesene Ausrüstung eintragen"
+  },
+  "Required fields": {
+    "tl": "Mga kinakailangang field",
+    "zh": "必填项",
+    "ko": "필수 입력 항목",
+    "th": "ช่องที่จำเป็น",
+    "de": "Pflichtfelder"
+  },
+  "Form Type, Employee Name, Department/Project, Item details, Signatures.": {
+    "tl": "Uri ng Form, Pangalan ng Empleyado, Department/Project, Detalye ng item, Mga pirma.",
+    "zh": "表单类型、员工姓名、部门/项目、物品详情、签名。",
+    "ko": "양식 유형, 직원 이름, 부서/프로젝트, 품목 세부 정보, 서명.",
+    "th": "ประเภทแบบฟอร์ม ชื่อพนักงาน แผนก/โปรเจกต์ รายละเอียดรายการ ลายเซ็น",
+    "de": "Formulartyp, Mitarbeitername, Abteilung/Projekt, Artikeldetails, Unterschriften."
+  },
+  "Form Type": {
+    "tl": "Uri ng Form",
+    "zh": "表单类型",
+    "ko": "양식 유형",
+    "th": "ประเภทแบบฟอร์ม",
+    "de": "Formulartyp"
+  },
+  "New Issue": {
+    "tl": "Bagong Issue",
+    "zh": "新发放",
+    "ko": "신규 발급",
+    "th": "การจ่ายใหม่",
+    "de": "Neue Ausgabe"
+  },
+  "Transfer": {
+    "tl": "Paglipat",
+    "zh": "转移",
+    "ko": "이관",
+    "th": "การโอนย้าย",
+    "de": "Übertragung"
+  },
+  "Office Movements/Relocation": {
+    "tl": "Paggalaw/Paglipat ng Opisina",
+    "zh": "办公室调动/搬迁",
+    "ko": "사무실 이동/이전",
+    "th": "การย้ายที่ทำงาน",
+    "de": "Büroumzug/Verlegung"
+  },
+  "Employee Name": {
+    "tl": "Pangalan ng Empleyado",
+    "zh": "员工姓名",
+    "ko": "직원 이름",
+    "th": "ชื่อพนักงาน",
+    "de": "Name des Mitarbeiters"
+  },
+  "Position": {
+    "tl": "Posisyon",
+    "zh": "职位",
+    "ko": "직책",
+    "th": "ตำแหน่ง",
+    "de": "Position"
+  },
+  "Department / Project": {
+    "tl": "Department / Project",
+    "zh": "部门 / 项目",
+    "ko": "부서 / 프로젝트",
+    "th": "แผนก / โปรเจกต์",
+    "de": "Abteilung / Projekt"
+  },
+  "Select Department": {
+    "tl": "Pumili ng Department",
+    "zh": "选择部门",
+    "ko": "부서 선택",
+    "th": "เลือกแผนก",
+    "de": "Abteilung auswählen"
+  },
+  "IT DEPARTMENT": {
+    "tl": "IT DEPARTMENT",
+    "zh": "IT 部门",
+    "ko": "IT 부서",
+    "th": "แผนก IT",
+    "de": "IT-ABTEILUNG"
+  },
+  "HR DEPARTMENT": {
+    "tl": "HR DEPARTMENT",
+    "zh": "人事部",
+    "ko": "HR 부서",
+    "th": "แผนก HR",
+    "de": "PERSONALABTEILUNG"
+  },
+  "SALES DEPARTMENT": {
+    "tl": "SALES DEPARTMENT",
+    "zh": "销售部",
+    "ko": "영업 부서",
+    "th": "แผนกขาย",
+    "de": "VERTRIEBSABTEILUNG"
+  },
+  "MARKETING DEPARTMENT": {
+    "tl": "MARKETING DEPARTMENT",
+    "zh": "市场部",
+    "ko": "마케팅 부서",
+    "th": "แผนกการตลาด",
+    "de": "MARKETINGABTEILUNG"
+  },
+  "PURCHASING DEPARTMENT": {
+    "tl": "PURCHASING DEPARTMENT",
+    "zh": "采购部",
+    "ko": "구매 부서",
+    "th": "แผนกจัดซื้อ",
+    "de": "EINKAUFSABTEILUNG"
+  },
+  "ACCOUNTING DEPARTMENT": {
+    "tl": "ACCOUNTING DEPARTMENT",
+    "zh": "财务部",
+    "ko": "회계 부서",
+    "th": "แผนกบัญชี",
+    "de": "BUCHHALTUNGSABTEILUNG"
+  },
+  "Company": {
+    "tl": "Kumpanya",
+    "zh": "公司",
+    "ko": "회사",
+    "th": "บริษัท",
+    "de": "Unternehmen"
+  },
+  "Select Company": {
+    "tl": "Pumili ng Kumpanya",
+    "zh": "选择公司",
+    "ko": "회사 선택",
+    "th": "เลือกบริษัท",
+    "de": "Unternehmen auswählen"
+  },
+  "Choose Company": {
+    "tl": "Pumili ng Kumpanya",
+    "zh": "选择公司",
+    "ko": "회사 선택",
+    "th": "เลือกบริษัท",
+    "de": "Unternehmen wählen"
+  },
+  "Property Items": {
+    "tl": "Mga Property Item",
+    "zh": "财产物品",
+    "ko": "자산 품목",
+    "th": "รายการทรัพย์สิน",
+    "de": "Eigentumsgegenstände"
+  },
+  "Enter model and specifications manually. New items are saved automatically to the Asset List.": {
+    "tl": "Manu-manong ilagay ang model at specifications. Awtomatikong sine-save ang mga bagong item sa Asset List.",
+    "zh": "手动输入型号和规格。新物品将自动保存到资产列表。",
+    "ko": "모델과 사양을 직접 입력하세요. 새 항목은 자산 목록에 자동 저장됩니다.",
+    "th": "กรอกรุ่นและสเปกด้วยตนเอง รายการใหม่จะถูกบันทึกลงรายการทรัพย์สินโดยอัตโนมัติ",
+    "de": "Modell und Spezifikationen manuell eingeben. Neue Artikel werden automatisch in der Asset-Liste gespeichert."
+  },
+  "ITEM/DESCRIPTION": {
+    "tl": "ITEM/DESCRIPTION",
+    "zh": "物品/描述",
+    "ko": "품목/설명",
+    "th": "รายการ/รายละเอียด",
+    "de": "ARTIKEL/BESCHREIBUNG"
+  },
+  "SERIAL NUMBER": {
+    "tl": "SERIAL NUMBER",
+    "zh": "序列号",
+    "ko": "일련번호",
+    "th": "หมายเลขซีเรียล",
+    "de": "SERIENNUMMER"
+  },
+  "ASSET TAG": {
+    "tl": "ASSET TAG",
+    "zh": "资产标签",
+    "ko": "자산 태그",
+    "th": "แท็กทรัพย์สิน",
+    "de": "ASSET-KENNZEICHEN"
+  },
+  "DATE ISSUED": {
+    "tl": "PETSA NG PAG-ISYU",
+    "zh": "发放日期",
+    "ko": "발급일",
+    "th": "วันที่จ่าย",
+    "de": "AUSGABEDATUM"
+  },
+  "DATE RETURNED": {
+    "tl": "PETSA NG PAGBALIK",
+    "zh": "归还日期",
+    "ko": "반납일",
+    "th": "วันที่คืน",
+    "de": "RÜCKGABEDATUM"
+  },
+  "REMARKS": {
+    "tl": "MGA PUNA",
+    "zh": "备注",
+    "ko": "비고",
+    "th": "หมายเหตุ",
+    "de": "BEMERKUNGEN"
+  },
+  "Add Row": {
+    "tl": "Magdagdag ng Row",
+    "zh": "添加行",
+    "ko": "행 추가",
+    "th": "เพิ่มแถว",
+    "de": "Zeile hinzufügen"
+  },
+  "Additional Information": {
+    "tl": "Karagdagang Impormasyon",
+    "zh": "附加信息",
+    "ko": "추가 정보",
+    "th": "ข้อมูลเพิ่มเติม",
+    "de": "Zusätzliche Informationen"
+  },
+  "EMPLOYEE CERTIFICATION: READ BEFORE SIGNING!": {
+    "tl": "PAGPAPATUNAY NG EMPLEYADO: BASAHIN BAGO PUMIRMA!",
+    "zh": "员工确认：签名前请先阅读！",
+    "ko": "직원 확인서: 서명 전에 반드시 읽으세요!",
+    "th": "การรับรองของพนักงาน: โปรดอ่านก่อนลงนาม!",
+    "de": "BESTÄTIGUNG DES MITARBEITERS: VOR DEM UNTERSCHREIBEN LESEN!"
+  },
+  "I CERTIFY THAT ALL ITEMS LISTED ABOVE ARE MY RESPONSIBILITY AND I UNDERSTAND THAT I WILL BE SUBJECT TO DISCIPLINARY ACTION TO THE FULLEST EXTENT OF THE COMPANY EMPLOYEE POLICY AND/OR BY LAW IF THE EQUIPMENT LISTED IS NOT RETURNED UPON REQUEST OR END OF ASSIGNMENT. I UNDERSTAND THAT I WILL PAY OR REPLACE THE SAME UNIT IN CASE OF LOSS OR DAMAGE DUE TO MY FAULT OR NEGLIGENCE. IN CASE OF RESIGNATION, SEPARATION, OR TRANSFER, I WILL TURN OVER THESE ITEMS BEFORE ISSUANCE OF MY CLEARANCE. I ALSO UNDERSTAND THAT THE PERSONNEL ADMINISTRATIVE PROCESS WILL NOT BE CLEARED UNTIL ALL EQUIPMENT HAS BEEN RECEIVED. I ALSO UNDERSTAND THAT ALL PROPERTY MUST BE RETURNED ONLY TO THE IT DEPARTMENT.": {
+    "tl": "PINATUTUNAYAN KO NA ANG LAHAT NG ITEM NA NAKALISTA SA ITAAS AY AKING RESPONSIBILIDAD AT NAUUNAWAAN KO NA MAAARI AKONG PARUSAHAN AYON SA PATAKARAN NG KUMPANYA AT/O BATAS KUNG HINDI IBALIK ANG KAGAMITAN KAPAG HININGI O PAGKATAPOS NG ASSIGNMENT. NAUUNAWAAN KO NA BABAYARAN KO O PAPALITAN KO ANG PAREHONG UNIT KUNG MAWALA O MASIRA DAHIL SA AKING PAGKAKAMALI O KAPABAYAANAN. SA KASO NG PAGBIBITIW, PAGHIWALAY, O PAGLIPAT, IBABALIK KO ANG MGA ITEM BAGO ANG PAGLABAS NG AKING CLEARANCE. NAUUNAWAAN KO RIN NA HINDI MA-CLEAR ANG PERSONNEL ADMINISTRATIVE PROCESS HANGGANG HINDI NATATANGGAP ANG LAHAT NG KAGAMITAN. NAUUNAWAAN KO RIN NA ANG LAHAT NG PROPERTY AY DAPAT IBALIK LAMANG SA IT DEPARTMENT.",
+    "zh": "本人确认上述所列所有物品由本人负责。如所列设备未应要求或在任务结束时归还，本人理解将依照公司员工政策和/或法律受到纪律处分。如因本人过失或疏忽造成遗失或损坏，本人将赔偿或更换相同设备。若辞职、离职或调动，本人将在结清手续前交还这些物品。本人亦理解，在所有设备收回之前，人事行政流程将不会结清。本人还理解，所有财产只能归还至 IT 部门。",
+    "ko": "본인은 위에 나열된 모든 품목에 대한 책임이 본인에게 있음을 확인하며, 요청 시 또는 업무 종료 시 나열된 장비를 반환하지 않을 경우 회사 직원 정책 및/또는 법률에 따라 최대한의 징계 조치를 받을 수 있음을 이해합니다. 본인의 과실 또는 부주의로 분실 또는 손상되는 경우 동일 제품을 변상하거나 교체할 것을 이해합니다. 퇴사, 이직 또는 이동 시 퇴사 처리 전에 이 품목들을 인계할 것입니다. 또한 모든 장비가 접수될 때까지 인사 행정 절차가 종결되지 않음을 이해합니다. 또한 모든 자산은 IT 부서에만 반환해야 함을 이해합니다.",
+    "th": "ข้าพเจ้าขอรับรองว่ารายการทั้งหมดที่ระบุไว้ข้างต้นเป็นความรับผิดชอบของข้าพเจ้า และเข้าใจว่าข้าพเจ้าอาจถูกดำเนินการทางวินัยตามระเบียบของบริษัทและ/หรือกฎหมาย หากไม่คืนอุปกรณ์ที่ระบุเมื่อได้รับการร้องขอหรือเมื่อสิ้นสุดการมอบหมายงาน ข้าพเจ้าเข้าใจว่าจะต้องชดใช้หรือเปลี่ยนเครื่องเดิมให้หากสูญหายหรือเสียหายจากความผิดหรือความประมาทของข้าพเจ้า ในกรณีลาออก แยกตัว หรือโอนย้าย ข้าพเจ้าจะส่งมอบรายการเหล่านี้ก่อนออกใบอนุมัติ ข้าพเจ้ายังเข้าใจว่ากระบวนการบริหารงานบุคคลจะยังไม่ปิดจนกว่าอุปกรณ์ทั้งหมดจะได้รับคืน และทรัพย์สินทั้งหมดต้องคืนให้แผนก IT เท่านั้น",
+    "de": "ICH BESTÄTIGE, DASS ALLE OBEN AUFGEFÜHRTEN ARTIKEL MEINE VERANTWORTUNG SIND UND ICH MIR BEWUSST BIN, DASS BEI NICHTRÜCKGABE AUF ANFORDERUNG ODER BEI ENDE DES EINSATZES DISZIPLINARISCHE MASSNAHMEN IM VOLLEN UMFANG DER BETRIEBLICHEN MITARBEITERRICHTLINIEN UND/ODER DER GESETZLICHEN BESTIMMUNGEN ERFOLGEN KÖNNEN. ICH VERSTEHE, DASS ICH BEI VERLUST ODER BESCHÄDIGUNG AUS MEINEM VERSCHULDEN ODER MEINER FAHRLÄSSIGKEIT DAS GLEICHE GERÄT ERSETZEN ODER BEZAHLEN MUSS. BEI KÜNDIGUNG, AUSSCHEIDEN ODER VERSETZUNG GEBE ICH DIESE ARTIKEL VOR DER AUSSTELLUNG MEINER FREIGABE ZURÜCK. ICH VERSTEHE FERNER, DASS DER PERSONALVERWALTUNGSPROZESS NICHT ABGESCHLOSSEN WIRD, BIS ALLE AUSRÜSTUNG ZURÜCKGEGEBEN WURDE. ICH VERSTEHE AUSSERDEM, DASS ALLES EIGENTUM AUSSCHLIESSLICH AN DIE IT-ABTEILUNG ZURÜCKZUGEBEN IST."
+  },
+  "Employee Signature": {
+    "tl": "Pirma ng Empleyado",
+    "zh": "员工签名",
+    "ko": "직원 서명",
+    "th": "ลายเซ็นพนักงาน",
+    "de": "Unterschrift des Mitarbeiters"
+  },
+  "Checked By": {
+    "tl": "Chineck ni",
+    "zh": "核对人",
+    "ko": "확인자",
+    "th": "ตรวจสอบโดย",
+    "de": "Geprüft von"
+  },
+  "Noted By": {
+    "tl": "Ninotahan ni",
+    "zh": "备注人",
+    "ko": "확인 메모 작성자",
+    "th": "รับทราบโดย",
+    "de": "Zur Kenntnis genommen von"
+  },
+  "Save Form": {
+    "tl": "I-save ang Form",
+    "zh": "保存表单",
+    "ko": "양식 저장",
+    "th": "บันทึกแบบฟอร์ม",
+    "de": "Formular speichern"
+  },
+  "Clear": {
+    "tl": "Burahin",
+    "zh": "清除",
+    "ko": "지우기",
+    "th": "ล้าง",
+    "de": "Leeren"
+  },
+  "View Submissions": {
+    "tl": "Tingnan ang mga Naisumite",
+    "zh": "查看提交记录",
+    "ko": "제출 내역 보기",
+    "th": "ดูรายการที่ส่งแล้ว",
+    "de": "Einreichungen anzeigen"
+  },
+  "Transmittal Slip Form": {
+    "tl": "Form ng Transmittal Slip",
+    "zh": "传送单表单",
+    "ko": "전달서 양식",
+    "th": "แบบฟอร์มใบส่งเอกสาร",
+    "de": "Begleitschein-Formular"
+  },
+  "Create, edit, print, and manage transmittal slips": {
+    "tl": "Gumawa, mag-edit, mag-print, at mamahala ng transmittal slip",
+    "zh": "创建、编辑、打印和管理传送单",
+    "ko": "전달서 작성, 편집, 인쇄 및 관리",
+    "th": "สร้าง แก้ไข พิมพ์ และจัดการใบส่งเอกสาร",
+    "de": "Begleitscheine erstellen, bearbeiten, drucken und verwalten"
+  },
+  "Transmittal No.": {
+    "tl": "Transmittal No.",
+    "zh": "传送单编号",
+    "ko": "전달서 번호",
+    "th": "เลขที่ใบส่งเอกสาร",
+    "de": "Begleitschein-Nr."
+  },
+  "Date Sent": {
+    "tl": "Petsa ng Pagpapadala",
+    "zh": "发送日期",
+    "ko": "발송일",
+    "th": "วันที่ส่ง",
+    "de": "Versanddatum"
+  },
+  "From": {
+    "tl": "Mula kay",
+    "zh": "发件人",
+    "ko": "보낸 사람",
+    "th": "จาก",
+    "de": "Von"
+  },
+  "To": {
+    "tl": "Para kay",
+    "zh": "收件人",
+    "ko": "받는 사람",
+    "th": "ถึง",
+    "de": "An"
+  },
+  "Subject": {
+    "tl": "Paksa",
+    "zh": "主题",
+    "ko": "제목",
+    "th": "หัวข้อ",
+    "de": "Betreff"
+  },
+  "Purpose": {
+    "tl": "Layunin",
+    "zh": "目的",
+    "ko": "목적",
+    "th": "วัตถุประสงค์",
+    "de": "Zweck"
+  },
+  "Items / Documents": {
+    "tl": "Mga Item / Dokumento",
+    "zh": "物品/文件",
+    "ko": "품목/문서",
+    "th": "รายการ / เอกสาร",
+    "de": "Artikel / Dokumente"
+  },
+  "Use this table to list the items attached or being transmitted.": {
+    "tl": "Gamitin ang table na ito para ilista ang mga naka-attach o ipinapadalang item.",
+    "zh": "使用此表格列出附件或正在传送的物品。",
+    "ko": "이 표를 사용하여 첨부되거나 전달되는 품목을 나열하세요.",
+    "th": "ใช้ตารางนี้เพื่อระบุรายการที่แนบมาหรือกำลังส่ง",
+    "de": "Verwenden Sie diese Tabelle, um die beigefügten oder übermittelten Artikel aufzulisten."
+  },
+  "Description": {
+    "tl": "Paglalarawan",
+    "zh": "描述",
+    "ko": "설명",
+    "th": "รายละเอียด",
+    "de": "Beschreibung"
+  },
+  "Quantity": {
+    "tl": "Dami",
+    "zh": "数量",
+    "ko": "수량",
+    "th": "จำนวน",
+    "de": "Menge"
+  },
+  "Remarks": {
+    "tl": "Mga Puna",
+    "zh": "备注",
+    "ko": "비고",
+    "th": "หมายเหตุ",
+    "de": "Bemerkungen"
+  },
+  "Prepared By": {
+    "tl": "Inihanda ni",
+    "zh": "编制人",
+    "ko": "작성자",
+    "th": "จัดทำโดย",
+    "de": "Erstellt von"
+  },
+  "Approved By": {
+    "tl": "Inaprubahan ni",
+    "zh": "批准人",
+    "ko": "승인자",
+    "th": "อนุมัติโดย",
+    "de": "Genehmigt von"
+  },
+  "Asset Operations": {
+    "tl": "Operasyon ng Asset",
+    "zh": "资产操作",
+    "ko": "자산 운영",
+    "th": "การดำเนินงานทรัพย์สิน",
+    "de": "Asset-Betrieb"
+  },
+  "Overview first, equipment form in a separate tab": {
+    "tl": "Overview muna, ang equipment form ay nasa hiwalay na tab",
+    "zh": "先查看概览，设备表单在单独的标签页中",
+    "ko": "개요를 먼저 보고, 장비 양식은 별도 탭에서 작성하세요",
+    "th": "ดูภาพรวมก่อน ฟอร์มอุปกรณ์อยู่ในแท็บแยก",
+    "de": "Zuerst Übersicht, Ausrüstungsformular in einem separaten Tab"
+  },
+  "Overview": {
+    "tl": "Pangkalahatang-tanaw",
+    "zh": "概览",
+    "ko": "개요",
+    "th": "ภาพรวม",
+    "de": "Übersicht"
+  },
+  "Add Equipment": {
+    "tl": "Magdagdag ng Kagamitan",
+    "zh": "添加设备",
+    "ko": "장비 추가",
+    "th": "เพิ่มอุปกรณ์",
+    "de": "Ausrüstung hinzufügen"
+  },
+  "Asset List": {
+    "tl": "Listahan ng Asset",
+    "zh": "资产列表",
+    "ko": "자산 목록",
+    "th": "รายการทรัพย์สิน",
+    "de": "Asset-Liste"
+  },
+  "Registered equipment and current status": {
+    "tl": "Mga nakarehistrong kagamitan at kasalukuyang status",
+    "zh": "已登记设备及当前状态",
+    "ko": "등록된 장비 및 현재 상태",
+    "th": "อุปกรณ์ที่ลงทะเบียนและสถานะปัจจุบัน",
+    "de": "Erfasste Ausrüstung und aktueller Status"
+  },
+  "Name": {
+    "tl": "Pangalan",
+    "zh": "名称",
+    "ko": "이름",
+    "th": "ชื่อ",
+    "de": "Name"
+  },
+  "Specs": {
+    "tl": "Specs",
+    "zh": "规格",
+    "ko": "사양",
+    "th": "สเปก",
+    "de": "Spezifikationen"
+  },
+  "Status": {
+    "tl": "Status",
+    "zh": "状态",
+    "ko": "상태",
+    "th": "สถานะ",
+    "de": "Status"
+  },
+  "Actions": {
+    "tl": "Mga Aksyon",
+    "zh": "操作",
+    "ko": "작업",
+    "th": "การดำเนินการ",
+    "de": "Aktionen"
+  },
+  "Action": {
+    "tl": "Aksyon",
+    "zh": "操作",
+    "ko": "작업",
+    "th": "การดำเนินการ",
+    "de": "Aktion"
+  },
+  "No assets found.": {
+    "tl": "Walang nakitang asset.",
+    "zh": "未找到资产。",
+    "ko": "자산을 찾을 수 없습니다.",
+    "th": "ไม่พบทรัพย์สิน",
+    "de": "Keine Assets gefunden."
+  },
+  "View": {
+    "tl": "Tingnan",
+    "zh": "查看",
+    "ko": "보기",
+    "th": "ดู",
+    "de": "Anzeigen"
+  },
+  "Delete": {
+    "tl": "Burahin",
+    "zh": "删除",
+    "ko": "삭제",
+    "th": "ลบ",
+    "de": "Löschen"
+  },
+  "EMPLOYEE NAME": {
+    "tl": "PANGALAN NG EMPLEYADO",
+    "zh": "员工姓名",
+    "ko": "직원 이름",
+    "th": "ชื่อพนักงาน",
+    "de": "NAME DES MITARBEITERS"
+  },
+  "SPECS": {
+    "tl": "SPECS",
+    "zh": "规格",
+    "ko": "사양",
+    "th": "สเปก",
+    "de": "SPEZIFIKATIONEN"
+  },
+  "DEVICE TYPE": {
+    "tl": "URI NG DEVICE",
+    "zh": "设备类型",
+    "ko": "장치 유형",
+    "th": "ประเภทอุปกรณ์",
+    "de": "GERÄTETYP"
+  },
+  "DESKTOP": {
+    "tl": "DESKTOP",
+    "zh": "台式机",
+    "ko": "데스크톱",
+    "th": "เดสก์ท็อป",
+    "de": "DESKTOP"
+  },
+  "LAPTOP": {
+    "tl": "LAPTOP",
+    "zh": "笔记本",
+    "ko": "노트북",
+    "th": "แล็ปท็อป",
+    "de": "LAPTOP"
+  },
+  "PHONE": {
+    "tl": "TELEPONO",
+    "zh": "手机",
+    "ko": "휴대폰",
+    "th": "โทรศัพท์",
+    "de": "TELEFON"
+  },
+  "MONITOR": {
+    "tl": "MONITOR",
+    "zh": "显示器",
+    "ko": "모니터",
+    "th": "จอภาพ",
+    "de": "MONITOR"
+  },
+  "KEYBOARD": {
+    "tl": "KEYBOARD",
+    "zh": "键盘",
+    "ko": "키보드",
+    "th": "คีย์บอร์ด",
+    "de": "TASTATUR"
+  },
+  "MOUSE": {
+    "tl": "MOUSE",
+    "zh": "鼠标",
+    "ko": "마우스",
+    "th": "เมาส์",
+    "de": "MAUS"
+  },
+  "BRAND": {
+    "tl": "BRAND",
+    "zh": "品牌",
+    "ko": "브랜드",
+    "th": "ยี่ห้อ",
+    "de": "MARKE"
+  },
+  "MODEL": {
+    "tl": "MODEL",
+    "zh": "型号",
+    "ko": "모델",
+    "th": "รุ่น",
+    "de": "MODELL"
+  },
+  "COMPANY": {
+    "tl": "KUMPANYA",
+    "zh": "公司",
+    "ko": "회사",
+    "th": "บริษัท",
+    "de": "UNTERNEHMEN"
+  },
+  "DEPARTMENT": {
+    "tl": "DEPARTMENT",
+    "zh": "部门",
+    "ko": "부서",
+    "th": "แผนก",
+    "de": "ABTEILUNG"
+  },
+  "SALES": {
+    "tl": "SALES",
+    "zh": "销售",
+    "ko": "영업",
+    "th": "ขาย",
+    "de": "VERTRIEB"
+  },
+  "PURCHASING": {
+    "tl": "PURCHASING",
+    "zh": "采购",
+    "ko": "구매",
+    "th": "จัดซื้อ",
+    "de": "EINKAUF"
+  },
+  "INVENTORY": {
+    "tl": "INVENTORY",
+    "zh": "库存",
+    "ko": "재고",
+    "th": "คลังสินค้า",
+    "de": "LAGERBESTAND"
+  },
+  "HR": {
+    "tl": "HR",
+    "zh": "人事",
+    "ko": "HR",
+    "th": "HR",
+    "de": "PERSONAL"
+  },
+  "ENGINEERING": {
+    "tl": "ENGINEERING",
+    "zh": "工程",
+    "ko": "엔지니어링",
+    "th": "วิศวกรรม",
+    "de": "TECHNIK"
+  },
+  "MARKETING": {
+    "tl": "MARKETING",
+    "zh": "市场",
+    "ko": "마케팅",
+    "th": "การตลาด",
+    "de": "MARKETING"
+  },
+  "ACCOUNTING": {
+    "tl": "ACCOUNTING",
+    "zh": "财务",
+    "ko": "회계",
+    "th": "บัญชี",
+    "de": "BUCHHALTUNG"
+  },
+  "CONSULTANT": {
+    "tl": "CONSULTANT",
+    "zh": "顾问",
+    "ko": "컨설턴트",
+    "th": "ที่ปรึกษา",
+    "de": "BERATER"
+  },
+  "GA": {
+    "tl": "GA",
+    "zh": "综合事务",
+    "ko": "GA",
+    "th": "GA",
+    "de": "ALLG. VERWALTUNG"
+  },
+  "Equipment Availability": {
+    "tl": "Availability ng Kagamitan",
+    "zh": "设备可用性",
+    "ko": "장비 가용성",
+    "th": "ความพร้อมใช้งานของอุปกรณ์",
+    "de": "Verfügbarkeit der Ausrüstung"
+  },
+  "HEADSET": {
+    "tl": "HEADSET",
+    "zh": "耳机",
+    "ko": "헤드셋",
+    "th": "หูฟัง",
+    "de": "HEADSET"
+  },
+  "CAMERA": {
+    "tl": "CAMERA",
+    "zh": "摄像头",
+    "ko": "카메라",
+    "th": "กล้อง",
+    "de": "KAMERA"
+  },
+  "UPS / AVR": {
+    "tl": "UPS / AVR",
+    "zh": "UPS / AVR",
+    "ko": "UPS / AVR",
+    "th": "UPS / AVR",
+    "de": "USV / AVR"
+  },
+  "CPU RACK": {
+    "tl": "CPU RACK",
+    "zh": "CPU 机架",
+    "ko": "CPU 랙",
+    "th": "ตู้ CPU",
+    "de": "CPU-RACK"
+  },
+  "WIFI DONGLE": {
+    "tl": "WIFI DONGLE",
+    "zh": "WIFI 网卡",
+    "ko": "WIFI 동글",
+    "th": "ตัวรับ WIFI",
+    "de": "WLAN-STICK"
+  },
+  "Not Available": {
+    "tl": "Hindi Available",
+    "zh": "不可用",
+    "ko": "사용 불가",
+    "th": "ไม่พร้อมใช้งาน",
+    "de": "Nicht verfügbar"
+  },
+  "Available": {
+    "tl": "Available",
+    "zh": "可用",
+    "ko": "사용 가능",
+    "th": "พร้อมใช้งาน",
+    "de": "Verfügbar"
+  },
+  "Clear Form": {
+    "tl": "Burahin ang Form",
+    "zh": "清空表单",
+    "ko": "양식 지우기",
+    "th": "ล้างแบบฟอร์ม",
+    "de": "Formular leeren"
+  },
+  "Maintenance & Warranty": {
+    "tl": "Maintenance at Warranty",
+    "zh": "维护与保修",
+    "ko": "유지보수 및 보증",
+    "th": "การบำรุงรักษาและการรับประกัน",
+    "de": "Wartung & Garantie"
+  },
+  "Complaints / tickets and assets currently reported for repair or damage": {
+    "tl": "Mga reklamo/ticket at mga asset na kasalukuyang iniulat para ayusin o sirang asset",
+    "zh": "当前报修或报损的投诉/工单和资产",
+    "ko": "현재 수리 또는 손상으로 보고된 민원/티켓 및 자산",
+    "th": "คำร้องเรียน/ตั๋วและทรัพย์สินที่แจ้งซ่อมหรือชำรุดในขณะนี้",
+    "de": "Reklamationen / Tickets und derzeit zur Reparatur oder wegen Schäden gemeldete Assets"
+  },
+  "Open complaints / tickets": {
+    "tl": "Mga bukas na reklamo / ticket",
+    "zh": "未结投诉 / 工单",
+    "ko": "진행 중인 민원 / 티켓",
+    "th": "คำร้องเรียน / ตั๋วที่ยังเปิดอยู่",
+    "de": "Offene Reklamationen / Tickets"
+  },
+  "View all": {
+    "tl": "Tingnan lahat",
+    "zh": "查看全部",
+    "ko": "전체 보기",
+    "th": "ดูทั้งหมด",
+    "de": "Alle anzeigen"
+  },
+  "+ New ticket": {
+    "tl": "+ Bagong ticket",
+    "zh": "+ 新建工单",
+    "ko": "+ 새 티켓",
+    "th": "+ ตั๋วใหม่",
+    "de": "+ Neues Ticket"
+  },
+  "Track": {
+    "tl": "Subaybayan",
+    "zh": "跟踪",
+    "ko": "추적",
+    "th": "ติดตาม",
+    "de": "Verfolgen"
+  },
+  "No open tickets.": {
+    "tl": "Walang bukas na ticket.",
+    "zh": "没有未结工单。",
+    "ko": "진행 중인 티켓이 없습니다.",
+    "th": "ไม่มีตั๋วที่เปิดอยู่",
+    "de": "Keine offenen Tickets."
+  },
+  "No damaged or in-repair assets currently require action.": {
+    "tl": "Walang sirang asset o nasa repair na nangangailangan ng aksyon ngayon.",
+    "zh": "目前没有需要处理的损坏或维修中资产。",
+    "ko": "현재 조치가 필요한 손상 또는 수리 중인 자산이 없습니다.",
+    "th": "ขณะนี้ไม่มีทรัพย์สินที่ชำรุดหรืออยู่ระหว่างซ่อมที่ต้องดำเนินการ",
+    "de": "Derzeit erfordern keine beschädigten oder in Reparatur befindlichen Assets eine Aktion."
+  },
+  "Status:": {
+    "tl": "Status:",
+    "zh": "状态：",
+    "ko": "상태:",
+    "th": "สถานะ:",
+    "de": "Status:"
+  },
+  "Responsible": {
+    "tl": "Responsable",
+    "zh": "负责人",
+    "ko": "담당자",
+    "th": "ผู้รับผิดชอบ",
+    "de": "Verantwortlich"
+  },
+  "Department": {
+    "tl": "Department",
+    "zh": "部门",
+    "ko": "부서",
+    "th": "แผนก",
+    "de": "Abteilung"
+  },
+  "Reported / Updated": {
+    "tl": "Iniulat / Na-update",
+    "zh": "报告 / 更新时间",
+    "ko": "보고 / 업데이트",
+    "th": "แจ้งเมื่อ / อัปเดตเมื่อ",
+    "de": "Gemeldet / Aktualisiert"
+  },
+  "Ticket status:": {
+    "tl": "Status ng ticket:",
+    "zh": "工单状态：",
+    "ko": "티켓 상태:",
+    "th": "สถานะตั๋ว:",
+    "de": "Ticketstatus:"
+  },
+  "Priority:": {
+    "tl": "Priority:",
+    "zh": "优先级：",
+    "ko": "우선순위:",
+    "th": "ความสำคัญ:",
+    "de": "Priorität:"
+  },
+  "Edit ticket / update progress": {
+    "tl": "I-edit ang ticket / i-update ang progreso",
+    "zh": "编辑工单 / 更新进度",
+    "ko": "티켓 수정 / 진행 상황 업데이트",
+    "th": "แก้ไขตั๋ว / อัปเดตความคืบหน้า",
+    "de": "Ticket bearbeiten / Fortschritt aktualisieren"
+  },
+  "No ticket linked to this asset yet.": {
+    "tl": "Wala pang naka-link na ticket sa asset na ito.",
+    "zh": "该资产尚未关联工单。",
+    "ko": "이 자산에 연결된 티켓이 아직 없습니다.",
+    "th": "ยังไม่มีตั๋วที่เชื่อมกับทรัพย์สินนี้",
+    "de": "Noch kein Ticket mit diesem Asset verknüpft."
+  },
+  "+ Create ticket": {
+    "tl": "+ Gumawa ng ticket",
+    "zh": "+ 创建工单",
+    "ko": "+ 티켓 생성",
+    "th": "+ สร้างตั๋ว",
+    "de": "+ Ticket erstellen"
+  },
+  "Reports & Insights": {
+    "tl": "Mga Ulat at Insight",
+    "zh": "报告与洞察",
+    "ko": "보고서 및 인사이트",
+    "th": "รายงานและข้อมูลเชิงลึก",
+    "de": "Berichte & Erkenntnisse"
+  },
+  "Inventory status summary": {
+    "tl": "Buod ng status ng imbentaryo",
+    "zh": "库存状态摘要",
+    "ko": "재고 상태 요약",
+    "th": "สรุปสถานะสินค้าคงคลัง",
+    "de": "Zusammenfassung des Bestandsstatus"
+  },
+  "Total Available Assets": {
+    "tl": "Kabuuang Available na Asset",
+    "zh": "可用资产总数",
+    "ko": "사용 가능한 전체 자산",
+    "th": "ทรัพย์สินที่พร้อมใช้งานทั้งหมด",
+    "de": "Verfügbare Assets gesamt"
+  },
+  "Total Damaged Assets": {
+    "tl": "Kabuuang Sirang Asset",
+    "zh": "损坏资产总数",
+    "ko": "손상된 전체 자산",
+    "th": "ทรัพย์สินที่ชำรุดทั้งหมด",
+    "de": "Beschädigte Assets gesamt"
+  },
+  "Inventory snapshot": {
+    "tl": "Snapshot ng imbentaryo",
+    "zh": "库存快照",
+    "ko": "재고 스냅샷",
+    "th": "ภาพรวมสินค้าคงคลัง",
+    "de": "Bestandsübersicht"
+  },
+  "Counts update automatically from current asset records": {
+    "tl": "Awtomatikong nag-uupdate ang bilang batay sa kasalukuyang asset record",
+    "zh": "数量会根据当前资产记录自动更新",
+    "ko": "현재 자산 기록에 따라 수량이 자동으로 업데이트됩니다",
+    "th": "จำนวนจะอัปเดตอัตโนมัติจากข้อมูลทรัพย์สินปัจจุบัน",
+    "de": "Die Zählungen werden automatisch aus den aktuellen Asset-Datensätzen aktualisiert"
+  },
+  "Assets currently damaged": {
+    "tl": "Mga asset na kasalukuyang sira",
+    "zh": "当前损坏的资产",
+    "ko": "현재 손상된 자산",
+    "th": "ทรัพย์สินที่ชำรุดในขณะนี้",
+    "de": "Derzeit beschädigte Assets"
+  },
+  "Open Printable Report": {
+    "tl": "Buksan ang Printable na Ulat",
+    "zh": "打开可打印报告",
+    "ko": "인쇄 가능한 보고서 열기",
+    "th": "เปิดรายงานสำหรับพิมพ์",
+    "de": "Druckbaren Bericht öffnen"
+  },
+  "Asset details": {
+    "tl": "Detalye ng asset",
+    "zh": "资产详情",
+    "ko": "자산 세부 정보",
+    "th": "รายละเอียดทรัพย์สิน",
+    "de": "Asset-Details"
+  },
+  "Asset Details": {
+    "tl": "Detalye ng Asset",
+    "zh": "资产详情",
+    "ko": "자산 세부 정보",
+    "th": "รายละเอียดทรัพย์สิน",
+    "de": "Asset-Details"
+  },
+  "Edit": {
+    "tl": "I-edit",
+    "zh": "编辑",
+    "ko": "수정",
+    "th": "แก้ไข",
+    "de": "Bearbeiten"
+  },
+  "Equipment Checklist": {
+    "tl": "Checklist ng Kagamitan",
+    "zh": "设备清单",
+    "ko": "장비 체크리스트",
+    "th": "รายการตรวจสอบอุปกรณ์",
+    "de": "Ausrüstungs-Checkliste"
+  },
+  "No checklist details available.": {
+    "tl": "Walang available na detalye ng checklist.",
+    "zh": "没有可用的清单详情。",
+    "ko": "사용 가능한 체크리스트 세부 정보가 없습니다.",
+    "th": "ไม่มีรายละเอียดรายการตรวจสอบ",
+    "de": "Keine Checklisten-Details verfügbar."
+  },
+  "Asset ID": {
+    "tl": "Asset ID",
+    "zh": "资产 ID",
+    "ko": "자산 ID",
+    "th": "Asset ID",
+    "de": "Asset-ID"
+  },
+  "Category": {
+    "tl": "Kategorya",
+    "zh": "类别",
+    "ko": "범주",
+    "th": "หมวดหมู่",
+    "de": "Kategorie"
+  },
+  "Type": {
+    "tl": "Uri",
+    "zh": "类型",
+    "ko": "유형",
+    "th": "ประเภท",
+    "de": "Typ"
+  },
+  "Brand": {
+    "tl": "Brand",
+    "zh": "品牌",
+    "ko": "브랜드",
+    "th": "ยี่ห้อ",
+    "de": "Marke"
+  },
+  "Model": {
+    "tl": "Model",
+    "zh": "型号",
+    "ko": "모델",
+    "th": "รุ่น",
+    "de": "Modell"
+  },
+  "Serial Number": {
+    "tl": "Serial Number",
+    "zh": "序列号",
+    "ko": "일련번호",
+    "th": "หมายเลขซีเรียล",
+    "de": "Seriennummer"
+  },
+  "Asset Tag": {
+    "tl": "Asset Tag",
+    "zh": "资产标签",
+    "ko": "자산 태그",
+    "th": "แท็กทรัพย์สิน",
+    "de": "Asset-Kennzeichen"
+  },
+  "Purchase Date": {
+    "tl": "Petsa ng Pagbili",
+    "zh": "购买日期",
+    "ko": "구매일",
+    "th": "วันที่ซื้อ",
+    "de": "Kaufdatum"
+  },
+  "Purchase Cost": {
+    "tl": "Halaga ng Pagbili",
+    "zh": "购买成本",
+    "ko": "구매 비용",
+    "th": "ค่าใช้จ่ายในการซื้อ",
+    "de": "Anschaffungskosten"
+  },
+  "Warranty Expiration": {
+    "tl": "Pagkapaso ng Warranty",
+    "zh": "保修到期",
+    "ko": "보증 만료",
+    "th": "วันหมดอายุการรับประกัน",
+    "de": "Ablauf der Garantie"
+  },
+  "Supplier": {
+    "tl": "Supplier",
+    "zh": "供应商",
+    "ko": "공급업체",
+    "th": "ผู้จัดจำหน่าย",
+    "de": "Lieferant"
+  },
+  "Assigned Employee": {
+    "tl": "Itinalagang Empleyado",
+    "zh": "指定员工",
+    "ko": "지정된 직원",
+    "th": "พนักงานที่ได้รับมอบหมาย",
+    "de": "Zugewiesener Mitarbeiter"
+  },
+  "Location": {
+    "tl": "Lokasyon",
+    "zh": "位置",
+    "ko": "위치",
+    "th": "สถานที่",
+    "de": "Standort"
+  },
+  "IP Address": {
+    "tl": "IP Address",
+    "zh": "IP 地址",
+    "ko": "IP 주소",
+    "th": "ที่อยู่ IP",
+    "de": "IP-Adresse"
+  },
+  "MAC Address": {
+    "tl": "MAC Address",
+    "zh": "MAC 地址",
+    "ko": "MAC 주소",
+    "th": "ที่อยู่ MAC",
+    "de": "MAC-Adresse"
+  },
+  "Operating System": {
+    "tl": "Operating System",
+    "zh": "操作系统",
+    "ko": "운영체제",
+    "th": "ระบบปฏิบัติการ",
+    "de": "Betriebssystem"
+  },
+  "Specifications": {
+    "tl": "Mga Specification",
+    "zh": "规格",
+    "ko": "사양",
+    "th": "ข้อกำหนด",
+    "de": "Spezifikationen"
+  },
+  "Notes": {
+    "tl": "Mga Tala",
+    "zh": "备注",
+    "ko": "메모",
+    "th": "บันทึก",
+    "de": "Notizen"
+  },
+  "Maintenance Due": {
+    "tl": "Nakatakdang Maintenance",
+    "zh": "维护到期",
+    "ko": "유지보수 예정일",
+    "th": "กำหนดการบำรุงรักษา",
+    "de": "Wartung fällig"
+  },
+  "Last Seen": {
+    "tl": "Huling Nakita",
+    "zh": "最后活动",
+    "ko": "마지막 확인",
+    "th": "พบล่าสุด",
+    "de": "Zuletzt gesehen"
+  },
+  "Employee": {
+    "tl": "Empleyado",
+    "zh": "员工",
+    "ko": "직원",
+    "th": "พนักงาน",
+    "de": "Mitarbeiter"
+  },
+  "Device Type": {
+    "tl": "Uri ng Device",
+    "zh": "设备类型",
+    "ko": "장치 유형",
+    "th": "ประเภทอุปกรณ์",
+    "de": "Gerätetyp"
+  },
+  "Enter equipment details and select accessories": {
+    "tl": "Ilagay ang detalye ng kagamitan at pumili ng accessories",
+    "zh": "输入设备详情并选择配件",
+    "ko": "장비 세부 정보를 입력하고 액세서리를 선택하세요",
+    "th": "กรอกรายละเอียดอุปกรณ์และเลือกอุปกรณ์เสริม",
+    "de": "Ausrüstungsdetails eingeben und Zubehör auswählen"
+  },
+  "Edit Equipment": {
+    "tl": "I-edit ang Kagamitan",
+    "zh": "编辑设备",
+    "ko": "장비 수정",
+    "th": "แก้ไขอุปกรณ์",
+    "de": "Ausrüstung bearbeiten"
+  },
+  "Update the selected asset and checklist values": {
+    "tl": "I-update ang napiling asset at mga checklist value",
+    "zh": "更新所选资产和清单数值",
+    "ko": "선택한 자산 및 체크리스트 값을 업데이트하세요",
+    "th": "อัปเดตทรัพย์สินและค่าในรายการตรวจสอบที่เลือก",
+    "de": "Ausgewähltes Asset und Checklistenwerte aktualisieren"
+  },
+  "Update Equipment": {
+    "tl": "I-update ang Kagamitan",
+    "zh": "更新设备",
+    "ko": "장비 업데이트",
+    "th": "อัปเดตอุปกรณ์",
+    "de": "Ausrüstung aktualisieren"
+  },
+  "Are you sure you want to delete this equipment?": {
+    "tl": "Sigurado ka bang gusto mong burahin ang kagamitang ito?",
+    "zh": "确定要删除此设备吗？",
+    "ko": "이 장비를 삭제하시겠습니까?",
+    "th": "คุณแน่ใจหรือไม่ที่จะลบอุปกรณ์นี้?",
+    "de": "Möchten Sie diese Ausrüstung wirklich löschen?"
+  },
+  "Employee name": {
+    "tl": "Pangalan ng empleyado",
+    "zh": "员工姓名",
+    "ko": "직원 이름",
+    "th": "ชื่อพนักงาน",
+    "de": "Name des Mitarbeiters"
+  },
+  "e.g. Accounting Staff": {
+    "tl": "hal. Accounting Staff",
+    "zh": "例如：财务人员",
+    "ko": "예: 회계 담당자",
+    "th": "เช่น เจ้าหน้าที่บัญชี",
+    "de": "z. B. Buchhaltungsmitarbeiter"
+  },
+  "Enter model and specifications": {
+    "tl": "Ilagay ang model at specifications",
+    "zh": "输入型号和规格",
+    "ko": "모델과 사양 입력",
+    "th": "กรอกรุ่นและสเปก",
+    "de": "Modell und Spezifikationen eingeben"
+  },
+  "Serial number": {
+    "tl": "Serial number",
+    "zh": "序列号",
+    "ko": "일련번호",
+    "th": "หมายเลขซีเรียล",
+    "de": "Seriennummer"
+  },
+  "Asset tag": {
+    "tl": "Asset tag",
+    "zh": "资产标签",
+    "ko": "자산 태그",
+    "th": "แท็กทรัพย์สิน",
+    "de": "Asset-Kennzeichen"
+  },
+  "Additional information (software, accessories)": {
+    "tl": "Karagdagang impormasyon (software, accessories)",
+    "zh": "附加信息（软件、配件）",
+    "ko": "추가 정보 (소프트웨어, 액세서리)",
+    "th": "ข้อมูลเพิ่มเติม (ซอฟต์แวร์ อุปกรณ์เสริม)",
+    "de": "Zusätzliche Informationen (Software, Zubehör)"
+  },
+  "Employee signature": {
+    "tl": "Pirma ng empleyado",
+    "zh": "员工签名",
+    "ko": "직원 서명",
+    "th": "ลายเซ็นพนักงาน",
+    "de": "Unterschrift des Mitarbeiters"
+  },
+  "e.g. TS-001": {
+    "tl": "hal. TS-001",
+    "zh": "例如：TS-001",
+    "ko": "예: TS-001",
+    "th": "เช่น TS-001",
+    "de": "z. B. TS-001"
+  },
+  "Office / Person": {
+    "tl": "Opisina / Tao",
+    "zh": "办公室 / 人员",
+    "ko": "사무실 / 담당자",
+    "th": "สำนักงาน / บุคคล",
+    "de": "Büro / Person"
+  },
+  "Subject / Title": {
+    "tl": "Paksa / Pamagat",
+    "zh": "主题 / 标题",
+    "ko": "제목 / 표제",
+    "th": "หัวข้อ / ชื่อเรื่อง",
+    "de": "Betreff / Titel"
+  },
+  "Purpose of the transmittal": {
+    "tl": "Layunin ng transmittal",
+    "zh": "传送目的",
+    "ko": "전달의 목적",
+    "th": "วัตถุประสงค์ของการส่งเอกสาร",
+    "de": "Zweck des Begleitscheins"
+  },
+  "Qty": {
+    "tl": "Dami",
+    "zh": "数量",
+    "ko": "수량",
+    "th": "จำนวน",
+    "de": "Menge"
+  },
+  "Additional remarks": {
+    "tl": "Karagdagang puna",
+    "zh": "附加备注",
+    "ko": "추가 비고",
+    "th": "หมายเหตุเพิ่มเติม",
+    "de": "Zusätzliche Bemerkungen"
+  },
+  "Prepared by": {
+    "tl": "Inihanda ni",
+    "zh": "编制人",
+    "ko": "작성자",
+    "th": "จัดทำโดย",
+    "de": "Erstellt von"
+  },
+  "Checked by": {
+    "tl": "Chineck ni",
+    "zh": "核对人",
+    "ko": "확인자",
+    "th": "ตรวจสอบโดย",
+    "de": "Geprüft von"
+  },
+  "Approved by": {
+    "tl": "Inaprubahan ni",
+    "zh": "批准人",
+    "ko": "승인자",
+    "th": "อนุมัติโดย",
+    "de": "Genehmigt von"
+  },
+  "Equipment specifications": {
+    "tl": "Mga specification ng kagamitan",
+    "zh": "设备规格",
+    "ko": "장비 사양",
+    "th": "ข้อกำหนดอุปกรณ์",
+    "de": "Gerätespezifikationen"
+  },
+  "Monitor details": {
+    "tl": "Detalye ng monitor",
+    "zh": "显示器详情",
+    "ko": "모니터 세부 정보",
+    "th": "รายละเอียดจอภาพ",
+    "de": "Monitor-Details"
+  },
+  "Keyboard details": {
+    "tl": "Detalye ng keyboard",
+    "zh": "键盘详情",
+    "ko": "키보드 세부 정보",
+    "th": "รายละเอียดคีย์บอร์ด",
+    "de": "Tastatur-Details"
+  },
+  "Mouse details": {
+    "tl": "Detalye ng mouse",
+    "zh": "鼠标详情",
+    "ko": "마우스 세부 정보",
+    "th": "รายละเอียดเมาส์",
+    "de": "Maus-Details"
+  },
+  "IT Asset Request Portal": {
+    "tl": "IT Asset Request Portal",
+    "zh": "IT 资产申请门户",
+    "ko": "IT 자산 요청 포털",
+    "th": "พอร์ทัลขอทรัพย์สิน IT",
+    "de": "IT-Asset-Anfrageportal"
+  },
+  "IT Request Portal": {
+    "tl": "IT Request Portal",
+    "zh": "IT 申请门户",
+    "ko": "IT 요청 포털",
+    "th": "พอร์ทัลคำขอ IT",
+    "de": "IT-Anfrageportal"
+  },
+  "Supporting Document": {
+    "tl": "Suportang Dokumento",
+    "zh": "支持文件",
+    "ko": "첨부 문서",
+    "th": "เอกสารประกอบ",
+    "de": "Unterstützendes Dokument"
+  },
+  "Connecting IT Teams Through Smarter Monitoring.": {
+    "tl": "Pagkonekta ng mga IT team sa pamamagitan ng mas matalinong pagmomonitor.",
+    "zh": "通过更智能的监控连接 IT 团队。",
+    "ko": "더 스마트한 모니터링으로 IT 팀을 연결합니다.",
+    "th": "เชื่อมต่อทีม IT ด้วยการติดตามที่ชาญฉลาดยิ่งขึ้น",
+    "de": "IT-Teams durch intelligentere Überwachung vernetzen."
+  },
+  "IT Monitoring System": {
+    "tl": "Sistema sa Pagmomonitor ng IT",
+    "zh": "IT 监控系统",
+    "ko": "IT 모니터링 시스템",
+    "th": "ระบบติดตาม IT",
+    "de": "IT-Überwachungssystem"
+  },
+  "Operational Overview Report": {
+    "tl": "Ulat ng Operational Overview",
+    "zh": "运营概览报告",
+    "ko": "운영 개요 보고서",
+    "th": "รายงานภาพรวมการดำเนินงาน",
+    "de": "Betriebsübersichtsbericht"
+  },
+  "Real-time analytics regarding requested items mapped over current tracking blocks.": {
+    "tl": "Real-time analytics ng mga hiniling na item na naka-map sa kasalukuyang tracking block.",
+    "zh": "基于当前跟踪模块对申请物品进行的实时分析。",
+    "ko": "현재 추적 블록에 매핑된 요청 품목에 대한 실시간 분석.",
+    "th": "การวิเคราะห์แบบเรียลไทม์ของรายการที่ขอ จับคู่กับบล็อกการติดตามปัจจุบัน",
+    "de": "Echtzeitanalysen der angeforderten Artikel, zugeordnet zu den aktuellen Verfolgungsblöcken."
+  },
+  "Today": {
+    "tl": "Ngayon",
+    "zh": "今天",
+    "ko": "오늘",
+    "th": "วันนี้",
+    "de": "Heute"
+  },
+  "This Week": {
+    "tl": "Ngayong Linggo",
+    "zh": "本周",
+    "ko": "이번 주",
+    "th": "สัปดาห์นี้",
+    "de": "Diese Woche"
+  },
+  "This Month": {
+    "tl": "Ngayong Buwan",
+    "zh": "本月",
+    "ko": "이번 달",
+    "th": "เดือนนี้",
+    "de": "Dieser Monat"
+  },
+  "This Year": {
+    "tl": "Ngayong Taon",
+    "zh": "今年",
+    "ko": "올해",
+    "th": "ปีนี้",
+    "de": "Dieses Jahr"
+  },
+  "Waiting for Request Letter": {
+    "tl": "Naghihintay ng Request Letter",
+    "zh": "等待申请函",
+    "ko": "요청서 대기 중",
+    "th": "รอจดหมายคำขอ",
+    "de": "Warten auf Anfrageschreiben"
+  },
+  "For Approval": {
+    "tl": "Para sa Approval",
+    "zh": "待审批",
+    "ko": "승인 대기",
+    "th": "รอการอนุมัติ",
+    "de": "Zur Genehmigung"
+  },
+  "Purchasing (For PO)": {
+    "tl": "Purchasing (Para sa PO)",
+    "zh": "采购（待采购订单）",
+    "ko": "구매 (PO용)",
+    "th": "จัดซื้อ (สำหรับ PO)",
+    "de": "Einkauf (für Bestellung)"
+  },
+  "Waiting for Cheque": {
+    "tl": "Naghihintay ng Cheque",
+    "zh": "等待支票",
+    "ko": "수표 대기 중",
+    "th": "รอเช็ค",
+    "de": "Warten auf Scheck"
+  },
+  "Cheque (For Release)": {
+    "tl": "Cheque (Para sa Release)",
+    "zh": "支票（待发放）",
+    "ko": "수표 (지급용)",
+    "th": "เช็ค (รอจ่าย)",
+    "de": "Scheck (zur Freigabe)"
+  },
+  "For Pick Up": {
+    "tl": "Para sa Pick Up",
+    "zh": "待取件",
+    "ko": "픽업 대기",
+    "th": "รอรับของ",
+    "de": "Zur Abholung"
+  },
+  "Processed": {
+    "tl": "Naproseso na",
+    "zh": "已处理",
+    "ko": "처리됨",
+    "th": "ดำเนินการแล้ว",
+    "de": "Bearbeitet"
+  },
+  "Workflow Pipeline Volume Spike": {
+    "tl": "Biglang Pagtaas ng Volume sa Workflow Pipeline",
+    "zh": "工作流管道量激增",
+    "ko": "워크플로 파이프라인 물량 급증",
+    "th": "ปริมาณงานในขั้นตอนพุ่งสูงขึ้น",
+    "de": "Anstieg des Workflow-Volumens"
+  },
+  "Total Load": {
+    "tl": "Kabuuang Load",
+    "zh": "总负载",
+    "ko": "총 부하",
+    "th": "ปริมาณรวม",
+    "de": "Gesamtlast"
+  },
+  "Request Form": {
+    "tl": "Request Form",
+    "zh": "申请表",
+    "ko": "요청 양식",
+    "th": "แบบฟอร์มคำขอ",
+    "de": "Anfrageformular"
+  },
+  "Employee Full Name": {
+    "tl": "Buong Pangalan ng Empleyado",
+    "zh": "员工全名",
+    "ko": "직원 전체 이름",
+    "th": "ชื่อ-นามสกุลพนักงาน",
+    "de": "Vollständiger Name des Mitarbeiters"
+  },
+  "Type of Asset Requested": {
+    "tl": "Uri ng Asset na Hiniling",
+    "zh": "申请的资产类型",
+    "ko": "요청한 자산 유형",
+    "th": "ประเภททรัพย์สินที่ขอ",
+    "de": "Art des angefragten Assets"
+  },
+  "Department Selection": {
+    "tl": "Pagpili ng Department",
+    "zh": "部门选择",
+    "ko": "부서 선택",
+    "th": "การเลือกแผนก",
+    "de": "Abteilungsauswahl"
+  },
+  "Choose Department": {
+    "tl": "Pumili ng Department",
+    "zh": "选择部门",
+    "ko": "부서 선택",
+    "th": "เลือกแผนก",
+    "de": "Abteilung wählen"
+  },
+  "Accounting": {
+    "tl": "Accounting",
+    "zh": "财务",
+    "ko": "회계",
+    "th": "บัญชี",
+    "de": "Buchhaltung"
+  },
+  "Date": {
+    "tl": "Petsa",
+    "zh": "日期",
+    "ko": "날짜",
+    "th": "วันที่",
+    "de": "Datum"
+  },
+  "Request Letter": {
+    "tl": "Request Letter",
+    "zh": "申请函",
+    "ko": "요청서",
+    "th": "จดหมายคำขอ",
+    "de": "Anfrageschreiben"
+  },
+  "Attach your request letter": {
+    "tl": "I-attach ang iyong request letter",
+    "zh": "附上您的申请函",
+    "ko": "요청서를 첨부하세요",
+    "th": "แนบจดหมายคำขอของคุณ",
+    "de": "Anfrageschreiben anhängen"
+  },
+  "Drag and drop or click to select a digital request image": {
+    "tl": "I-drag and drop o i-click para pumili ng digital na request image",
+    "zh": "拖放或点击选择电子申请图片",
+    "ko": "드래그 앤 드롭하거나 클릭하여 디지털 요청 이미지를 선택하세요",
+    "th": "ลากและวาง หรือคลิกเพื่อเลือกรูปภาพคำขอดิจิทัล",
+    "de": "Per Drag & Drop ziehen oder klicken, um ein digitales Anfragebild auszuwählen"
+  },
+  "No image selected yet": {
+    "tl": "Wala pang napiling image",
+    "zh": "尚未选择图片",
+    "ko": "아직 선택된 이미지가 없습니다",
+    "th": "ยังไม่ได้เลือกรูปภาพ",
+    "de": "Noch kein Bild ausgewählt"
+  },
+  "Commit Asset Profile": {
+    "tl": "I-save ang Asset Profile",
+    "zh": "提交资产档案",
+    "ko": "자산 프로필 확정",
+    "th": "ยืนยันโปรไฟล์ทรัพย์สิน",
+    "de": "Asset-Profil speichern"
+  },
+  "Asset Request": {
+    "tl": "Request ng Asset",
+    "zh": "资产申请",
+    "ko": "자산 요청",
+    "th": "คำขอทรัพย์สิน",
+    "de": "Asset-Anfrage"
+  },
+  "Comprehensive breakdown overview mapping out status progression blocks.": {
+    "tl": "Kumpletong breakdown overview na nagmamapa ng mga status progression block.",
+    "zh": "全面的细分概览，展示各状态推进模块。",
+    "ko": "상태 진행 블록을 매핑한 종합 분석 개요.",
+    "th": "ภาพรวมการแจกแจงอย่างละเอียดที่แสดงขั้นตอนความคืบหน้าของสถานะ",
+    "de": "Ausführliche Übersicht über die Statusfortschrittsblöcke."
+  },
+  "Asset Target": {
+    "tl": "Target na Asset",
+    "zh": "目标资产",
+    "ko": "대상 자산",
+    "th": "ทรัพย์สินเป้าหมาย",
+    "de": "Asset-Ziel"
+  },
+  "Waiting for request letter": {
+    "tl": "Naghihintay ng request letter",
+    "zh": "等待申请函",
+    "ko": "요청서 대기 중",
+    "th": "รอจดหมายคำขอ",
+    "de": "Warten auf Anfrageschreiben"
+  },
+  "For pick up": {
+    "tl": "Para sa pick up",
+    "zh": "待取件",
+    "ko": "픽업 대기",
+    "th": "รอรับของ",
+    "de": "Zur Abholung"
+  },
+  "Waiting for cheque": {
+    "tl": "Naghihintay ng cheque",
+    "zh": "等待支票",
+    "ko": "수표 대기 중",
+    "th": "รอเช็ค",
+    "de": "Warten auf Scheck"
+  },
+  "Update": {
+    "tl": "I-update",
+    "zh": "更新",
+    "ko": "업데이트",
+    "th": "อัปเดต",
+    "de": "Aktualisieren"
+  },
+  "View Profile": {
+    "tl": "Tingnan ang Profile",
+    "zh": "查看档案",
+    "ko": "프로필 보기",
+    "th": "ดูโปรไฟล์",
+    "de": "Profil anzeigen"
+  },
+  "No assets tracked inside active relational database layers.": {
+    "tl": "Walang asset na nasubaybayan sa loob ng aktibong relational database layers.",
+    "zh": "在活动的关系数据库层中未跟踪到任何资产。",
+    "ko": "활성 관계형 데이터베이스 계층에서 추적된 자산이 없습니다.",
+    "th": "ไม่พบทรัพย์สินที่ติดตามในฐานข้อมูลเชิงสัมพันธ์ที่ใช้งานอยู่",
+    "de": "Keine Assets in den aktiven relationalen Datenbankebenen erfasst."
+  },
+  "Processed Request": {
+    "tl": "Naprosesong Request",
+    "zh": "已处理申请",
+    "ko": "처리된 요청",
+    "th": "คำขอที่ดำเนินการแล้ว",
+    "de": "Bearbeitete Anfrage"
+  },
+  "Processed asset requests are stored separately for reporting and audit.": {
+    "tl": "Hiwalay na naka-store ang mga naprosesong request ng asset para sa ulat at audit.",
+    "zh": "已处理的资产申请单独存储，用于报告和审计。",
+    "ko": "처리된 자산 요청은 보고 및 감사를 위해 별도로 저장됩니다.",
+    "th": "คำขอทรัพย์สินที่ดำเนินการแล้วจะถูกจัดเก็บแยกไว้เพื่อการรายงานและตรวจสอบ",
+    "de": "Bearbeitete Asset-Anfragen werden für Berichte und Prüfungen separat gespeichert."
+  },
+  "Type of Asset": {
+    "tl": "Uri ng Asset",
+    "zh": "资产类型",
+    "ko": "자산 유형",
+    "th": "ประเภททรัพย์สิน",
+    "de": "Art des Assets"
+  },
+  "Requested": {
+    "tl": "Hiniling",
+    "zh": "已申请",
+    "ko": "요청됨",
+    "th": "ขอแล้ว",
+    "de": "Angefragt"
+  },
+  "No processed requests found for the selected filters.": {
+    "tl": "Walang nakitang naprosesong request para sa napiling filter.",
+    "zh": "所选筛选条件下未找到已处理的申请。",
+    "ko": "선택한 필터에 해당하는 처리된 요청이 없습니다.",
+    "th": "ไม่พบคำขอที่ดำเนินการแล้วตามตัวกรองที่เลือก",
+    "de": "Keine bearbeiteten Anfragen für die ausgewählten Filter gefunden."
+  },
+  "Accountability": {
+    "tl": "Accountability",
+    "zh": "责任",
+    "ko": "책임",
+    "th": "ความรับผิดชอบ",
+    "de": "Verantwortung"
+  },
+  "Review asset accountability records and track return or turnover actions.": {
+    "tl": "Suriin ang mga accountability record ng asset at subaybayan ang mga aksyon sa pagbabalik o turnover.",
+    "zh": "审查资产责任记录并跟踪归还或移交操作。",
+    "ko": "자산 책임 기록을 검토하고 반납 또는 인계 작업을 추적하세요.",
+    "th": "ตรวจสอบบันทึกความรับผิดชอบของทรัพย์สินและติดตามการคืนหรือการส่งต่อ",
+    "de": "Verantwortungsnachweise für Assets prüfen und Rückgabe- oder Übergabevorgänge verfolgen."
+  },
+  "Asset Type": {
+    "tl": "Uri ng Asset",
+    "zh": "资产类型",
+    "ko": "자산 유형",
+    "th": "ประเภททรัพย์สิน",
+    "de": "Asset-Typ"
+  },
+  "Asset Return": {
+    "tl": "Pagbabalik ng Asset",
+    "zh": "资产归还",
+    "ko": "자산 반납",
+    "th": "การคืนทรัพย์สิน",
+    "de": "Asset-Rückgabe"
+  },
+  "No accountability records found.": {
+    "tl": "Walang nakitang accountability record.",
+    "zh": "未找到责任记录。",
+    "ko": "책임 기록이 없습니다.",
+    "th": "ไม่พบบันทึกความรับผิดชอบ",
+    "de": "Keine Verantwortungsnachweise gefunden."
+  },
+  "Returned Assets": {
+    "tl": "Mga Naibalik na Asset",
+    "zh": "已归还资产",
+    "ko": "반납된 자산",
+    "th": "ทรัพย์สินที่คืนแล้ว",
+    "de": "Zurückgegebene Assets"
+  },
+  "Track returned asset details, condition, and return notes for closed accountability entries.": {
+    "tl": "Subaybayan ang detalye, kondisyon, at mga tala sa pagbabalik ng asset para sa mga nakasarang accountability entry.",
+    "zh": "跟踪已关闭责任记录中已归还资产的详情、状况和归还备注。",
+    "ko": "마감된 책임 항목의 반납 자산 세부 정보, 상태 및 반납 메모를 추적하세요.",
+    "th": "ติดตามรายละเอียด สภาพ และหมายเหตุการคืนทรัพย์สินสำหรับรายการความรับผิดชอบที่ปิดแล้ว",
+    "de": "Details, Zustand und Rückgabenotizen zurückgegebener Assets für abgeschlossene Verantwortungseinträge verfolgen."
+  },
+  "Item Description": {
+    "tl": "Paglalarawan ng Item",
+    "zh": "物品描述",
+    "ko": "품목 설명",
+    "th": "รายละเอียดรายการ",
+    "de": "Artikelbeschreibung"
+  },
+  "Turn Over": {
+    "tl": "Ipasa",
+    "zh": "移交",
+    "ko": "인계",
+    "th": "ส่งต่อ",
+    "de": "Übergeben"
+  },
+  "No stored returned asset records available.": {
+    "tl": "Walang nakaimbak na record ng naibalik na asset.",
+    "zh": "没有已存储的已归还资产记录。",
+    "ko": "저장된 반납 자산 기록이 없습니다.",
+    "th": "ไม่มีบันทึกทรัพย์สินที่คืนที่จัดเก็บไว้",
+    "de": "Keine gespeicherten Datensätze zurückgegebener Assets verfügbar."
+  },
+  "Review assets scheduled for handover with the receiving person's details.": {
+    "tl": "Suriin ang mga asset na nakatakdang ipasa kasama ang detalye ng tatanggap.",
+    "zh": "查看计划移交的资产及接收人详情。",
+    "ko": "인수자 정보와 함께 인계 예정인 자산을 검토하세요.",
+    "th": "ตรวจสอบทรัพย์สินที่กำหนดส่งมอบพร้อมรายละเอียดของผู้รับ",
+    "de": "Assets prüfen, die zur Übergabe mit den Daten der empfangenden Person vorgesehen sind."
+  },
+  "Recipient": {
+    "tl": "Tatanggap",
+    "zh": "接收人",
+    "ko": "수령인",
+    "th": "ผู้รับ",
+    "de": "Empfänger"
+  },
+  "No turnover records found.": {
+    "tl": "Walang nakitang turnover record.",
+    "zh": "未找到移交记录。",
+    "ko": "인계 기록이 없습니다.",
+    "th": "ไม่พบบันทึกการส่งต่อ",
+    "de": "Keine Übergabedatensätze gefunden."
+  },
+  "Accountability Entry": {
+    "tl": "Entry ng Accountability",
+    "zh": "责任记录条目",
+    "ko": "책임 항목",
+    "th": "รายการความรับผิดชอบ",
+    "de": "Verantwortungseintrag"
+  },
+  "Back to Profile": {
+    "tl": "Bumalik sa Profile",
+    "zh": "返回档案",
+    "ko": "프로필로 돌아가기",
+    "th": "กลับไปที่โปรไฟล์",
+    "de": "Zurück zum Profil"
+  },
+  "Request Date": {
+    "tl": "Petsa ng Request",
+    "zh": "申请日期",
+    "ko": "요청일",
+    "th": "วันที่ขอ",
+    "de": "Anfragedatum"
+  },
+  "Processed Date": {
+    "tl": "Petsa ng Pagproseso",
+    "zh": "处理日期",
+    "ko": "처리일",
+    "th": "วันที่ดำเนินการ",
+    "de": "Bearbeitungsdatum"
+  },
+  "Monitor": {
+    "tl": "Monitor",
+    "zh": "显示器",
+    "ko": "모니터",
+    "th": "จอภาพ",
+    "de": "Monitor"
+  },
+  "Mouse": {
+    "tl": "Mouse",
+    "zh": "鼠标",
+    "ko": "마우스",
+    "th": "เมาส์",
+    "de": "Maus"
+  },
+  "Keyboard": {
+    "tl": "Keyboard",
+    "zh": "键盘",
+    "ko": "키보드",
+    "th": "คีย์บอร์ด",
+    "de": "Tastatur"
+  },
+  "Others": {
+    "tl": "Iba pa",
+    "zh": "其他",
+    "ko": "기타",
+    "th": "อื่นๆ",
+    "de": "Sonstiges"
+  },
+  "Select other items": {
+    "tl": "Pumili ng ibang item",
+    "zh": "选择其他物品",
+    "ko": "기타 품목 선택",
+    "th": "เลือกรายการอื่น",
+    "de": "Weitere Artikel auswählen"
+  },
+  "AVR": {
+    "tl": "AVR",
+    "zh": "AVR",
+    "ko": "AVR",
+    "th": "AVR",
+    "de": "AVR"
+  },
+  "WiFi Dongle": {
+    "tl": "WiFi Dongle",
+    "zh": "WiFi 网卡",
+    "ko": "WiFi 동글",
+    "th": "ตัวรับ WiFi",
+    "de": "WLAN-Stick"
+  },
+  "Mousepad": {
+    "tl": "Mousepad",
+    "zh": "鼠标垫",
+    "ko": "마우스패드",
+    "th": "แผ่นรองเมาส์",
+    "de": "Mauspad"
+  },
+  "Cam": {
+    "tl": "Cam",
+    "zh": "摄像头",
+    "ko": "캠",
+    "th": "กล้อง",
+    "de": "Kamera"
+  },
+  "Headset": {
+    "tl": "Headset",
+    "zh": "耳机",
+    "ko": "헤드셋",
+    "th": "หูฟัง",
+    "de": "Headset"
+  },
+  "CPU Rack": {
+    "tl": "CPU Rack",
+    "zh": "CPU 机架",
+    "ko": "CPU 랙",
+    "th": "ตู้ CPU",
+    "de": "CPU-Rack"
+  },
+  "Save Accountability": {
+    "tl": "I-save ang Accountability",
+    "zh": "保存责任记录",
+    "ko": "책임 저장",
+    "th": "บันทึกความรับผิดชอบ",
+    "de": "Verantwortung speichern"
+  },
+  "Cancel": {
+    "tl": "Kanselahin",
+    "zh": "取消",
+    "ko": "취소",
+    "th": "ยกเลิก",
+    "de": "Abbrechen"
+  },
+  "Asset Request Profile": {
+    "tl": "Profile ng Request ng Asset",
+    "zh": "资产申请档案",
+    "ko": "자산 요청 프로필",
+    "th": "โปรไฟล์คำขอทรัพย์สิน",
+    "de": "Asset-Anfrageprofil"
+  },
+  "Print or review the request details.": {
+    "tl": "I-print o suriin ang detalye ng request.",
+    "zh": "打印或查看申请详情。",
+    "ko": "요청 세부 정보를 인쇄하거나 검토하세요.",
+    "th": "พิมพ์หรือตรวจสอบรายละเอียดคำขอ",
+    "de": "Anfragedetails drucken oder prüfen."
+  },
+  "Request Information": {
+    "tl": "Impormasyon ng Request",
+    "zh": "申请信息",
+    "ko": "요청 정보",
+    "th": "ข้อมูลคำขอ",
+    "de": "Anfrageinformationen"
+  },
+  "Employee Name:": {
+    "tl": "Pangalan ng Empleyado:",
+    "zh": "员工姓名：",
+    "ko": "직원 이름:",
+    "th": "ชื่อพนักงาน:",
+    "de": "Name des Mitarbeiters:"
+  },
+  "Recipient:": {
+    "tl": "Tatanggap:",
+    "zh": "接收人：",
+    "ko": "수령인:",
+    "th": "ผู้รับ:",
+    "de": "Empfänger:"
+  },
+  "Recipient Company:": {
+    "tl": "Kumpanya ng Tatanggap:",
+    "zh": "接收人公司：",
+    "ko": "수령인 회사:",
+    "th": "บริษัทของผู้รับ:",
+    "de": "Empfängerunternehmen:"
+  },
+  "Asset Type:": {
+    "tl": "Uri ng Asset:",
+    "zh": "资产类型：",
+    "ko": "자산 유형:",
+    "th": "ประเภททรัพย์สิน:",
+    "de": "Asset-Typ:"
+  },
+  "Department:": {
+    "tl": "Department:",
+    "zh": "部门：",
+    "ko": "부서:",
+    "th": "แผนก:",
+    "de": "Abteilung:"
+  },
+  "Company:": {
+    "tl": "Kumpanya:",
+    "zh": "公司：",
+    "ko": "회사:",
+    "th": "บริษัท:",
+    "de": "Unternehmen:"
+  },
+  "Request Date:": {
+    "tl": "Petsa ng Request:",
+    "zh": "申请日期：",
+    "ko": "요청일:",
+    "th": "วันที่ขอ:",
+    "de": "Anfragedatum:"
+  },
+  "Processed Date:": {
+    "tl": "Petsa ng Pagproseso:",
+    "zh": "处理日期：",
+    "ko": "처리일:",
+    "th": "วันที่ดำเนินการ:",
+    "de": "Bearbeitungsdatum:"
+  },
+  "Current Status:": {
+    "tl": "Kasalukuyang Status:",
+    "zh": "当前状态：",
+    "ko": "현재 상태:",
+    "th": "สถานะปัจจุบัน:",
+    "de": "Aktueller Status:"
+  },
+  "Accountability Snapshot": {
+    "tl": "Snapshot ng Accountability",
+    "zh": "责任快照",
+    "ko": "책임 스냅샷",
+    "th": "ภาพรวมความรับผิดชอบ",
+    "de": "Verantwortungsübersicht"
+  },
+  "Specs:": {
+    "tl": "Specs:",
+    "zh": "规格：",
+    "ko": "사양:",
+    "th": "สเปก:",
+    "de": "Spezifikationen:"
+  },
+  "Serial Number:": {
+    "tl": "Serial Number:",
+    "zh": "序列号：",
+    "ko": "일련번호:",
+    "th": "หมายเลขซีเรียล:",
+    "de": "Seriennummer:"
+  },
+  "Brand / Model:": {
+    "tl": "Brand / Model:",
+    "zh": "品牌 / 型号：",
+    "ko": "브랜드 / 모델:",
+    "th": "ยี่ห้อ / รุ่น:",
+    "de": "Marke / Modell:"
+  },
+  "Monitor / Mouse / Keyboard:": {
+    "tl": "Monitor / Mouse / Keyboard:",
+    "zh": "显示器 / 鼠标 / 键盘：",
+    "ko": "모니터 / 마우스 / 키보드:",
+    "th": "จอภาพ / เมาส์ / คีย์บอร์ด:",
+    "de": "Monitor / Maus / Tastatur:"
+  },
+  "Additional Info:": {
+    "tl": "Karagdagang Impormasyon:",
+    "zh": "附加信息：",
+    "ko": "추가 정보:",
+    "th": "ข้อมูลเพิ่มเติม:",
+    "de": "Zusatzinfo:"
+  },
+  "Turnover Remarks:": {
+    "tl": "Mga Puna sa Turnover:",
+    "zh": "移交备注：",
+    "ko": "인계 비고:",
+    "th": "หมายเหตุการส่งต่อ:",
+    "de": "Übergabebemerkungen:"
+  },
+  "Remarks:": {
+    "tl": "Mga Puna:",
+    "zh": "备注：",
+    "ko": "비고:",
+    "th": "หมายเหตุ:",
+    "de": "Bemerkungen:"
+  },
+  "Request Documents": {
+    "tl": "Mga Dokumento ng Request",
+    "zh": "申请文件",
+    "ko": "요청 문서",
+    "th": "เอกสารคำขอ",
+    "de": "Anfragedokumente"
+  },
+  "Request Letter:": {
+    "tl": "Request Letter:",
+    "zh": "申请函：",
+    "ko": "요청서:",
+    "th": "จดหมายคำขอ:",
+    "de": "Anfrageschreiben:"
+  },
+  "Upload Request Letter": {
+    "tl": "I-upload ang Request Letter",
+    "zh": "上传申请函",
+    "ko": "요청서 업로드",
+    "th": "อัปโหลดจดหมายคำขอ",
+    "de": "Anfrageschreiben hochladen"
+  },
+  "Choose a request letter for this asset request": {
+    "tl": "Pumili ng request letter para sa request ng asset na ito",
+    "zh": "为此资产申请选择申请函",
+    "ko": "이 자산 요청에 대한 요청서를 선택하세요",
+    "th": "เลือกจดหมายคำขอสำหรับคำขอทรัพย์สินนี้",
+    "de": "Anfrageschreiben für diese Asset-Anfrage auswählen"
+  },
+  "No request letter selected yet": {
+    "tl": "Wala pang napiling request letter",
+    "zh": "尚未选择申请函",
+    "ko": "아직 선택된 요청서가 없습니다",
+    "th": "ยังไม่ได้เลือกจดหมายคำขอ",
+    "de": "Noch kein Anfrageschreiben ausgewählt"
+  },
+  "Approval Image:": {
+    "tl": "Approval Image:",
+    "zh": "审批图片：",
+    "ko": "승인 이미지:",
+    "th": "รูปภาพการอนุมัติ:",
+    "de": "Genehmigungsbild:"
+  },
+  "Upload Approval Image": {
+    "tl": "I-upload ang Approval Image",
+    "zh": "上传审批图片",
+    "ko": "승인 이미지 업로드",
+    "th": "อัปโหลดรูปภาพการอนุมัติ",
+    "de": "Genehmigungsbild hochladen"
+  },
+  "Attach your approval image": {
+    "tl": "I-attach ang iyong approval image",
+    "zh": "附上您的审批图片",
+    "ko": "승인 이미지를 첨부하세요",
+    "th": "แนบรูปภาพการอนุมัติของคุณ",
+    "de": "Genehmigungsbild anhängen"
+  },
+  "Choose a boss approval image for this request": {
+    "tl": "Pumili ng approval image ng boss para sa request na ito",
+    "zh": "为此申请选择负责人审批图片",
+    "ko": "이 요청에 대한 상사 승인 이미지를 선택하세요",
+    "th": "เลือกรูปภาพการอนุมัติจากหัวหน้าสำหรับคำขอนี้",
+    "de": "Genehmigungsbild des Vorgesetzten für diese Anfrage auswählen"
+  },
+  "No approval image selected yet": {
+    "tl": "Wala pang napiling approval image",
+    "zh": "尚未选择审批图片",
+    "ko": "아직 선택된 승인 이미지가 없습니다",
+    "th": "ยังไม่ได้เลือกรูปภาพการอนุมัติ",
+    "de": "Noch kein Genehmigungsbild ausgewählt"
+  },
+  "Preview ready to submit.": {
+    "tl": "Handa nang isumite ang preview.",
+    "zh": "预览已就绪，可提交。",
+    "ko": "미리보기가 제출 준비되었습니다.",
+    "th": "ตัวอย่างพร้อมสำหรับการส่ง",
+    "de": "Vorschau bereit zum Absenden."
+  },
+  "Approval image ready to submit.": {
+    "tl": "Handa nang isumite ang approval image.",
+    "zh": "审批图片已就绪，可提交。",
+    "ko": "승인 이미지가 제출 준비되었습니다.",
+    "th": "รูปภาพการอนุมัติพร้อมสำหรับการส่ง",
+    "de": "Genehmigungsbild bereit zum Absenden."
+  },
+  "Transfer Action": {
+    "tl": "Aksyon sa Paglipat",
+    "zh": "转移操作",
+    "ko": "이관 작업",
+    "th": "การดำเนินการโอนย้าย",
+    "de": "Übertragungsaktion"
+  },
+  "Record return or turnover activity for this accountability entry.": {
+    "tl": "I-record ang pagbabalik o turnover activity para sa accountability entry na ito.",
+    "zh": "为此责任记录条目记录归还或移交活动。",
+    "ko": "이 책임 항목에 대한 반납 또는 인계 활동을 기록하세요.",
+    "th": "บันทึกการคืนหรือการส่งต่อสำหรับรายการความรับผิดชอบนี้",
+    "de": "Rückgabe- oder Übergabevorgang für diesen Verantwortungseintrag erfassen."
+  },
+  "Transfer Scope": {
+    "tl": "Saklaw ng Paglipat",
+    "zh": "转移范围",
+    "ko": "이관 범위",
+    "th": "ขอบเขตการโอนย้าย",
+    "de": "Übertragungsumfang"
+  },
+  "Asset only": {
+    "tl": "Asset lang",
+    "zh": "仅资产",
+    "ko": "자산만",
+    "th": "เฉพาะทรัพย์สิน",
+    "de": "Nur Asset"
+  },
+  "Recipient Name": {
+    "tl": "Pangalan ng Tatanggap",
+    "zh": "接收人姓名",
+    "ko": "수령인 이름",
+    "th": "ชื่อผู้รับ",
+    "de": "Name des Empfängers"
+  },
+  "Recipient Company": {
+    "tl": "Kumpanya ng Tatanggap",
+    "zh": "接收人公司",
+    "ko": "수령인 회사",
+    "th": "บริษัทของผู้รับ",
+    "de": "Empfängerunternehmen"
+  },
+  "Return Destination": {
+    "tl": "Destinasyon ng Pagbabalik",
+    "zh": "归还地点",
+    "ko": "반납 장소",
+    "th": "สถานที่คืน",
+    "de": "Rückgabeziel"
+  },
+  "Note": {
+    "tl": "Tala",
+    "zh": "备注",
+    "ko": "메모",
+    "th": "หมายเหตุ",
+    "de": "Hinweis"
+  },
+  "Return Type": {
+    "tl": "Uri ng Pagbabalik",
+    "zh": "归还类型",
+    "ko": "반납 유형",
+    "th": "ประเภทการคืน",
+    "de": "Rückgabetyp"
+  },
+  "Resigned": {
+    "tl": "Nagbitiw",
+    "zh": "已离职",
+    "ko": "퇴사",
+    "th": "ลาออก",
+    "de": "Ausgeschieden"
+  },
+  "Non-Resigned": {
+    "tl": "Hindi Nagbitiw",
+    "zh": "未离职",
+    "ko": "재직 중",
+    "th": "ไม่ได้ลาออก",
+    "de": "Nicht ausgeschieden"
+  },
+  "Asset Condition": {
+    "tl": "Kondisyon ng Asset",
+    "zh": "资产状况",
+    "ko": "자산 상태",
+    "th": "สภาพทรัพย์สิน",
+    "de": "Zustand des Assets"
+  },
+  "Good": {
+    "tl": "Maayos",
+    "zh": "良好",
+    "ko": "양호",
+    "th": "ดี",
+    "de": "Gut"
+  },
+  "Fair": {
+    "tl": "Katamtaman",
+    "zh": "一般",
+    "ko": "보통",
+    "th": "พอใช้",
+    "de": "Befriedigend"
+  },
+  "Poor": {
+    "tl": "Sira",
+    "zh": "差",
+    "ko": "불량",
+    "th": "ไม่ดี",
+    "de": "Schlecht"
+  },
+  "Reason for Return": {
+    "tl": "Dahilan ng Pagbabalik",
+    "zh": "归还原因",
+    "ko": "반납 사유",
+    "th": "เหตุผลในการคืน",
+    "de": "Grund der Rückgabe"
+  },
+  "Project Completion": {
+    "tl": "Pagtatapos ng Proyekto",
+    "zh": "项目完成",
+    "ko": "프로젝트 완료",
+    "th": "โปรเจกต์เสร็จสิ้น",
+    "de": "Projektabschluss"
+  },
+  "Asset Upgrade/Replacement": {
+    "tl": "Upgrade/Pagpapalit ng Asset",
+    "zh": "资产升级/更换",
+    "ko": "자산 업그레이드/교체",
+    "th": "อัปเกรด/เปลี่ยนทรัพย์สิน",
+    "de": "Asset-Upgrade/Ersatz"
+  },
+  "Routing Maintenance": {
+    "tl": "Routine Maintenance",
+    "zh": "例行维护",
+    "ko": "정기 유지보수",
+    "th": "การบำรุงรักษาตามกำหนด",
+    "de": "Routinewartung"
+  },
+  "Equipment Malfunction": {
+    "tl": "Sira ng Kagamitan",
+    "zh": "设备故障",
+    "ko": "장비 고장",
+    "th": "อุปกรณ์ขัดข้อง",
+    "de": "Gerätefehler"
+  },
+  "Other": {
+    "tl": "Iba pa",
+    "zh": "其他",
+    "ko": "기타",
+    "th": "อื่นๆ",
+    "de": "Sonstiges"
+  },
+  "Other reason": {
+    "tl": "Ibang dahilan",
+    "zh": "其他原因",
+    "ko": "기타 사유",
+    "th": "เหตุผลอื่น",
+    "de": "Anderer Grund"
+  },
+  "Return Document (image)": {
+    "tl": "Dokumento ng Pagbabalik (image)",
+    "zh": "归还文件（图片）",
+    "ko": "반납 문서 (이미지)",
+    "th": "เอกสารการคืน (รูปภาพ)",
+    "de": "Rückgabedokument (Bild)"
+  },
+  "Turnover Document (image)": {
+    "tl": "Dokumento ng Turnover (image)",
+    "zh": "移交文件（图片）",
+    "ko": "인계 문서 (이미지)",
+    "th": "เอกสารการส่งต่อ (รูปภาพ)",
+    "de": "Übergabedokument (Bild)"
+  },
+  "Confirm Transfer": {
+    "tl": "Kumpirmahin ang Paglipat",
+    "zh": "确认转移",
+    "ko": "이관 확인",
+    "th": "ยืนยันการโอนย้าย",
+    "de": "Übertragung bestätigen"
+  },
+  "Enter recipient name": {
+    "tl": "Ilagay ang pangalan ng tatanggap",
+    "zh": "输入接收人姓名",
+    "ko": "수령인 이름을 입력하세요",
+    "th": "กรอกชื่อผู้รับ",
+    "de": "Name des Empfängers eingeben"
+  },
+  "Enter recipient company": {
+    "tl": "Ilagay ang kumpanya ng tatanggap",
+    "zh": "输入接收人公司",
+    "ko": "수령인 회사를 입력하세요",
+    "th": "กรอกบริษัทของผู้รับ",
+    "de": "Empfängerunternehmen eingeben"
+  },
+  "Storage": {
+    "tl": "Storage",
+    "zh": "仓库",
+    "ko": "보관소",
+    "th": "คลังเก็บ",
+    "de": "Lager"
+  },
+  "Describe other reason": {
+    "tl": "Ilarawan ang ibang dahilan",
+    "zh": "描述其他原因",
+    "ko": "기타 사유를 설명하세요",
+    "th": "อธิบายเหตุผลอื่น",
+    "de": "Anderen Grund beschreiben"
+  },
+  "Enter notes or transfer details": {
+    "tl": "Ilagay ang mga tala o detalye ng paglipat",
+    "zh": "输入备注或转移详情",
+    "ko": "메모 또는 이관 세부 정보를 입력하세요",
+    "th": "กรอกหมายเหตุหรือรายละเอียดการโอนย้าย",
+    "de": "Notizen oder Übertragungsdetails eingeben"
+  },
+  "Enter return remarks": {
+    "tl": "Ilagay ang mga puna sa pagbabalik",
+    "zh": "输入归还备注",
+    "ko": "반납 비고를 입력하세요",
+    "th": "กรอกหมายเหตุการคืน",
+    "de": "Rückgabebemerkungen eingeben"
+  },
+  "Enter additional turnover remarks": {
+    "tl": "Ilagay ang karagdagang puna sa turnover",
+    "zh": "输入补充移交备注",
+    "ko": "추가 인계 비고를 입력하세요",
+    "th": "กรอกหมายเหตุการส่งต่อเพิ่มเติม",
+    "de": "Zusätzliche Übergabebemerkungen eingeben"
+  },
+  "Turned over by previous owner": {
+    "tl": "Naipasa ng nakaraang may-ari",
+    "zh": "由前任负责人移交",
+    "ko": "이전 소유자가 인계함",
+    "th": "ส่งต่อโดยเจ้าของคนก่อน",
+    "de": "Übergeben vom vorherigen Eigentümer"
+  },
+  "Previous Owner:": {
+    "tl": "Dating May-ari:",
+    "zh": "前任负责人：",
+    "ko": "이전 소유자:",
+    "th": "เจ้าของคนก่อน:",
+    "de": "Vorheriger Eigentümer:"
+  },
+  "Accountability is available only for requests with status \"Processed\" or \"Done\".": {
+    "tl": "Available lang ang accountability para sa mga request na may status na \"Processed\" o \"Done\".",
+    "zh": "只有状态为\"已处理\"或\"已完成\"的申请才能进行责任登记。",
+    "ko": "\"Processed\" 또는 \"Done\" 상태의 요청에만 책임 기능을 사용할 수 있습니다.",
+    "th": "ใช้ความรับผิดชอบได้เฉพาะคำขอที่มีสถานะ \"Processed\" หรือ \"Done\" เท่านั้น",
+    "de": "Verantwortung ist nur für Anfragen mit dem Status „Bearbeitet“ oder „Erledigt“ verfügbar."
+  },
+  "Please complete all accountability fields before saving.": {
+    "tl": "Pakikumpleto ang lahat ng accountability field bago i-save.",
+    "zh": "保存前请填写所有责任字段。",
+    "ko": "저장하기 전에 모든 책임 입력란을 작성하세요.",
+    "th": "กรุณากรอกช่องความรับผิดชอบให้ครบก่อนบันทึก",
+    "de": "Bitte füllen Sie alle Verantwortungsfelder aus, bevor Sie speichern."
+  },
+  "Turned Over": {
+    "tl": "Naipasa na",
+    "zh": "已移交",
+    "ko": "인계 완료",
+    "th": "ส่งต่อแล้ว",
+    "de": "Übergeben"
+  },
+  "Returned": {
+    "tl": "Naibalik",
+    "zh": "已归还",
+    "ko": "반납됨",
+    "th": "คืนแล้ว",
+    "de": "Zurückgegeben"
+  },
+  "Asset request saved successfully.": {
+    "tl": "Matagumpay na na-save ang request ng asset.",
+    "zh": "资产申请已成功保存。",
+    "ko": "자산 요청이 성공적으로 저장되었습니다.",
+    "th": "บันทึกคำขอทรัพย์สินสำเร็จแล้ว",
+    "de": "Asset-Anfrage erfolgreich gespeichert."
+  },
+  "Please fill in all required fields.": {
+    "tl": "Pakipunan ang lahat ng kinakailangang field.",
+    "zh": "请填写所有必填项。",
+    "ko": "필수 입력 항목을 모두 작성하세요.",
+    "th": "กรุณากรอกช่องที่จำเป็นทั้งหมด",
+    "de": "Bitte füllen Sie alle Pflichtfelder aus."
+  },
+  "Request not found.": {
+    "tl": "Hindi nahanap ang request.",
+    "zh": "未找到申请。",
+    "ko": "요청을 찾을 수 없습니다.",
+    "th": "ไม่พบคำขอ",
+    "de": "Anfrage nicht gefunden."
+  },
+  "Cannot upload request image for a processed request.": {
+    "tl": "Hindi maaaring i-upload ang request image para sa naprosesong request.",
+    "zh": "无法为已处理的申请上传申请图片。",
+    "ko": "처리된 요청에는 요청 이미지를 업로드할 수 없습니다.",
+    "th": "ไม่สามารถอัปโหลดรูปภาพคำขอสำหรับคำขอที่ดำเนินการแล้วได้",
+    "de": "Für eine bearbeitete Anfrage kann kein Anfragebild hochgeladen werden."
+  },
+  "Request image already exists and cannot be changed.": {
+    "tl": "May request image na at hindi na ito mababago.",
+    "zh": "申请图片已存在，无法更改。",
+    "ko": "요청 이미지가 이미 있으며 변경할 수 없습니다.",
+    "th": "มีรูปภาพคำขออยู่แล้วและไม่สามารถเปลี่ยนแปลงได้",
+    "de": "Anfragebild ist bereits vorhanden und kann nicht geändert werden."
+  },
+  "Request image uploaded successfully and status set to For Approval.": {
+    "tl": "Matagumpay na na-upload ang request image at naging For Approval ang status.",
+    "zh": "申请图片上传成功，状态已设为待审批。",
+    "ko": "요청 이미지가 업로드되었고 상태가 승인 대기로 설정되었습니다.",
+    "th": "อัปโหลดรูปภาพคำขอสำเร็จและตั้งสถานะเป็นรอการอนุมัติแล้ว",
+    "de": "Anfragebild erfolgreich hochgeladen, Status auf „Zur Genehmigung“ gesetzt."
+  },
+  "Request image could not be saved.": {
+    "tl": "Hindi na-save ang request image.",
+    "zh": "无法保存申请图片。",
+    "ko": "요청 이미지를 저장할 수 없습니다.",
+    "th": "ไม่สามารถบันทึกรูปภาพคำขอได้",
+    "de": "Anfragebild konnte nicht gespeichert werden."
+  },
+  "Upload failed. Please select a valid image.": {
+    "tl": "Nabigo ang upload. Pumili ng valid na image.",
+    "zh": "上传失败。请选择有效的图片。",
+    "ko": "업로드에 실패했습니다. 올바른 이미지를 선택하세요.",
+    "th": "อัปโหลดไม่สำเร็จ กรุณาเลือกรูปภาพที่ถูกต้อง",
+    "de": "Hochladen fehlgeschlagen. Bitte wählen Sie ein gültiges Bild aus."
+  },
+  "No request selected for request image upload.": {
+    "tl": "Walang napiling request para sa pag-upload ng request image.",
+    "zh": "未选择要上传申请图片的申请。",
+    "ko": "요청 이미지를 업로드할 요청이 선택되지 않았습니다.",
+    "th": "ไม่ได้เลือกคำขอสำหรับอัปโหลดรูปภาพคำขอ",
+    "de": "Keine Anfrage für den Upload des Anfragebildes ausgewählt."
+  },
+  "Cannot upload approval image for a processed request.": {
+    "tl": "Hindi maaaring i-upload ang approval image para sa naprosesong request.",
+    "zh": "无法为已处理的申请上传审批图片。",
+    "ko": "처리된 요청에는 승인 이미지를 업로드할 수 없습니다.",
+    "th": "ไม่สามารถอัปโหลดรูปภาพการอนุมัติสำหรับคำขอที่ดำเนินการแล้วได้",
+    "de": "Für eine bearbeitete Anfrage kann kein Genehmigungsbild hochgeladen werden."
+  },
+  "Approval image already exists and cannot be changed.": {
+    "tl": "May approval image na at hindi na ito mababago.",
+    "zh": "审批图片已存在，无法更改。",
+    "ko": "승인 이미지가 이미 있으며 변경할 수 없습니다.",
+    "th": "มีรูปภาพการอนุมัติอยู่แล้วและไม่สามารถเปลี่ยนแปลงได้",
+    "de": "Genehmigungsbild ist bereits vorhanden und kann nicht geändert werden."
+  },
+  "Approval image uploaded successfully and status set to Purchasing (For PO).": {
+    "tl": "Matagumpay na na-upload ang approval image at naging Purchasing (Para sa PO) ang status.",
+    "zh": "审批图片上传成功，状态已设为采购（待采购订单）。",
+    "ko": "승인 이미지가 업로드되었고 상태가 구매 (PO용)로 설정되었습니다.",
+    "th": "อัปโหลดรูปภาพการอนุมัติสำเร็จและตั้งสถานะเป็นจัดซื้อ (สำหรับ PO) แล้ว",
+    "de": "Genehmigungsbild erfolgreich hochgeladen, Status auf „Einkauf (für Bestellung)“ gesetzt."
+  },
+  "Approval image could not be saved.": {
+    "tl": "Hindi na-save ang approval image.",
+    "zh": "无法保存审批图片。",
+    "ko": "승인 이미지를 저장할 수 없습니다.",
+    "th": "ไม่สามารถบันทึกรูปภาพการอนุมัติได้",
+    "de": "Genehmigungsbild konnte nicht gespeichert werden."
+  },
+  "No request selected for approval image upload.": {
+    "tl": "Walang napiling request para sa pag-upload ng approval image.",
+    "zh": "未选择要上传审批图片的申请。",
+    "ko": "승인 이미지를 업로드할 요청이 선택되지 않았습니다.",
+    "th": "ไม่ได้เลือกคำขอสำหรับอัปโหลดรูปภาพการอนุมัติ",
+    "de": "Keine Anfrage für den Upload des Genehmigungsbildes ausgewählt."
+  },
+  "Status updates for Purchasing and Waiting for cheque must be handled through the Purchasing or Accounting pages.": {
+    "tl": "Dapat gawin ang pag-update ng status para sa Purchasing at Waiting for cheque sa Purchasing o Accounting page.",
+    "zh": "采购和等待支票的状态更新必须通过采购或财务页面处理。",
+    "ko": "구매 및 수표 대기 상태의 업데이트는 구매 또는 회계 페이지에서 처리해야 합니다.",
+    "th": "การอัปเดตสถานะสำหรับจัดซื้อและรอเช็คต้องดำเนินการผ่านหน้าจัดซื้อหรือบัญชี",
+    "de": "Statusaktualisierungen für Einkauf und Warten auf Scheck müssen über die Seiten Einkauf oder Buchhaltung erfolgen."
+  },
+  "Request letter is required before advancing the request status.": {
+    "tl": "Kailangan ang request letter bago i-advance ang status ng request.",
+    "zh": "推进申请状态前必须先有申请函。",
+    "ko": "요청 상태를 진행하기 전에 요청서가 필요합니다.",
+    "th": "ต้องมีจดหมายคำขอก่อนจึงจะเลื่อนสถานะคำขอได้",
+    "de": "Anfrageschreiben ist erforderlich, bevor der Anfragestatus weitergeschaltet werden kann."
+  },
+  "Approval image is required before advancing to Purchasing or any later stage.": {
+    "tl": "Kailangan ang approval image bago mag-advance sa Purchasing o sa anumang susunod na yugto.",
+    "zh": "进入采购或之后的阶段前必须先有审批图片。",
+    "ko": "구매 또는 이후 단계로 진행하기 전에 승인 이미지가 필요합니다.",
+    "th": "ต้องมีรูปภาพการอนุมัติก่อนจึงจะเลื่อนไปจัดซื้อหรือขั้นตอนถัดไปได้",
+    "de": "Genehmigungsbild ist erforderlich, bevor zu Einkauf oder einer späteren Phase weitergegangen werden kann."
+  },
+  "Cannot change status to an earlier workflow state.": {
+    "tl": "Hindi maaaring palitan ang status sa naunang workflow state.",
+    "zh": "无法将状态更改为更早的工作流状态。",
+    "ko": "이전 워크플로 상태로 변경할 수 없습니다.",
+    "th": "ไม่สามารถเปลี่ยนสถานะกลับไปยังขั้นตอนก่อนหน้าได้",
+    "de": "Status kann nicht auf einen früheren Workflow-Zustand zurückgesetzt werden."
+  },
+  "Status updated successfully.": {
+    "tl": "Matagumpay na na-update ang status.",
+    "zh": "状态更新成功。",
+    "ko": "상태가 성공적으로 업데이트되었습니다.",
+    "th": "อัปเดตสถานะสำเร็จแล้ว",
+    "de": "Status erfolgreich aktualisiert."
+  },
+  "Request not found or access denied.": {
+    "tl": "Hindi nahanap ang request o walang access.",
+    "zh": "未找到申请或无访问权限。",
+    "ko": "요청을 찾을 수 없거나 접근이 거부되었습니다.",
+    "th": "ไม่พบคำขอหรือไม่มีสิทธิ์เข้าถึง",
+    "de": "Anfrage nicht gefunden oder Zugriff verweigert."
+  },
+  "Accountability information saved.": {
+    "tl": "Na-save ang impormasyon ng accountability.",
+    "zh": "责任信息已保存。",
+    "ko": "책임 정보가 저장되었습니다.",
+    "th": "บันทึกข้อมูลความรับผิดชอบแล้ว",
+    "de": "Verantwortungsinformationen gespeichert."
+  },
+  "Failed to save accountability:": {
+    "tl": "Nabigong i-save ang accountability:",
+    "zh": "保存责任记录失败：",
+    "ko": "책임 정보 저장 실패:",
+    "th": "บันทึกความรับผิดชอบไม่สำเร็จ:",
+    "de": "Verantwortung konnte nicht gespeichert werden:"
+  },
+  "Invalid request selected.": {
+    "tl": "Hindi valid na request ang napili.",
+    "zh": "选择的申请无效。",
+    "ko": "잘못된 요청이 선택되었습니다.",
+    "th": "คำขอที่เลือกไม่ถูกต้อง",
+    "de": "Ungültige Anfrage ausgewählt."
+  },
+  "Return type is required for asset returns.": {
+    "tl": "Kailangan ang uri ng pagbabalik para sa pagbabalik ng asset.",
+    "zh": "资产归还需要选择归还类型。",
+    "ko": "자산 반납에는 반납 유형이 필요합니다.",
+    "th": "ต้องระบุประเภทการคืนสำหรับการคืนทรัพย์สิน",
+    "de": "Rückgabetyp ist für Asset-Rückgaben erforderlich."
+  },
+  "Please select at least one return reason.": {
+    "tl": "Pumili ng kahit isang dahilan ng pagbabalik.",
+    "zh": "请至少选择一个归还原因。",
+    "ko": "반납 사유를 하나 이상 선택하세요.",
+    "th": "กรุณาเลือกเหตุผลการคืนอย่างน้อยหนึ่งข้อ",
+    "de": "Bitte wählen Sie mindestens einen Rückgabegrund aus."
+  },
+  "Transfer activity recorded successfully.": {
+    "tl": "Matagumpay na na-record ang transfer activity.",
+    "zh": "转移活动记录成功。",
+    "ko": "이관 활동이 성공적으로 기록되었습니다.",
+    "th": "บันทึกกิจกรรมการโอนย้ายสำเร็จแล้ว",
+    "de": "Übertragungsvorgang erfolgreich erfasst."
+  },
+  "Invalid transfer action.": {
+    "tl": "Hindi valid na transfer action.",
+    "zh": "无效的转移操作。",
+    "ko": "잘못된 이관 작업입니다.",
+    "th": "การดำเนินการโอนย้ายไม่ถูกต้อง",
+    "de": "Ungültige Übertragungsaktion."
+  },
+  "Purchasing": {
+    "tl": "Purchasing",
+    "zh": "采购",
+    "ko": "구매",
+    "th": "จัดซื้อ",
+    "de": "Einkauf"
+  },
+  "Purchasing PO": {
+    "tl": "Purchasing PO",
+    "zh": "采购订单",
+    "ko": "구매 PO",
+    "th": "จัดซื้อ PO",
+    "de": "Einkauf Bestellung"
+  },
+  "Confirm purchase orders here. Once confirmed, the request moves to Waiting for cheque and becomes visible in the Confirmed PO tab.": {
+    "tl": "Kumpirmahin dito ang mga purchase order. Kapag nakumpirma na, mapupunta ang request sa Waiting for cheque at makikita sa Confirmed PO tab.",
+    "zh": "在此确认采购订单。确认后，申请将转为等待支票状态，并显示在已确认采购订单标签页中。",
+    "ko": "여기에서 구매 주문서를 확인하세요. 확인되면 요청이 수표 대기 상태로 넘어가고 확인된 PO 탭에 표시됩니다.",
+    "th": "ยืนยันใบสั่งซื้อที่นี่ เมื่อยืนยันแล้ว คำขอจะย้ายไปสถานะรอเช็คและแสดงในแท็บ Confirmed PO",
+    "de": "Bestellungen hier bestätigen. Nach der Bestätigung wechselt die Anfrage zu „Warten auf Scheck“ und wird im Tab „Bestätigte Bestellungen“ angezeigt."
+  },
+  "Pending PO": {
+    "tl": "Nakabinbing PO",
+    "zh": "待处理采购订单",
+    "ko": "대기 중인 PO",
+    "th": "PO ที่รอดำเนินการ",
+    "de": "Ausstehende Bestellung"
+  },
+  "Confirmed PO": {
+    "tl": "Nakumpirmang PO",
+    "zh": "已确认采购订单",
+    "ko": "확인된 PO",
+    "th": "PO ที่ยืนยันแล้ว",
+    "de": "Bestätigte Bestellung"
+  },
+  "← Back": {
+    "tl": "← Bumalik",
+    "zh": "← 返回",
+    "ko": "← 뒤로",
+    "th": "← กลับ",
+    "de": "← Zurück"
+  },
+  "No pending purchase orders are available right now.": {
+    "tl": "Walang nakabinbing purchase order sa ngayon.",
+    "zh": "目前没有待处理的采购订单。",
+    "ko": "현재 대기 중인 구매 주문서가 없습니다.",
+    "th": "ขณะนี้ไม่มี PO ที่รอดำเนินการ",
+    "de": "Derzeit sind keine ausstehenden Bestellungen vorhanden."
+  },
+  "ID": {
+    "tl": "ID",
+    "zh": "ID",
+    "ko": "ID",
+    "th": "ID",
+    "de": "ID"
+  },
+  "Confirm PO": {
+    "tl": "Kumpirmahin ang PO",
+    "zh": "确认采购订单",
+    "ko": "PO 확인",
+    "th": "ยืนยัน PO",
+    "de": "Bestellung bestätigen"
+  },
+  "No confirmed purchase orders yet.": {
+    "tl": "Wala pang nakumpirmang purchase order.",
+    "zh": "尚无已确认的采购订单。",
+    "ko": "확인된 구매 주문서가 아직 없습니다.",
+    "th": "ยังไม่มี PO ที่ยืนยันแล้ว",
+    "de": "Noch keine bestätigten Bestellungen."
+  },
+  "Accounting Page": {
+    "tl": "Accounting Page",
+    "zh": "财务页面",
+    "ko": "회계 페이지",
+    "th": "หน้าบัญชี",
+    "de": "Buchhaltungsseite"
+  },
+  "Review request documents before marking cheque release. Request letters and approval images are shown here so accounting has the full context.": {
+    "tl": "Suriin ang mga dokumento ng request bago markahan ang cheque release. Nakikita rito ang mga request letter at approval image upang makita ng accounting ang buong konteksto.",
+    "zh": "在标记支票发放前请审阅申请文件。此处显示申请函和审批图片，方便财务了解完整情况。",
+    "ko": "수표 지급을 표시하기 전에 요청 문서를 검토하세요. 회계가 전체 맥락을 파악할 수 있도록 요청서와 승인 이미지가 여기에 표시됩니다.",
+    "th": "ตรวจสอบเอกสารคำขอก่อนทำเครื่องหมายว่าจ่ายเช็คแล้ว จดหมายคำขอและรูปภาพการอนุมัติแสดงอยู่ที่นี่เพื่อให้ฝ่ายบัญชีเห็นข้อมูลครบถ้วน",
+    "de": "Anfragedokumente vor der Freigabe des Schecks prüfen. Anfrageschreiben und Genehmigungsbilder werden hier angezeigt, damit die Buchhaltung den vollständigen Kontext hat."
+  },
+  "Waiting for Cheque ": {
+    "tl": "Naghihintay ng Cheque",
+    "zh": "等待支票",
+    "ko": "수표 대기 중",
+    "th": "รอเช็ค",
+    "de": "Warten auf Scheck "
+  },
+  "Confirmed Cheque": {
+    "tl": "Nakumpirmang Cheque",
+    "zh": "已确认支票",
+    "ko": "확인된 수표",
+    "th": "เช็คที่ยืนยันแล้ว",
+    "de": "Bestätigter Scheck"
+  },
+  "No accounting requests are available right now.": {
+    "tl": "Walang available na accounting request sa ngayon.",
+    "zh": "目前没有可用的财务申请。",
+    "ko": "현재 회계 요청이 없습니다.",
+    "th": "ขณะนี้ไม่มีคำขอด้านบัญชี",
+    "de": "Derzeit sind keine Buchhaltungsanfragen vorhanden."
+  },
+  "Confirm Cheque": {
+    "tl": "Kumpirmahin ang Cheque",
+    "zh": "确认支票",
+    "ko": "수표 확인",
+    "th": "ยืนยันเช็ค",
+    "de": "Scheck bestätigen"
+  },
+  "No confirmed cheques yet.": {
+    "tl": "Wala pang nakumpirmang cheque.",
+    "zh": "尚无已确认的支票。",
+    "ko": "확인된 수표가 아직 없습니다.",
+    "th": "ยังไม่มีเช็คที่ยืนยันแล้ว",
+    "de": "Noch keine bestätigten Schecks."
+  },
+  "Transmittal Slip": {
+    "tl": "Transmittal Slip",
+    "zh": "传送单",
+    "ko": "전달서",
+    "th": "ใบส่งเอกสาร",
+    "de": "Begleitschein"
+  },
+  "Transmittal Slip - IT Asset Monitoring Management": {
+    "tl": "Transmittal Slip - IT Asset Monitoring Management",
+    "zh": "传送单 - IT 资产监控管理",
+    "ko": "전달서 - IT 자산 모니터링 관리",
+    "th": "ใบส่งเอกสาร - การจัดการการติดตามทรัพย์สิน IT",
+    "de": "Begleitschein – IT-Asset-Überwachungsverwaltung"
+  },
+  "Transmittal slip not found.": {
+    "tl": "Hindi nahanap ang transmittal slip.",
+    "zh": "未找到传送单。",
+    "ko": "전달서를 찾을 수 없습니다.",
+    "th": "ไม่พบใบส่งเอกสาร",
+    "de": "Begleitschein nicht gefunden."
+  },
+  "TRANSMITTAL SLIP": {
+    "tl": "TRANSMITTAL SLIP",
+    "zh": "传送单",
+    "ko": "전달서",
+    "th": "ใบส่งเอกสาร",
+    "de": "BEGLEITSCHEIN"
+  },
+  "Date:": {
+    "tl": "Petsa:",
+    "zh": "日期：",
+    "ko": "날짜:",
+    "th": "วันที่:",
+    "de": "Datum:"
+  },
+  "From:": {
+    "tl": "Mula kay:",
+    "zh": "发件人：",
+    "ko": "보낸 사람:",
+    "th": "จาก:",
+    "de": "Von:"
+  },
+  "Transmittal No.:": {
+    "tl": "Transmittal No.:",
+    "zh": "传送单编号：",
+    "ko": "전달서 번호:",
+    "th": "เลขที่ใบส่งเอกสาร:",
+    "de": "Begleitschein-Nr.:"
+  },
+  "To:": {
+    "tl": "Para kay:",
+    "zh": "收件人：",
+    "ko": "받는 사람:",
+    "th": "ถึง:",
+    "de": "An:"
+  },
+  "Subject:": {
+    "tl": "Paksa:",
+    "zh": "主题：",
+    "ko": "제목:",
+    "th": "หัวข้อ:",
+    "de": "Betreff:"
+  },
+  "Purpose:": {
+    "tl": "Layunin:",
+    "zh": "目的：",
+    "ko": "목적:",
+    "th": "วัตถุประสงค์:",
+    "de": "Zweck:"
+  },
+  "Checked By ": {
+    "tl": "Chineck ni",
+    "zh": "核对人",
+    "ko": "확인자",
+    "th": "ตรวจสอบโดย",
+    "de": "Geprüft von "
+  },
+  "← Back to list": {
+    "tl": "← Bumalik sa listahan",
+    "zh": "← 返回列表",
+    "ko": "← 목록으로 돌아가기",
+    "th": "← กลับไปที่รายการ",
+    "de": "← Zurück zur Liste"
+  },
+  "Print": {
+    "tl": "I-print",
+    "zh": "打印",
+    "ko": "인쇄",
+    "th": "พิมพ์",
+    "de": "Drucken"
+  },
+  "Transmittal Slips - IT Asset Monitoring Management": {
+    "tl": "Transmittal Slips - IT Asset Monitoring Management",
+    "zh": "传送单 - IT 资产监控管理",
+    "ko": "전달서 목록 - IT 자산 모니터링 관리",
+    "th": "ใบส่งเอกสาร - การจัดการการติดตามทรัพย์สิน IT",
+    "de": "Begleitscheine – IT-Asset-Überwachungsverwaltung"
+  },
+  "Transmittal Slip Submissions": {
+    "tl": "Mga Naisumiteng Transmittal Slip",
+    "zh": "传送单提交记录",
+    "ko": "전달서 제출 내역",
+    "th": "รายการใบส่งเอกสารที่ส่งแล้ว",
+    "de": "Begleitschein-Einreichungen"
+  },
+  "New Form": {
+    "tl": "Bagong Form",
+    "zh": "新建表单",
+    "ko": "새 양식",
+    "th": "แบบฟอร์มใหม่",
+    "de": "Neues Formular"
+  },
+  "No transmittal slips recorded yet.": {
+    "tl": "Wala pang naitalang transmittal slip.",
+    "zh": "尚无传送单记录。",
+    "ko": "기록된 전달서가 아직 없습니다.",
+    "th": "ยังไม่มีใบส่งเอกสารที่บันทึกไว้",
+    "de": "Noch keine Begleitscheine erfasst."
+  },
+  "Date Sent ": {
+    "tl": "Petsa ng Pagpapadala",
+    "zh": "发送日期",
+    "ko": "발송일",
+    "th": "วันที่ส่ง",
+    "de": "Versanddatum "
+  },
+  "Delete this transmittal slip?": {
+    "tl": "Burahin ang transmittal slip na ito?",
+    "zh": "删除此传送单？",
+    "ko": "이 전달서를 삭제하시겠습니까?",
+    "th": "ลบใบส่งเอกสารนี้หรือไม่?",
+    "de": "Diesen Begleitschein löschen?"
+  },
+  "Form not found.": {
+    "tl": "Hindi nahanap ang form.",
+    "zh": "未找到表单。",
+    "ko": "양식을 찾을 수 없습니다.",
+    "th": "ไม่พบแบบฟอร์ม",
+    "de": "Formular nicht gefunden."
+  },
+  "Accountability Form": {
+    "tl": "Accountability Form",
+    "zh": "责任表单",
+    "ko": "책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบ",
+    "de": "Verantwortungsformular"
+  },
+  "ACCOUNTABILITY PROPERTY FORM": {
+    "tl": "FORM NG ACCOUNTABILITY SA PROPERTY",
+    "zh": "财产责任表单",
+    "ko": "자산 책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบทรัพย์สิน",
+    "de": "VERANTWORTUNGSFORMULAR FÜR EIGENTUM"
+  },
+  "This form is to be used for recording equipment assigned to employees.": {
+    "tl": "Ginagamit ang form na ito para itala ang kagamitang itinalaga sa mga empleyado.",
+    "zh": "此表单用于记录分配给员工的设备。",
+    "ko": "이 양식은 직원에게 지급된 장비를 기록하는 데 사용합니다.",
+    "th": "ใช้แบบฟอร์มนี้เพื่อบันทึกอุปกรณ์ที่มอบให้พนักงาน",
+    "de": "Dieses Formular dient der Erfassung von Ausrüstung, die Mitarbeitern zugewiesen wurde."
+  },
+  "Form Type:": {
+    "tl": "Uri ng Form:",
+    "zh": "表单类型：",
+    "ko": "양식 유형:",
+    "th": "ประเภทแบบฟอร์ม:",
+    "de": "Formulartyp:"
+  },
+  "Employee:": {
+    "tl": "Empleyado:",
+    "zh": "员工：",
+    "ko": "직원:",
+    "th": "พนักงาน:",
+    "de": "Mitarbeiter:"
+  },
+  "Position:": {
+    "tl": "Posisyon:",
+    "zh": "职位：",
+    "ko": "직책:",
+    "th": "ตำแหน่ง:",
+    "de": "Position:"
+  },
+  "Department/Project:": {
+    "tl": "Department/Project:",
+    "zh": "部门/项目：",
+    "ko": "부서/프로젝트:",
+    "th": "แผนก/โปรเจกต์:",
+    "de": "Abteilung/Projekt:"
+  },
+  "Date:  ": {
+    "tl": "Petsa:",
+    "zh": "日期：",
+    "ko": "날짜:",
+    "th": "วันที่:",
+    "de": "Datum:  "
+  },
+  "ITEM / DESCRIPTION": {
+    "tl": "ITEM / DESCRIPTION",
+    "zh": "物品 / 描述",
+    "ko": "품목 / 설명",
+    "th": "รายการ / รายละเอียด",
+    "de": "ARTIKEL / BESCHREIBUNG"
+  },
+  "Additional Information:": {
+    "tl": "Karagdagang Impormasyon:",
+    "zh": "附加信息：",
+    "ko": "추가 정보:",
+    "th": "ข้อมูลเพิ่มเติม:",
+    "de": "Zusätzliche Informationen:"
+  },
+  "Note:": {
+    "tl": "Tala:",
+    "zh": "备注：",
+    "ko": "메모:",
+    "th": "หมายเหตุ:",
+    "de": "Hinweis:"
+  },
+  "Employee's Signature": {
+    "tl": "Pirma ng Empleyado",
+    "zh": "员工签名",
+    "ko": "직원 서명",
+    "th": "ลายเซ็นพนักงาน",
+    "de": "Unterschrift des Mitarbeiters"
+  },
+  "Checked by ": {
+    "tl": "Chineck ni",
+    "zh": "核对人",
+    "ko": "확인자",
+    "th": "ตรวจสอบโดย",
+    "de": "Geprüft von "
+  },
+  "Noted by": {
+    "tl": "Ninotahan ni",
+    "zh": "备注人",
+    "ko": "확인 메모 작성자",
+    "th": "รับทราบโดย",
+    "de": "Zur Kenntnis genommen von"
+  },
+  "Accountability Forms": {
+    "tl": "Mga Accountability Form",
+    "zh": "责任表单",
+    "ko": "책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบ",
+    "de": "Verantwortungsformulare"
+  },
+  "Accountability Submissions": {
+    "tl": "Mga Naisumiteng Accountability",
+    "zh": "责任表单提交记录",
+    "ko": "책임 양식 제출 내역",
+    "th": "รายการความรับผิดชอบที่ส่งแล้ว",
+    "de": "Verantwortungseinreichungen"
+  },
+  "New Accountability": {
+    "tl": "Bagong Accountability",
+    "zh": "新建责任表单",
+    "ko": "새 책임 양식",
+    "th": "ความรับผิดชอบใหม่",
+    "de": "Neue Verantwortung"
+  },
+  "This page lists accountability submissions only. Transmittal slips are managed in the transmittal module.": {
+    "tl": "Mga naisumiteng accountability lang ang nakalista sa page na ito. Ang mga transmittal slip ay pinamamahalaan sa transmittal module.",
+    "zh": "此页面仅列出责任表单提交记录。传送单在传送模块中管理。",
+    "ko": "이 페이지에는 책임 양식 제출 내역만 표시됩니다. 전달서는 전달 모듈에서 관리합니다.",
+    "th": "หน้านี้แสดงเฉพาะรายการความรับผิดชอบที่ส่งแล้วเท่านั้น ใบส่งเอกสารจัดการในโมดูลใบส่งเอกสาร",
+    "de": "Diese Seite zeigt nur Verantwortungseinreichungen. Begleitscheine werden im Begleitschein-Modul verwaltet."
+  },
+  "No accountability forms recorded yet.": {
+    "tl": "Wala pang naitalang accountability form.",
+    "zh": "尚无责任表单记录。",
+    "ko": "기록된 책임 양식이 아직 없습니다.",
+    "th": "ยังไม่มีแบบฟอร์มความรับผิดชอบที่บันทึกไว้",
+    "de": "Noch keine Verantwortungsformulare erfasst."
+  },
+  "Employee / Position": {
+    "tl": "Empleyado / Posisyon",
+    "zh": "员工 / 职位",
+    "ko": "직원 / 직책",
+    "th": "พนักงาน / ตำแหน่ง",
+    "de": "Mitarbeiter / Position"
+  },
+  "Project / Department": {
+    "tl": "Project / Department",
+    "zh": "项目 / 部门",
+    "ko": "프로젝트 / 부서",
+    "th": "โปรเจกต์ / แผนก",
+    "de": "Projekt / Abteilung"
+  },
+  "Signed By": {
+    "tl": "Pinirmahan ni",
+    "zh": "签署人",
+    "ko": "서명자",
+    "th": "ลงนามโดย",
+    "de": "Unterzeichnet von"
+  },
+  "Created": {
+    "tl": "Ginawa",
+    "zh": "创建时间",
+    "ko": "생성됨",
+    "th": "สร้างเมื่อ",
+    "de": "Erstellt"
+  },
+  "Form Type ": {
+    "tl": "Uri ng Form",
+    "zh": "表单类型",
+    "ko": "양식 유형",
+    "th": "ประเภทแบบฟอร์ม",
+    "de": "Formulartyp "
+  },
+  "Delete this form?": {
+    "tl": "Burahin ang form na ito?",
+    "zh": "删除此表单？",
+    "ko": "이 양식을 삭제하시겠습니까?",
+    "th": "ลบแบบฟอร์มนี้หรือไม่?",
+    "de": "Dieses Formular löschen?"
+  },
+  "Asset return form not found.": {
+    "tl": "Hindi nahanap ang asset return form.",
+    "zh": "未找到资产归还表单。",
+    "ko": "자산 반납 양식을 찾을 수 없습니다.",
+    "th": "ไม่พบแบบฟอร์มการคืนทรัพย์สิน",
+    "de": "Asset-Rückgabeformular nicht gefunden."
+  },
+  "Asset Return Form": {
+    "tl": "Asset Return Form",
+    "zh": "资产归还表单",
+    "ko": "자산 반납 양식",
+    "th": "แบบฟอร์มการคืนทรัพย์สิน",
+    "de": "Asset-Rückgabeformular"
+  },
+  "ASSET RETURN FORM": {
+    "tl": "FORM NG PAGBABALIK NG ASSET",
+    "zh": "资产归还表单",
+    "ko": "자산 반납 양식",
+    "th": "แบบฟอร์มการคืนทรัพย์สิน",
+    "de": "ASSET-RÜCKGABEFORMULAR"
+  },
+  "This form records equipment returned by an employee or end user.": {
+    "tl": "Itinatala ng form na ito ang kagamitang ibinalik ng empleyado o end user.",
+    "zh": "此表单记录由员工或最终用户归还的设备。",
+    "ko": "이 양식은 직원 또는 최종 사용자가 반납한 장비를 기록합니다.",
+    "th": "แบบฟอร์มนี้บันทึกอุปกรณ์ที่พนักงานหรือผู้ใช้งานคืน",
+    "de": "Dieses Formular erfasst Ausrüstung, die von einem Mitarbeiter oder Endnutzer zurückgegeben wurde."
+  },
+  "Date Returned:": {
+    "tl": "Petsa ng Pagbalik:",
+    "zh": "归还日期：",
+    "ko": "반납일:",
+    "th": "วันที่คืน:",
+    "de": "Rückgabedatum:"
+  },
+  "ITEM DESCRIPTION": {
+    "tl": "PAGLALARAWAN NG ITEM",
+    "zh": "物品描述",
+    "ko": "품목 설명",
+    "th": "รายละเอียดรายการ",
+    "de": "ARTIKELBESCHREIBUNG"
+  },
+  "CATEGORY": {
+    "tl": "KATEGORYA",
+    "zh": "类别",
+    "ko": "범주",
+    "th": "หมวดหมู่",
+    "de": "KATEGORIE"
+  },
+  "CONDITION": {
+    "tl": "KONDISYON",
+    "zh": "状况",
+    "ko": "상태",
+    "th": "สภาพ",
+    "de": "ZUSTAND"
+  },
+  "Reason for Return:": {
+    "tl": "Dahilan ng Pagbabalik:",
+    "zh": "归还原因：",
+    "ko": "반납 사유:",
+    "th": "เหตุผลในการคืน:",
+    "de": "Grund der Rückgabe:"
+  },
+  "Remarks:  ": {
+    "tl": "Mga Puna:",
+    "zh": "备注：",
+    "ko": "비고:",
+    "th": "หมายเหตุ:",
+    "de": "Bemerkungen:  "
+  },
+  "RETURN CERTIFICATION": {
+    "tl": "PAGPAPATUNAY NG PAGBABALIK",
+    "zh": "归还确认",
+    "ko": "반납 확인서",
+    "th": "การรับรองการคืน",
+    "de": "RÜCKGABEBESTÄTIGUNG"
+  },
+  "This form confirms the return of the listed equipment and the transfer of responsibility from the employee to the receiving department or representative. All returned items are to be verified and recorded accordingly.": {
+    "tl": "Kinukumpirma ng form na ito ang pagbabalik ng nakalistang kagamitan at ang paglipat ng responsibilidad mula sa empleyado patungo sa tumatanggap na department o kinatawan. Dapat i-verify at itala nang naaayon ang lahat ng naibalik na item.",
+    "zh": "此表单确认所列设备的归还，以及责任从员工转交给接收部门或代表。所有归还物品均须核实并相应记录。",
+    "ko": "이 양식은 나열된 장비의 반납과 직원에서 수령 부서 또는 담당자로의 책임 이전을 확인합니다. 반납된 모든 품목은 그에 따라 확인 및 기록되어야 합니다.",
+    "th": "แบบฟอร์มนี้ยืนยันการคืนอุปกรณ์ที่ระบุและการโอนความรับผิดชอบจากพนักงานไปยังแผนกหรือตัวแทนผู้รับ รายการที่คืนทั้งหมดต้องได้รับการตรวจสอบและบันทึกให้ถูกต้อง",
+    "de": "Dieses Formular bestätigt die Rückgabe der aufgeführten Ausrüstung und die Übertragung der Verantwortung vom Mitarbeiter an die empfangende Abteilung oder Vertretung. Alle zurückgegebenen Artikel sind entsprechend zu prüfen und zu erfassen."
+  },
+  "Returned By": {
+    "tl": "Ibinalik ni",
+    "zh": "归还人",
+    "ko": "반납자",
+    "th": "คืนโดย",
+    "de": "Zurückgegeben von"
+  },
+  "Received By": {
+    "tl": "Tinanggap ni",
+    "zh": "接收人",
+    "ko": "인수자",
+    "th": "รับโดย",
+    "de": "Entgegengenommen von"
+  },
+  "Asset Return Forms - IT Asset Monitoring Management": {
+    "tl": "Mga Asset Return Form - IT Asset Monitoring Management",
+    "zh": "资产归还表单 - IT 资产监控管理",
+    "ko": "자산 반납 양식 - IT 자산 모니터링 관리",
+    "th": "แบบฟอร์มการคืนทรัพย์สิน - การจัดการการติดตามทรัพย์สิน IT",
+    "de": "Asset-Rückgabeformulare – IT-Asset-Überwachungsverwaltung"
+  },
+  "Asset Return Submissions": {
+    "tl": "Mga Naisumiteng Asset Return",
+    "zh": "资产归还提交记录",
+    "ko": "자산 반납 제출 내역",
+    "th": "รายการการคืนทรัพย์สินที่ส่งแล้ว",
+    "de": "Asset-Rückgabeeinreichungen"
+  },
+  "No asset return forms recorded yet.": {
+    "tl": "Wala pang naitalang asset return form.",
+    "zh": "尚无资产归还表单记录。",
+    "ko": "기록된 자산 반납 양식이 아직 없습니다.",
+    "th": "ยังไม่มีแบบฟอร์มการคืนทรัพย์สินที่บันทึกไว้",
+    "de": "Noch keine Asset-Rückgabeformulare erfasst."
+  },
+  "Item": {
+    "tl": "Item",
+    "zh": "物品",
+    "ko": "품목",
+    "th": "รายการ",
+    "de": "Artikel"
+  },
+  "Delete this asset return form?": {
+    "tl": "Burahin ang asset return form na ito?",
+    "zh": "删除此资产归还表单？",
+    "ko": "이 자산 반납 양식을 삭제하시겠습니까?",
+    "th": "ลบแบบฟอร์มการคืนทรัพย์สินนี้หรือไม่?",
+    "de": "Dieses Asset-Rückgabeformular löschen?"
+  },
+  "Dashboard Report": {
+    "tl": "Ulat ng Dashboard",
+    "zh": "仪表板报告",
+    "ko": "대시보드 보고서",
+    "th": "รายงานแดชบอร์ด",
+    "de": "Dashboard-Bericht"
+  },
+  "Dashboard report generated on": {
+    "tl": "Nabuo ang ulat ng dashboard noong",
+    "zh": "仪表板报告生成于",
+    "ko": "대시보드 보고서 생성일:",
+    "th": "สร้างรายงานแดชบอร์ดเมื่อ",
+    "de": "Dashboard-Bericht erstellt am"
+  },
+  "Prepared for internal reporting": {
+    "tl": "Inihanda para sa internal na pag-uulat",
+    "zh": "为内部报告准备",
+    "ko": "내부 보고용으로 작성됨",
+    "th": "จัดทำเพื่อการรายงานภายใน",
+    "de": "Für interne Berichte erstellt"
+  },
+  "Registered equipment": {
+    "tl": "Nakarehistrong kagamitan",
+    "zh": "已登记设备",
+    "ko": "등록된 장비",
+    "th": "อุปกรณ์ที่ลงทะเบียน",
+    "de": "Erfasste Ausrüstung"
+  },
+  "Active Assets": {
+    "tl": "Aktibong Asset",
+    "zh": "在用资产",
+    "ko": "활성 자산",
+    "th": "ทรัพย์สินที่ใช้งานอยู่",
+    "de": "Aktive Assets"
+  },
+  "Currently active": {
+    "tl": "Aktibo ngayon",
+    "zh": "当前在用",
+    "ko": "현재 활성",
+    "th": "กำลังใช้งาน",
+    "de": "Derzeit aktiv"
+  },
+  "Damaged Assets ": {
+    "tl": "Mga Sirang Asset",
+    "zh": "损坏资产",
+    "ko": "손상된 자산",
+    "th": "ทรัพย์สินที่ชำรุด",
+    "de": "Beschädigte Assets "
+  },
+  "Needs attention": {
+    "tl": "Kailangan ng atensyon",
+    "zh": "需要关注",
+    "ko": "주의 필요",
+    "th": "ต้องให้ความสนใจ",
+    "de": "Benötigt Aufmerksamkeit"
+  },
+  "Ready for assignment": {
+    "tl": "Handa nang italaga",
+    "zh": "可分配",
+    "ko": "배정 준비 완료",
+    "th": "พร้อมมอบหมาย",
+    "de": "Bereit zur Zuweisung"
+  },
+  "Summary counts": {
+    "tl": "Buod ng bilang",
+    "zh": "汇总数量",
+    "ko": "요약 수량",
+    "th": "สรุปจำนวน",
+    "de": "Zusammenfassung"
+  },
+  "Metric": {
+    "tl": "Sukatan",
+    "zh": "指标",
+    "ko": "지표",
+    "th": "ตัวชี้วัด",
+    "de": "Kennzahl"
+  },
+  "Count": {
+    "tl": "Bilang",
+    "zh": "数量",
+    "ko": "수",
+    "th": "จำนวน",
+    "de": "Anzahl"
+  },
+  "Accountability Forms ": {
+    "tl": "Mga Accountability Form",
+    "zh": "责任表单",
+    "ko": "책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบ",
+    "de": "Verantwortungsformulare "
+  },
+  "Transmittal Forms": {
+    "tl": "Mga Transmittal Form",
+    "zh": "传送单表单",
+    "ko": "전달서 양식",
+    "th": "แบบฟอร์มใบส่งเอกสาร",
+    "de": "Begleitscheinformulare"
+  },
+  "Asset Return Forms": {
+    "tl": "Mga Asset Return Form",
+    "zh": "资产归还表单",
+    "ko": "자산 반납 양식",
+    "th": "แบบฟอร์มการคืนทรัพย์สิน",
+    "de": "Asset-Rückgabeformulare"
+  },
+  "Maintenance Alerts": {
+    "tl": "Mga Maintenance Alert",
+    "zh": "维护提醒",
+    "ko": "유지보수 알림",
+    "th": "การแจ้งเตือนการบำรุงรักษา",
+    "de": "Wartungswarnungen"
+  },
+  "Maintenance alerts": {
+    "tl": "Mga maintenance alert",
+    "zh": "维护提醒",
+    "ko": "유지보수 알림",
+    "th": "การแจ้งเตือนการบำรุงรักษา",
+    "de": "Wartungswarnungen"
+  },
+  "Recent accountability submissions": {
+    "tl": "Mga kamakailang naisumiteng accountability",
+    "zh": "最近的责任表单提交",
+    "ko": "최근 책임 양식 제출 내역",
+    "th": "รายการความรับผิดชอบที่ส่งล่าสุด",
+    "de": "Neueste Verantwortungseinreichungen"
+  },
+  "No accountability submissions available.": {
+    "tl": "Walang available na naisumiteng accountability.",
+    "zh": "没有可用的责任表单提交记录。",
+    "ko": "사용 가능한 책임 양식 제출 내역이 없습니다.",
+    "th": "ไม่มีรายการความรับผิดชอบที่ส่งแล้ว",
+    "de": "Keine Verantwortungseinreichungen verfügbar."
+  },
+  "Department / Project ": {
+    "tl": "Department / Project",
+    "zh": "部门 / 项目",
+    "ko": "부서 / 프로젝트",
+    "th": "แผนก / โปรเจกต์",
+    "de": "Abteilung / Projekt "
+  },
+  "Items": {
+    "tl": "Mga Item",
+    "zh": "物品",
+    "ko": "품목",
+    "th": "รายการ",
+    "de": "Artikel"
+  },
+  "Recent transmittal slips": {
+    "tl": "Mga kamakailang transmittal slip",
+    "zh": "最近的传送单",
+    "ko": "최근 전달서",
+    "th": "ใบส่งเอกสารล่าสุด",
+    "de": "Neueste Begleitscheine"
+  },
+  "No transmittal slips available.": {
+    "tl": "Walang available na transmittal slip.",
+    "zh": "没有可用的传送单。",
+    "ko": "사용 가능한 전달서가 없습니다.",
+    "th": "ไม่มีใบส่งเอกสารที่พร้อมใช้งาน",
+    "de": "Keine Begleitscheine verfügbar."
+  },
+  "Asset snapshot": {
+    "tl": "Snapshot ng asset",
+    "zh": "资产快照",
+    "ko": "자산 스냅샷",
+    "th": "ภาพรวมทรัพย์สิน",
+    "de": "Asset-Übersicht"
+  },
+  "Asset ID ": {
+    "tl": "Asset ID",
+    "zh": "资产 ID",
+    "ko": "자산 ID",
+    "th": "Asset ID",
+    "de": "Asset-ID "
+  },
+  "← Back to dashboard": {
+    "tl": "← Bumalik sa dashboard",
+    "zh": "← 返回仪表板",
+    "ko": "← 대시보드로 돌아가기",
+    "th": "← กลับไปที่แดชบอร์ด",
+    "de": "← Zurück zum Dashboard"
+  },
+  "Print / Save as PDF": {
+    "tl": "I-print / I-save bilang PDF",
+    "zh": "打印 / 另存为 PDF",
+    "ko": "인쇄 / PDF로 저장",
+    "th": "พิมพ์ / บันทึกเป็น PDF",
+    "de": "Drucken / Als PDF speichern"
+  },
+  "Dashboard": {
+    "tl": "Dashboard",
+    "zh": "仪表板",
+    "ko": "대시보드",
+    "th": "แดชบอร์ด",
+    "de": "Dashboard"
+  },
+  "Tickets": {
+    "tl": "Mga Ticket",
+    "zh": "工单",
+    "ko": "티켓",
+    "th": "ตั๋วงาน",
+    "de": "Tickets"
+  },
+  "New ticket": {
+    "tl": "Bagong ticket",
+    "zh": "新建工单",
+    "ko": "새 티켓",
+    "th": "สร้างตั๋วใหม่",
+    "de": "Neues Ticket"
+  },
+  "Tracking": {
+    "tl": "Pagsubaybay",
+    "zh": "跟踪",
+    "ko": "추적",
+    "th": "การติดตาม",
+    "de": "Verfolgung"
+  },
+  "Account": {
+    "tl": "Account",
+    "zh": "账户",
+    "ko": "계정",
+    "th": "บัญชี",
+    "de": "Konto"
+  },
+  "My account": {
+    "tl": "Aking account",
+    "zh": "我的账户",
+    "ko": "내 계정",
+    "th": "บัญชีของฉัน",
+    "de": "Mein Konto"
+  },
+  "(name, picture, password)": {
+    "tl": "(pangalan, larawan, password)",
+    "zh": "（姓名、头像、密码）",
+    "ko": "(이름, 사진, 비밀번호)",
+    "th": "(ชื่อ, รูป, รหัสผ่าน)",
+    "de": "(Name, Bild, Passwort)"
+  },
+  "IT accounts": {
+    "tl": "Mga IT account",
+    "zh": "IT 账户",
+    "ko": "IT 계정",
+    "th": "บัญชี IT",
+    "de": "IT-Konten"
+  },
+  "(add, edit, delete staff)": {
+    "tl": "(magdagdag, mag-edit, magtanggal ng staff)",
+    "zh": "（添加、编辑、删除员工）",
+    "ko": "(직원 추가, 수정, 삭제)",
+    "th": "(เพิ่ม แก้ไข ลบเจ้าหน้าที่)",
+    "de": "(Mitarbeiter hinzufügen, bearbeiten, löschen)"
+  },
+  "Super IT": {
+    "tl": "Super IT",
+    "zh": "超级 IT",
+    "ko": "슈퍼 IT",
+    "th": "ซูเปอร์ IT",
+    "de": "Super IT"
+  },
+  "IT Staff": {
+    "tl": "IT Staff",
+    "zh": "IT 人员",
+    "ko": "IT 직원",
+    "th": "เจ้าหน้าที่ IT",
+    "de": "IT-Personal"
+  },
+  "Sign out": {
+    "tl": "Mag-sign out",
+    "zh": "退出登录",
+    "ko": "로그아웃",
+    "th": "ออกจากระบบ",
+    "de": "Abmelden"
+  },
+  "Open": {
+    "tl": "Bukas",
+    "zh": "打开",
+    "ko": "열림",
+    "th": "เปิด",
+    "de": "Offen"
+  },
+  "In Progress": {
+    "tl": "Ginagawa",
+    "zh": "处理中",
+    "ko": "진행 중",
+    "th": "กำลังดำเนินการ",
+    "de": "In Bearbeitung"
+  },
+  "On Hold": {
+    "tl": "Naka-hold",
+    "zh": "暂停",
+    "ko": "보류",
+    "th": "พักไว้",
+    "de": "Angehalten"
+  },
+  "Resolved": {
+    "tl": "Nalutas",
+    "zh": "已解决",
+    "ko": "해결됨",
+    "th": "แก้ไขแล้ว",
+    "de": "Gelöst"
+  },
+  "Closed": {
+    "tl": "Sarado",
+    "zh": "已关闭",
+    "ko": "종료됨",
+    "th": "ปิดแล้ว",
+    "de": "Geschlossen"
+  },
+  "Low": {
+    "tl": "Mababa",
+    "zh": "低",
+    "ko": "낮음",
+    "th": "ต่ำ",
+    "de": "Niedrig"
+  },
+  "Medium": {
+    "tl": "Katamtaman",
+    "zh": "中",
+    "ko": "보통",
+    "th": "ปานกลาง",
+    "de": "Mittel"
+  },
+  "High": {
+    "tl": "Mataas",
+    "zh": "高",
+    "ko": "높음",
+    "th": "สูง",
+    "de": "Hoch"
+  },
+  "Critical": {
+    "tl": "Kritikal",
+    "zh": "紧急",
+    "ko": "심각",
+    "th": "วิกฤต",
+    "de": "Kritisch"
+  },
+  "Active": {
+    "tl": "Aktibo",
+    "zh": "活跃",
+    "ko": "활성",
+    "th": "ใช้งาน",
+    "de": "Aktiv"
+  },
+  "Active (not closed)": {
+    "tl": "Aktibo (hindi sarado)",
+    "zh": "活跃（未关闭）",
+    "ko": "활성 (종료 제외)",
+    "th": "ใช้งาน (ยังไม่ปิด)",
+    "de": "Aktiv (nicht geschlossen)"
+  },
+  "All": {
+    "tl": "Lahat",
+    "zh": "全部",
+    "ko": "전체",
+    "th": "ทั้งหมด",
+    "de": "Alle"
+  },
+  "Operational": {
+    "tl": "Gumagana",
+    "zh": "运行正常",
+    "ko": "정상 작동",
+    "th": "ทำงานปกติ",
+    "de": "Betriebsbereit"
+  },
+  "Offline": {
+    "tl": "Offline",
+    "zh": "离线",
+    "ko": "오프라인",
+    "th": "ออฟไลน์",
+    "de": "Offline"
+  },
+  "Deactivated": {
+    "tl": "Na-deactivate",
+    "zh": "已停用",
+    "ko": "비활성화됨",
+    "th": "ปิดใช้งานแล้ว",
+    "de": "Deaktiviert"
+  },
+  "Activate": {
+    "tl": "I-activate",
+    "zh": "启用",
+    "ko": "활성화",
+    "th": "เปิดใช้งาน",
+    "de": "Aktivieren"
+  },
+  "Deactivate": {
+    "tl": "I-deactivate",
+    "zh": "停用",
+    "ko": "비활성화",
+    "th": "ปิดใช้งาน",
+    "de": "Deaktivieren"
+  },
+  "Unassigned": {
+    "tl": "Hindi nakatalaga",
+    "zh": "未分配",
+    "ko": "미지정",
+    "th": "ยังไม่ได้มอบหมาย",
+    "de": "Nicht zugewiesen"
+  },
+  "Anyone": {
+    "tl": "Kahit sino",
+    "zh": "任何人",
+    "ko": "모든 담당자",
+    "th": "ใครก็ได้",
+    "de": "Alle"
+  },
+  "Assigned to": {
+    "tl": "Nakatalaga kay",
+    "zh": "指派给",
+    "ko": "담당자",
+    "th": "มอบหมายให้",
+    "de": "Zugewiesen an"
+  },
+  "Assigned": {
+    "tl": "Nakatalaga",
+    "zh": "已指派",
+    "ko": "담당",
+    "th": "มอบหมายแล้ว",
+    "de": "Zugewiesen"
+  },
+  "Assign to": {
+    "tl": "Italaga kay",
+    "zh": "指派给",
+    "ko": "담당자 지정",
+    "th": "มอบหมายให้",
+    "de": "Zuweisen an"
+  },
+  "Status of": {
+    "tl": "Katayuan ng",
+    "zh": "的状态：",
+    "ko": "의 상태:",
+    "th": "สถานะของ",
+    "de": "Status von"
+  },
+  "Current status:": {
+    "tl": "Kasalukuyang status:",
+    "zh": "当前状态：",
+    "ko": "현재 상태:",
+    "th": "สถานะปัจจุบัน:",
+    "de": "Aktueller Status:"
+  },
+  "Priority": {
+    "tl": "Prayoridad",
+    "zh": "优先级",
+    "ko": "우선순위",
+    "th": "ความสำคัญ",
+    "de": "Priorität"
+  },
+  "Title": {
+    "tl": "Pamagat",
+    "zh": "标题",
+    "ko": "제목",
+    "th": "หัวข้อ",
+    "de": "Titel"
+  },
+  "Title *": {
+    "tl": "Pamagat *",
+    "zh": "标题 *",
+    "ko": "제목 *",
+    "th": "หัวข้อ *",
+    "de": "Titel *"
+  },
+  "Ticket": {
+    "tl": "Ticket",
+    "zh": "工单",
+    "ko": "티켓",
+    "th": "ตั๋ว",
+    "de": "Ticket"
+  },
+  "Age": {
+    "tl": "Edad",
+    "zh": "时长",
+    "ko": "경과 기간",
+    "th": "อายุ",
+    "de": "Alter"
+  },
+  "Asset": {
+    "tl": "Asset",
+    "zh": "资产",
+    "ko": "자산",
+    "th": "ทรัพย์สิน",
+    "de": "Asset"
+  },
+  "Reported by": {
+    "tl": "Iniulat ni",
+    "zh": "报告人",
+    "ko": "신고자",
+    "th": "แจ้งโดย",
+    "de": "Gemeldet von"
+  },
+  "Contact": {
+    "tl": "Contact",
+    "zh": "联系方式",
+    "ko": "연락처",
+    "th": "ช่องทางติดต่อ",
+    "de": "Kontakt"
+  },
+  "Contact (phone / Viber)": {
+    "tl": "Contact (telepono / Viber)",
+    "zh": "联系方式（电话 / Viber）",
+    "ko": "연락처 (전화 / Viber)",
+    "th": "ช่องทางติดต่อ (โทรศัพท์ / Viber)",
+    "de": "Kontakt (Telefon / Viber)"
+  },
+  "Channel": {
+    "tl": "Channel",
+    "zh": "渠道",
+    "ko": "접수 경로",
+    "th": "ช่องทาง",
+    "de": "Kanal"
+  },
+  "How it was reported": {
+    "tl": "Paano iniulat",
+    "zh": "报告方式",
+    "ko": "신고 방법",
+    "th": "แจ้งผ่านช่องทางใด",
+    "de": "Wie gemeldet wurde"
+  },
+  "Logged by": {
+    "tl": "Itinala ni",
+    "zh": "登记人",
+    "ko": "등록자",
+    "th": "บันทึกโดย",
+    "de": "Erfasst von"
+  },
+  "Resolution": {
+    "tl": "Resolusyon",
+    "zh": "解决方案",
+    "ko": "해결 내용",
+    "th": "วิธีแก้ไข",
+    "de": "Lösung"
+  },
+  "Resolution (required for Resolved / Closed)": {
+    "tl": "Resolusyon (kailangan para sa Resolved / Closed)",
+    "zh": "解决方案（已解决 / 已关闭时必填）",
+    "ko": "해결 내용 (해결됨 / 종료 시 필수)",
+    "th": "วิธีแก้ไข (จำเป็นเมื่อแก้ไขแล้ว / ปิดแล้ว)",
+    "de": "Lösung (erforderlich für Gelöst / Geschlossen)"
+  },
+  "Resolution:": {
+    "tl": "Resolusyon:",
+    "zh": "解决方案：",
+    "ko": "해결 내용:",
+    "th": "วิธีแก้ไข:",
+    "de": "Lösung:"
+  },
+  "Note / update": {
+    "tl": "Tala / update",
+    "zh": "备注 / 更新",
+    "ko": "메모 / 업데이트",
+    "th": "บันทึก / อัปเดต",
+    "de": "Notiz / Aktualisierung"
+  },
+  "Updates": {
+    "tl": "Mga update",
+    "zh": "更新记录",
+    "ko": "업데이트",
+    "th": "การอัปเดต",
+    "de": "Aktualisierungen"
+  },
+  "Save update": {
+    "tl": "I-save ang update",
+    "zh": "保存更新",
+    "ko": "업데이트 저장",
+    "th": "บันทึกการอัปเดต",
+    "de": "Aktualisierung speichern"
+  },
+  "Timeline": {
+    "tl": "Timeline",
+    "zh": "时间线",
+    "ko": "타임라인",
+    "th": "ไทม์ไลน์",
+    "de": "Zeitleiste"
+  },
+  "Ticket created": {
+    "tl": "Ginawa ang ticket",
+    "zh": "工单已创建",
+    "ko": "티켓 생성됨",
+    "th": "สร้างตั๋วแล้ว",
+    "de": "Ticket erstellt"
+  },
+  "Details": {
+    "tl": "Mga detalye",
+    "zh": "详情",
+    "ko": "세부 정보",
+    "th": "รายละเอียด",
+    "de": "Details"
+  },
+  "(On Hold)": {
+    "tl": "(Naka-hold)",
+    "zh": "（暂停）",
+    "ko": "(보류)",
+    "th": "(พักไว้)",
+    "de": "(Angehalten)"
+  },
+  "Mark the asset as": {
+    "tl": "Markahan ang asset bilang",
+    "zh": "将资产标记为",
+    "ko": "자산을 다음으로 표시",
+    "th": "ทำเครื่องหมายทรัพย์สินเป็น",
+    "de": "Asset markieren als"
+  },
+  "In Repair": {
+    "tl": "Nasa Pagkukumpuni",
+    "zh": "维修中",
+    "ko": "수리 중",
+    "th": "กำลังซ่อม",
+    "de": "In Reparatur"
+  },
+  "(shows in the dashboard Maintenance list)": {
+    "tl": "(makikita sa Maintenance list ng dashboard)",
+    "zh": "（显示在仪表板的维护列表中）",
+    "ko": "(대시보드의 유지보수 목록에 표시)",
+    "th": "(แสดงในรายการบำรุงรักษาบนแดชบอร์ด)",
+    "de": "(wird in der Wartungsliste des Dashboards angezeigt)"
+  },
+  "When Resolved/Closed, restore the asset": {
+    "tl": "Kapag Resolved/Closed, ibalik ang asset",
+    "zh": "设为已解决/已关闭时，将资产",
+    "ko": "Resolved/Closed 시 자산을",
+    "th": "เมื่อ Resolved/Closed ให้คืนค่าทรัพย์สิน",
+    "de": "Bei Gelöst/Geschlossen das Asset wiederherstellen"
+  },
+  "to": {
+    "tl": "sa",
+    "zh": "恢复为",
+    "ko": "로 되돌리기",
+    "th": "เป็น",
+    "de": "auf"
+  },
+  "Asset (optional)": {
+    "tl": "Asset (opsyonal)",
+    "zh": "资产（可选）",
+    "ko": "자산 (선택)",
+    "th": "ทรัพย์สิน (ไม่บังคับ)",
+    "de": "Asset (optional)"
+  },
+  "No asset / unknown": {
+    "tl": "Walang asset / hindi alam",
+    "zh": "无资产 / 未知",
+    "ko": "자산 없음 / 알 수 없음",
+    "th": "ไม่มีทรัพย์สิน / ไม่ทราบ",
+    "de": "Kein Asset / unbekannt"
+  },
+  "None / not sure": {
+    "tl": "Wala / hindi sigurado",
+    "zh": "无 / 不确定",
+    "ko": "없음 / 잘 모름",
+    "th": "ไม่มี / ไม่แน่ใจ",
+    "de": "Keine / unsicher"
+  },
+  "Type to filter assets…": {
+    "tl": "I-type para i-filter ang mga asset…",
+    "zh": "输入以筛选资产…",
+    "ko": "입력하여 자산 필터링…",
+    "th": "พิมพ์เพื่อกรองทรัพย์สิน…",
+    "de": "Zum Filtern der Assets tippen…"
+  },
+  "Type of problem": {
+    "tl": "Uri ng problema",
+    "zh": "问题类型",
+    "ko": "문제 유형",
+    "th": "ประเภทปัญหา",
+    "de": "Art des Problems"
+  },
+  "Short description *": {
+    "tl": "Maikling paglalarawan *",
+    "zh": "简要描述 *",
+    "ko": "간단한 설명 *",
+    "th": "คำอธิบายสั้น *",
+    "de": "Kurzbeschreibung *"
+  },
+  "How urgent *": {
+    "tl": "Gaano ka-urgent *",
+    "zh": "紧急程度 *",
+    "ko": "긴급도 *",
+    "th": "ความเร่งด่วน *",
+    "de": "Wie dringend *"
+  },
+  "Select urgency": {
+    "tl": "Piliin ang urgency",
+    "zh": "选择紧急程度",
+    "ko": "긴급도 선택",
+    "th": "เลือกความเร่งด่วน",
+    "de": "Dringlichkeit auswählen"
+  },
+  "IT Support": {
+    "tl": "IT Support",
+    "zh": "IT 支持",
+    "ko": "IT 지원",
+    "th": "ฝ่ายสนับสนุน IT",
+    "de": "IT-Support"
+  },
+  "Name *": {
+    "tl": "Pangalan *",
+    "zh": "姓名 *",
+    "ko": "이름 *",
+    "th": "ชื่อ *",
+    "de": "Name *"
+  },
+  "Employee name *": {
+    "tl": "Pangalan ng empleyado *",
+    "zh": "员工姓名 *",
+    "ko": "직원 이름 *",
+    "th": "ชื่อพนักงาน *",
+    "de": "Name des Mitarbeiters *"
+  },
+  "Name used in the report *": {
+    "tl": "Pangalang ginamit sa report *",
+    "zh": "报告中使用的姓名 *",
+    "ko": "신고서에 사용한 이름 *",
+    "th": "ชื่อที่ใช้ในการแจ้ง *",
+    "de": "Im Bericht verwendeter Name *"
+  },
+  "Ticket number *": {
+    "tl": "Numero ng ticket *",
+    "zh": "工单编号 *",
+    "ko": "티켓 번호 *",
+    "th": "หมายเลขตั๋ว *",
+    "de": "Ticketnummer *"
+  },
+  "e.g. TKT-202612-0001": {
+    "tl": "hal. TKT-202612-0001",
+    "zh": "例如 TKT-202612-0001",
+    "ko": "예: TKT-202612-0001",
+    "th": "เช่น TKT-202612-0001",
+    "de": "z. B. TKT-202612-0001"
+  },
+  "e.g. PC won't turn on": {
+    "tl": "hal. Hindi bumubukas ang PC",
+    "zh": "例如：电脑无法开机",
+    "ko": "예: PC가 켜지지 않음",
+    "th": "เช่น เปิดคอมพิวเตอร์ไม่ได้",
+    "de": "z. B. PC lässt sich nicht einschalten"
+  },
+  "What is happening, when it started, error message if any": {
+    "tl": "Ano ang nangyayari, kailan ito nagsimula, error message kung meron",
+    "zh": "发生了什么、何时开始、错误信息（如有）",
+    "ko": "무슨 일이 일어났는지, 언제 시작됐는지, 오류 메시지가 있다면",
+    "th": "เกิดอะไรขึ้น เริ่มเมื่อไร ข้อความแสดงข้อผิดพลาด (ถ้ามี)",
+    "de": "Was passiert, wann hat es begonnen, ggf. Fehlermeldung"
+  },
+  "What was done or found?": {
+    "tl": "Ano ang ginawa o nakita?",
+    "zh": "做了什么或发现了什么？",
+    "ko": "무엇을 했거나 발견했나요?",
+    "th": "ทำอะไรไปหรือพบอะไร",
+    "de": "Was wurde getan oder festgestellt?"
+  },
+  "Email": {
+    "tl": "Email",
+    "zh": "电子邮件",
+    "ko": "이메일",
+    "th": "อีเมล",
+    "de": "E-Mail"
+  },
+  "Email *": {
+    "tl": "Email *",
+    "zh": "电子邮件 *",
+    "ko": "이메일 *",
+    "th": "อีเมล *",
+    "de": "E-Mail *"
+  },
+  "Username": {
+    "tl": "Username",
+    "zh": "用户名",
+    "ko": "사용자 이름",
+    "th": "ชื่อผู้ใช้",
+    "de": "Benutzername"
+  },
+  "Username *": {
+    "tl": "Username *",
+    "zh": "用户名 *",
+    "ko": "사용자 이름 *",
+    "th": "ชื่อผู้ใช้ *",
+    "de": "Benutzername *"
+  },
+  "Full name": {
+    "tl": "Buong pangalan",
+    "zh": "全名",
+    "ko": "전체 이름",
+    "th": "ชื่อ-นามสกุล",
+    "de": "Vollständiger Name"
+  },
+  "Full name *": {
+    "tl": "Buong pangalan *",
+    "zh": "全名 *",
+    "ko": "전체 이름 *",
+    "th": "ชื่อ-นามสกุล *",
+    "de": "Vollständiger Name *"
+  },
+  "Password": {
+    "tl": "Password",
+    "zh": "密码",
+    "ko": "비밀번호",
+    "th": "รหัสผ่าน",
+    "de": "Passwort"
+  },
+  "Current password": {
+    "tl": "Kasalukuyang password",
+    "zh": "当前密码",
+    "ko": "현재 비밀번호",
+    "th": "รหัสผ่านปัจจุบัน",
+    "de": "Aktuelles Passwort"
+  },
+  "Current password:": {
+    "tl": "Kasalukuyang password:",
+    "zh": "当前密码：",
+    "ko": "현재 비밀번호:",
+    "th": "รหัสผ่านปัจจุบัน:",
+    "de": "Aktuelles Passwort:"
+  },
+  "New password": {
+    "tl": "Bagong password",
+    "zh": "新密码",
+    "ko": "새 비밀번호",
+    "th": "รหัสผ่านใหม่",
+    "de": "Neues Passwort"
+  },
+  "Repeat new password": {
+    "tl": "Ulitin ang bagong password",
+    "zh": "重复新密码",
+    "ko": "새 비밀번호 재입력",
+    "th": "ยืนยันรหัสผ่านใหม่",
+    "de": "Neues Passwort wiederholen"
+  },
+  "Show password": {
+    "tl": "Ipakita ang password",
+    "zh": "显示密码",
+    "ko": "비밀번호 표시",
+    "th": "แสดงรหัสผ่าน",
+    "de": "Passwort anzeigen"
+  },
+  "Show passwords": {
+    "tl": "Ipakita ang mga password",
+    "zh": "显示密码",
+    "ko": "비밀번호 표시",
+    "th": "แสดงรหัสผ่าน",
+    "de": "Passwörter anzeigen"
+  },
+  "Login": {
+    "tl": "Mag-login",
+    "zh": "登录",
+    "ko": "로그인",
+    "th": "เข้าสู่ระบบ",
+    "de": "Anmelden"
+  },
+  "IT Staff / Super IT Login": {
+    "tl": "IT Staff / Super IT Login",
+    "zh": "IT 人员 / 超级 IT 登录",
+    "ko": "IT 직원 / 슈퍼 IT 로그인",
+    "th": "เข้าสู่ระบบ IT Staff / Super IT",
+    "de": "Anmeldung IT-Personal / Super IT"
+  },
+  "Invalid username or password.": {
+    "tl": "Mali ang username o password.",
+    "zh": "用户名或密码无效。",
+    "ko": "사용자 이름 또는 비밀번호가 올바르지 않습니다.",
+    "th": "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง",
+    "de": "Ungültiger Benutzername oder Passwort."
+  },
+  "Profile": {
+    "tl": "Profile",
+    "zh": "个人资料",
+    "ko": "프로필",
+    "th": "โปรไฟล์",
+    "de": "Profil"
+  },
+  "Profile picture": {
+    "tl": "Larawan ng profile",
+    "zh": "头像",
+    "ko": "프로필 사진",
+    "th": "รูปโปรไฟล์",
+    "de": "Profilbild"
+  },
+  "Click to view the full picture": {
+    "tl": "I-click para makita ang buong larawan",
+    "zh": "点击查看完整图片",
+    "ko": "클릭하여 전체 사진 보기",
+    "th": "คลิกเพื่อดูรูปเต็ม",
+    "de": "Klicken, um das vollständige Bild anzuzeigen"
+  },
+  "Upload picture": {
+    "tl": "I-upload ang larawan",
+    "zh": "上传图片",
+    "ko": "사진 업로드",
+    "th": "อัปโหลดรูป",
+    "de": "Bild hochladen"
+  },
+  "Remove picture": {
+    "tl": "Alisin ang larawan",
+    "zh": "删除图片",
+    "ko": "사진 삭제",
+    "th": "ลบรูป",
+    "de": "Bild entfernen"
+  },
+  "Remove your profile picture?": {
+    "tl": "Alisin ang iyong profile picture?",
+    "zh": "删除您的头像？",
+    "ko": "프로필 사진을 삭제하시겠습니까?",
+    "th": "ลบรูปโปรไฟล์ของคุณหรือไม่?",
+    "de": "Ihr Profilbild entfernen?"
+  },
+  "JPG, PNG, GIF, or WEBP. Up to 2 MB.": {
+    "tl": "JPG, PNG, GIF, o WEBP. Hanggang 2 MB.",
+    "zh": "JPG、PNG、GIF 或 WEBP，最大 2 MB。",
+    "ko": "JPG, PNG, GIF 또는 WEBP. 최대 2MB.",
+    "th": "JPG, PNG, GIF หรือ WEBP ขนาดไม่เกิน 2 MB",
+    "de": "JPG, PNG, GIF oder WEBP. Bis 2 MB."
+  },
+  "Please choose an image file (up to 2 MB).": {
+    "tl": "Pumili ng image file (hanggang 2 MB).",
+    "zh": "请选择图片文件（最大 2 MB）。",
+    "ko": "이미지 파일을 선택하세요 (최대 2MB).",
+    "th": "โปรดเลือกไฟล์รูปภาพ (ไม่เกิน 2 MB)",
+    "de": "Bitte wählen Sie eine Bilddatei (bis 2 MB)."
+  },
+  "The image must be 2 MB or smaller.": {
+    "tl": "Ang image ay dapat 2 MB o mas maliit.",
+    "zh": "图片必须为 2 MB 或更小。",
+    "ko": "이미지는 2MB 이하여야 합니다.",
+    "th": "รูปภาพต้องมีขนาดไม่เกิน 2 MB",
+    "de": "Das Bild darf höchstens 2 MB groß sein."
+  },
+  "Only JPG, PNG, GIF, or WEBP images are allowed.": {
+    "tl": "Tanging JPG, PNG, GIF, o WEBP images lang ang pinapayagan.",
+    "zh": "仅允许 JPG、PNG、GIF 或 WEBP 图片。",
+    "ko": "JPG, PNG, GIF 또는 WEBP 이미지만 허용됩니다.",
+    "th": "อนุญาตเฉพาะรูปภาพ JPG, PNG, GIF หรือ WEBP",
+    "de": "Nur Bilder im Format JPG, PNG, GIF oder WEBP sind erlaubt."
+  },
+  "Profile picture updated.": {
+    "tl": "Na-update ang profile picture.",
+    "zh": "头像已更新。",
+    "ko": "프로필 사진이 업데이트되었습니다.",
+    "th": "อัปเดตรูปโปรไฟล์แล้ว",
+    "de": "Profilbild aktualisiert."
+  },
+  "Profile picture removed.": {
+    "tl": "Naalis ang profile picture.",
+    "zh": "头像已删除。",
+    "ko": "프로필 사진이 삭제되었습니다.",
+    "th": "ลบรูปโปรไฟล์แล้ว",
+    "de": "Profilbild entfernt."
+  },
+  "Profile saved.": {
+    "tl": "Na-save ang profile.",
+    "zh": "资料已保存。",
+    "ko": "프로필이 저장되었습니다.",
+    "th": "บันทึกโปรไฟล์แล้ว",
+    "de": "Profil gespeichert."
+  },
+  "Password changed.": {
+    "tl": "Napalitan ang password.",
+    "zh": "密码已更改。",
+    "ko": "비밀번호가 변경되었습니다.",
+    "th": "เปลี่ยนรหัสผ่านแล้ว",
+    "de": "Passwort geändert."
+  },
+  "Account settings": {
+    "tl": "Mga setting ng account",
+    "zh": "账户设置",
+    "ko": "계정 설정",
+    "th": "การตั้งค่าบัญชี",
+    "de": "Kontoeinstellungen"
+  },
+  "Account Settings": {
+    "tl": "Mga Setting ng Account",
+    "zh": "账户设置",
+    "ko": "계정 설정",
+    "th": "การตั้งค่าบัญชี",
+    "de": "Kontoeinstellungen"
+  },
+  "You are logged in with the shared “IT” login, so there is no personal profile or password to change here.": {
+    "tl": "Naka-login ka gamit ang shared na “IT” login, kaya walang personal profile o password na mababago dito.",
+    "zh": "您正在使用共享的“IT”登录，因此此处没有可更改的个人资料或密码。",
+    "ko": "공용 “IT” 로그인으로 접속 중이므로 여기에서 개인 프로필이나 비밀번호를 변경할 수 없습니다.",
+    "th": "คุณเข้าสู่ระบบด้วยบัญชี “IT” ที่ใช้ร่วมกัน จึงไม่มีโปรไฟล์ส่วนตัวหรือรหัสผ่านให้เปลี่ยนที่นี่",
+    "de": "Sie sind mit dem gemeinsamen Login „IT“ angemeldet, daher gibt es hier kein persönliches Profil und kein Passwort zum Ändern."
+  },
+  "Ask Super IT to create your own account in IT accounts, then log in with that.": {
+    "tl": "Hilingin sa Super IT na gumawa ng sarili mong account sa IT accounts, at saka mag-login gamit iyon.",
+    "zh": "请让超级 IT 在“IT 账户”中为您创建个人账户，然后使用该账户登录。",
+    "ko": "Super IT에 요청하여 “IT 계정”에서 개인 계정을 만든 후 그 계정으로 로그인하세요.",
+    "th": "ขอให้ Super IT สร้างบัญชีส่วนตัวของคุณในเมนู IT accounts แล้วเข้าสู่ระบบด้วยบัญชีนั้น",
+    "de": "Bitten Sie Super IT, unter IT-Konten ein eigenes Konto anzulegen, und melden Sie sich dann damit an."
+  },
+  "Your password is still temporary. Change it before continuing.": {
+    "tl": "Pansamantala pa rin ang password mo. Palitan ito bago magpatuloy.",
+    "zh": "您的密码仍是临时密码。请先更改后再继续。",
+    "ko": "비밀번호가 아직 임시 비밀번호입니다. 계속하기 전에 변경하세요.",
+    "th": "รหัสผ่านของคุณยังเป็นรหัสชั่วคราว โปรดเปลี่ยนก่อนดำเนินการต่อ",
+    "de": "Ihr Passwort ist noch temporär. Bitte ändern Sie es, bevor Sie fortfahren."
+  },
+  "Account created on": {
+    "tl": "Ginawa ang account noong",
+    "zh": "账户创建于",
+    "ko": "계정 생성일",
+    "th": "สร้างบัญชีเมื่อ",
+    "de": "Konto erstellt am"
+  },
+  "Save profile": {
+    "tl": "I-save ang profile",
+    "zh": "保存资料",
+    "ko": "프로필 저장",
+    "th": "บันทึกโปรไฟล์",
+    "de": "Profil speichern"
+  },
+  "Change password": {
+    "tl": "Palitan ang password",
+    "zh": "更改密码",
+    "ko": "비밀번호 변경",
+    "th": "เปลี่ยนรหัสผ่าน",
+    "de": "Passwort ändern"
+  },
+  "At least 8 characters, with letters and numbers.": {
+    "tl": "Hindi bababa sa 8 karakter, may letra at numero.",
+    "zh": "至少 8 个字符，包括字母和数字。",
+    "ko": "최소 8자, 문자와 숫자 포함.",
+    "th": "อย่างน้อย 8 ตัวอักษร ประกอบด้วยตัวอักษรและตัวเลข",
+    "de": "Mindestens 8 Zeichen, mit Buchstaben und Zahlen."
+  },
+  "Full name is required.": {
+    "tl": "Kailangan ang buong pangalan.",
+    "zh": "必须填写全名。",
+    "ko": "전체 이름을 입력해야 합니다.",
+    "th": "ต้องระบุชื่อ-นามสกุล",
+    "de": "Vollständiger Name ist erforderlich."
+  },
+  "Invalid email.": {
+    "tl": "Hindi wastong email.",
+    "zh": "电子邮件无效。",
+    "ko": "올바르지 않은 이메일입니다.",
+    "th": "อีเมลไม่ถูกต้อง",
+    "de": "Ungültige E-Mail."
+  },
+  "That email is already used by another account.": {
+    "tl": "Ginagamit na ng ibang account ang email na ito.",
+    "zh": "该电子邮件已被其他账户使用。",
+    "ko": "이 이메일은 다른 계정에서 이미 사용 중입니다.",
+    "th": "อีเมลนี้ถูกใช้โดยบัญชีอื่นแล้ว",
+    "de": "Diese E-Mail wird bereits von einem anderen Konto verwendet."
+  },
+  "The current password is incorrect.": {
+    "tl": "Mali ang kasalukuyang password.",
+    "zh": "当前密码不正确。",
+    "ko": "현재 비밀번호가 올바르지 않습니다.",
+    "th": "รหัสผ่านปัจจุบันไม่ถูกต้อง",
+    "de": "Das aktuelle Passwort ist falsch."
+  },
+  "The new passwords do not match.": {
+    "tl": "Hindi magkapareho ang mga bagong password.",
+    "zh": "新密码不一致。",
+    "ko": "새 비밀번호가 일치하지 않습니다.",
+    "th": "รหัสผ่านใหม่ไม่ตรงกัน",
+    "de": "Die neuen Passwörter stimmen nicht überein."
+  },
+  "The new password must be different from the old one.": {
+    "tl": "Dapat iba ang bagong password sa luma.",
+    "zh": "新密码必须与旧密码不同。",
+    "ko": "새 비밀번호는 이전 비밀번호와 달라야 합니다.",
+    "th": "รหัสผ่านใหม่ต้องไม่เหมือนรหัสเดิม",
+    "de": "Das neue Passwort muss sich vom alten unterscheiden."
+  },
+  "Not saved. Please try again.": {
+    "tl": "Hindi na-save. Subukan ulit.",
+    "zh": "未保存，请重试。",
+    "ko": "저장되지 않았습니다. 다시 시도하세요.",
+    "th": "ยังไม่ได้บันทึก โปรดลองอีกครั้ง",
+    "de": "Nicht gespeichert. Bitte versuchen Sie es erneut."
+  },
+  "Ticket logged:": {
+    "tl": "Naitala ang ticket:",
+    "zh": "工单已登记：",
+    "ko": "티켓 등록됨:",
+    "th": "บันทึกตั๋วแล้ว:",
+    "de": "Ticket erfasst:"
+  },
+  "The ticket was not saved. Please try again.": {
+    "tl": "Hindi na-save ang ticket. Subukan ulit.",
+    "zh": "工单未保存，请重试。",
+    "ko": "티켓이 저장되지 않았습니다. 다시 시도하세요.",
+    "th": "ยังไม่ได้บันทึกตั๋ว โปรดลองอีกครั้ง",
+    "de": "Das Ticket wurde nicht gespeichert. Bitte versuchen Sie es erneut."
+  },
+  "Ticket not found.": {
+    "tl": "Hindi nakita ang ticket.",
+    "zh": "未找到工单。",
+    "ko": "티켓을 찾을 수 없습니다.",
+    "th": "ไม่พบตั๋ว",
+    "de": "Ticket nicht gefunden."
+  },
+  "Ticket updated.": {
+    "tl": "Na-update ang ticket.",
+    "zh": "工单已更新。",
+    "ko": "티켓이 업데이트되었습니다.",
+    "th": "อัปเดตตั๋วแล้ว",
+    "de": "Ticket aktualisiert."
+  },
+  "The update was not saved.": {
+    "tl": "Hindi na-save ang update.",
+    "zh": "更新未保存。",
+    "ko": "업데이트가 저장되지 않았습니다.",
+    "th": "ยังไม่ได้บันทึกการอัปเดต",
+    "de": "Die Aktualisierung wurde nicht gespeichert."
+  },
+  "Status updated.": {
+    "tl": "Na-update ang status.",
+    "zh": "状态已更新。",
+    "ko": "상태가 업데이트되었습니다.",
+    "th": "อัปเดตสถานะแล้ว",
+    "de": "Status aktualisiert."
+  },
+  "To mark a ticket Resolved or Closed, open it and write the resolution.": {
+    "tl": "Para markahang Resolved o Closed ang ticket, buksan ito at isulat ang resolusyon.",
+    "zh": "若要将工单标记为已解决或已关闭，请打开工单并填写解决方案。",
+    "ko": "티켓을 해결됨 또는 종료로 표시하려면 티켓을 열고 해결 내용을 작성하세요.",
+    "th": "หากต้องการทำเครื่องหมายตั๋วเป็น Resolved หรือ Closed ให้เปิดตั๋วและเขียนวิธีแก้ไข",
+    "de": "Um ein Ticket als Gelöst oder Geschlossen zu markieren, öffnen Sie es und schreiben Sie die Lösung."
+  },
+  "The status could not be updated.": {
+    "tl": "Hindi na-update ang status.",
+    "zh": "无法更新状态。",
+    "ko": "상태를 업데이트할 수 없습니다.",
+    "th": "ไม่สามารถอัปเดตสถานะได้",
+    "de": "Der Status konnte nicht aktualisiert werden."
+  },
+  "Back to list": {
+    "tl": "Bumalik sa listahan",
+    "zh": "返回列表",
+    "ko": "목록으로 돌아가기",
+    "th": "กลับไปยังรายการ",
+    "de": "Zurück zur Liste"
+  },
+  "Completed (Resolved)": {
+    "tl": "Tapos (Resolved)",
+    "zh": "已完成（已解决）",
+    "ko": "완료 (해결됨)",
+    "th": "เสร็จสิ้น (แก้ไขแล้ว)",
+    "de": "Abgeschlossen (Gelöst)"
+  },
+  "Resolution is required before saving": {
+    "tl": "Kailangan ang resolusyon bago i-save",
+    "zh": "保存前必须填写解决方案",
+    "ko": "저장하기 전에 해결 내용이 필요합니다",
+    "th": "ต้องระบุวิธีแก้ไขก่อนบันทึก",
+    "de": "Lösung ist vor dem Speichern erforderlich"
+  },
+  "Maintenance Tickets": {
+    "tl": "Maintenance Tickets",
+    "zh": "维护工单",
+    "ko": "유지보수 티켓",
+    "th": "ตั๋วบำรุงรักษา",
+    "de": "Wartungstickets"
+  },
+  "Employee complaints and repair requests, logged by IT.": {
+    "tl": "Mga reklamo ng empleyado at request sa pagkukumpuni, itinala ng IT.",
+    "zh": "员工投诉和维修请求，由 IT 登记。",
+    "ko": "직원 불만 및 수리 요청, IT 부서가 등록.",
+    "th": "ข้อร้องเรียนและคำขอซ่อมจากพนักงาน บันทึกโดยฝ่าย IT",
+    "de": "Reklamationen und Reparaturanfragen von Mitarbeitern, von der IT erfasst."
+  },
+  "Ticket no., title, name, asset, department…": {
+    "tl": "Ticket no., pamagat, pangalan, asset, departamento…",
+    "zh": "工单号、标题、姓名、资产、部门…",
+    "ko": "티켓 번호, 제목, 이름, 자산, 부서…",
+    "th": "หมายเลขตั๋ว หัวข้อ ชื่อ ทรัพย์สิน แผนก…",
+    "de": "Ticketnr., Titel, Name, Asset, Abteilung…"
+  },
+  "Search": {
+    "tl": "Maghanap",
+    "zh": "搜索",
+    "ko": "검색",
+    "th": "ค้นหา",
+    "de": "Suchen"
+  },
+  "Apply filters": {
+    "tl": "I-apply ang filters",
+    "zh": "应用筛选",
+    "ko": "필터 적용",
+    "th": "ใช้ตัวกรอง",
+    "de": "Filter anwenden"
+  },
+  "Reset": {
+    "tl": "I-reset",
+    "zh": "重置",
+    "ko": "초기화",
+    "th": "รีเซ็ต",
+    "de": "Zurücksetzen"
+  },
+  "My tickets": {
+    "tl": "Mga ticket ko",
+    "zh": "我的工单",
+    "ko": "내 티켓",
+    "th": "ตั๋วของฉัน",
+    "de": "Meine Tickets"
+  },
+  "No tickets match the filter.": {
+    "tl": "Walang ticket na tumutugma sa filter.",
+    "zh": "没有符合筛选条件的工单。",
+    "ko": "필터와 일치하는 티켓이 없습니다.",
+    "th": "ไม่มีตั๋วที่ตรงกับตัวกรอง",
+    "de": "Keine Tickets entsprechen dem Filter."
+  },
+  "Create a new one": {
+    "tl": "Gumawa ng bago",
+    "zh": "新建一个",
+    "ko": "새로 만들기",
+    "th": "สร้างใหม่",
+    "de": "Neues erstellen"
+  },
+  "ticket(s)": {
+    "tl": "ticket(s)",
+    "zh": "张工单",
+    "ko": "개 티켓",
+    "th": "ตั๋ว",
+    "de": "Ticket(s)"
+  },
+  "Create ticket": {
+    "tl": "Gumawa ng ticket",
+    "zh": "创建工单",
+    "ko": "티켓 만들기",
+    "th": "สร้างตั๋ว",
+    "de": "Ticket erstellen"
+  },
+  "Report Details": {
+    "tl": "Detalye ng Report",
+    "zh": "报告详情",
+    "ko": "신고 세부 정보",
+    "th": "รายละเอียดการแจ้ง",
+    "de": "Berichtsdetails"
+  },
+  "Problem": {
+    "tl": "Problema",
+    "zh": "问题",
+    "ko": "문제",
+    "th": "ปัญหา",
+    "de": "Problem"
+  },
+  "Asset assignment": {
+    "tl": "Pagtatalaga ng asset",
+    "zh": "资产分配",
+    "ko": "자산 할당",
+    "th": "การมอบหมายทรัพย์สิน",
+    "de": "Asset-Zuweisung"
+  },
+  "Log employee complaints or repair requests here (can also be linked to an asset).": {
+    "tl": "I-log dito ang mga reklamo ng empleyado o request sa pagkukumpuni (maaari ring i-link sa asset).",
+    "zh": "在此登记员工投诉或维修请求（也可关联资产）。",
+    "ko": "직원 불만 또는 수리 요청을 여기에 등록하세요 (자산과 연결 가능).",
+    "th": "บันทึกข้อร้องเรียนหรือคำขอซ่อมของพนักงานที่นี่ (ผูกกับทรัพย์สินได้ด้วย)",
+    "de": "Reklamationen oder Reparaturanfragen von Mitarbeitern hier erfassen (kann auch mit einem Asset verknüpft werden)."
+  },
+  "Ticket tracking": {
+    "tl": "Pagsubaybay ng ticket",
+    "zh": "工单跟踪",
+    "ko": "티켓 추적",
+    "th": "การติดตามตั๋ว",
+    "de": "Ticketverfolgung"
+  },
+  "Find a ticket by ticket number, employee name, asset tag, or title, and check where it is in the process.": {
+    "tl": "Hanapin ang ticket gamit ang ticket number, pangalan ng empleyado, asset tag, o pamagat, at tingnan kung nasaan na ito sa proseso.",
+    "zh": "通过工单编号、员工姓名、资产标签或标题查找工单，并查看其处理进度。",
+    "ko": "티켓 번호, 직원 이름, 자산 태그 또는 제목으로 티켓을 찾고 처리 진행 상황을 확인하세요.",
+    "th": "ค้นหาตั๋วด้วยหมายเลขตั๋ว ชื่อพนักงาน แท็กทรัพย์สิน หรือหัวข้อ และตรวจสอบความคืบหน้า",
+    "de": "Ticket anhand der Ticketnummer, des Mitarbeiternamens, des Asset-Kennzeichens oder des Titels finden und den Bearbeitungsstand prüfen."
+  },
+  "No results for": {
+    "tl": "Walang resulta para sa",
+    "zh": "没有找到以下内容的结果：",
+    "ko": "다음에 대한 결과 없음:",
+    "th": "ไม่พบผลลัพธ์สำหรับ",
+    "de": "Keine Ergebnisse für"
+  },
+  "resulta": {
+    "tl": "resulta",
+    "zh": "条结果",
+    "ko": "개 결과",
+    "th": "ผลลัพธ์",
+    "de": "Ergebnisse"
+  },
+  "Last update": {
+    "tl": "Huling update",
+    "zh": "最后更新",
+    "ko": "마지막 업데이트",
+    "th": "อัปเดตล่าสุด",
+    "de": "Letzte Aktualisierung"
+  },
+  "Opened:": {
+    "tl": "Binuksan:",
+    "zh": "开始时间：",
+    "ko": "접수일:",
+    "th": "เปิดเมื่อ:",
+    "de": "Geöffnet:"
+  },
+  "Opened / Age": {
+    "tl": "Binuksan / Edad",
+    "zh": "开始时间 / 时长",
+    "ko": "접수 / 경과 기간",
+    "th": "เปิดเมื่อ / อายุ",
+    "de": "Geöffnet / Alter"
+  },
+  "(on hold)": {
+    "tl": "(naka-hold)",
+    "zh": "（暂停）",
+    "ko": "(보류)",
+    "th": "(พักไว้)",
+    "de": "(angehalten)"
+  },
+  "Track My Report": {
+    "tl": "I-track ang Report ko",
+    "zh": "查询我的报告",
+    "ko": "내 신고 조회",
+    "th": "ติดตามการแจ้งของฉัน",
+    "de": "Meinen Bericht verfolgen"
+  },
+  "Track my report": {
+    "tl": "I-track ang report ko",
+    "zh": "查询我的报告",
+    "ko": "내 신고 조회",
+    "th": "ติดตามการแจ้งของฉัน",
+    "de": "Meinen Bericht verfolgen"
+  },
+  "Enter the ticket number you received after sending your report, and the name you used in it. You will see the current status of your problem.": {
+    "tl": "I-enter ang ticket number na natanggap mo pagkatapos ipadala ang report, at ang pangalang ginamit mo rito. Makikita mo ang kasalukuyang status ng problema mo.",
+    "zh": "请输入提交报告后收到的工单编号，以及报告中使用的姓名。您将看到问题的当前状态。",
+    "ko": "신고 후 받은 티켓 번호와 신고서에 사용한 이름을 입력하세요. 문제의 현재 상태를 확인할 수 있습니다.",
+    "th": "กรอกหมายเลขตั๋วที่ได้รับหลังส่งการแจ้ง และชื่อที่ใช้ในการแจ้ง คุณจะเห็นสถานะปัจจุบันของปัญหา",
+    "de": "Geben Sie die Ticketnummer ein, die Sie nach dem Senden Ihres Berichts erhalten haben, sowie den Namen, den Sie dabei verwendet haben. Sie sehen dann den aktuellen Status Ihres Problems."
+  },
+  "Check status": {
+    "tl": "Tingnan ang status",
+    "zh": "查看状态",
+    "ko": "상태 확인",
+    "th": "ตรวจสอบสถานะ",
+    "de": "Status prüfen"
+  },
+  "Please enter both your ticket number and the name you used in the report.": {
+    "tl": "Pakilagay ang ticket number at ang pangalang ginamit mo sa report.",
+    "zh": "请同时输入工单编号和报告中使用的姓名。",
+    "ko": "티켓 번호와 신고서에 사용한 이름을 모두 입력하세요.",
+    "th": "โปรดกรอกทั้งหมายเลขตั๋วและชื่อที่ใช้ในการแจ้ง",
+    "de": "Bitte geben Sie sowohl Ihre Ticketnummer als auch den im Bericht verwendeten Namen ein."
+  },
+  "No ticket matched that ticket number and name. Please check and try again.": {
+    "tl": "Walang ticket na tumugma sa ticket number at pangalang iyon. Pakisuri at subukan ulit.",
+    "zh": "没有匹配该工单编号和姓名的工单，请检查后重试。",
+    "ko": "입력한 티켓 번호와 이름이 일치하지 않습니다. 확인 후 다시 시도하세요.",
+    "th": "ไม่พบตั๋วที่ตรงกับหมายเลขและชื่อนี้ โปรดตรวจสอบแล้วลองอีกครั้ง",
+    "de": "Kein Ticket mit dieser Ticketnummer und diesem Namen gefunden. Bitte prüfen Sie die Angaben und versuchen Sie es erneut."
+  },
+  "The ticket could not be checked right now. Please try again later.": {
+    "tl": "Hindi ma-check ang ticket ngayon. Subukan ulit mamaya.",
+    "zh": "目前无法查询工单，请稍后再试。",
+    "ko": "지금은 티켓을 확인할 수 없습니다. 나중에 다시 시도하세요.",
+    "th": "ตอนนี้ไม่สามารถตรวจสอบตั๋วได้ โปรดลองอีกครั้งภายหลัง",
+    "de": "Das Ticket kann derzeit nicht geprüft werden. Bitte versuchen Sie es später erneut."
+  },
+  "Report received.": {
+    "tl": "Natanggap ang report.",
+    "zh": "已收到报告。",
+    "ko": "신고가 접수되었습니다.",
+    "th": "ได้รับการแจ้งแล้ว",
+    "de": "Bericht erhalten."
+  },
+  "Back to home": {
+    "tl": "Bumalik sa home",
+    "zh": "返回首页",
+    "ko": "홈으로 돌아가기",
+    "th": "กลับหน้าหลัก",
+    "de": "Zurück zur Startseite"
+  },
+  "Report a Problem / Maintenance": {
+    "tl": "Mag-report ng Problema / Maintenance",
+    "zh": "报告问题 / 维护",
+    "ko": "문제 / 유지보수 신고",
+    "th": "แจ้งปัญหา / บำรุงรักษา",
+    "de": "Problem / Wartung melden"
+  },
+  "Report a Problem": {
+    "tl": "Mag-report ng Problema",
+    "zh": "报告问题",
+    "ko": "문제 신고",
+    "th": "แจ้งปัญหา",
+    "de": "Problem melden"
+  },
+  "Describe the problem with a computer, printer, network, or account. The IT team will see it right away.": {
+    "tl": "Ilarawan ang problema sa computer, printer, network, o account. Agad itong makikita ng IT team.",
+    "zh": "描述电脑、打印机、网络或账户的问题。IT 团队会立即看到。",
+    "ko": "컴퓨터, 프린터, 네트워크 또는 계정의 문제를 설명하세요. IT 팀이 즉시 확인합니다.",
+    "th": "อธิบายปัญหาเกี่ยวกับคอมพิวเตอร์ เครื่องพิมพ์ เครือข่าย หรือบัญชี ทีม IT จะเห็นทันที",
+    "de": "Beschreiben Sie das Problem mit einem Computer, Drucker, Netzwerk oder Konto. Das IT-Team sieht es sofort."
+  },
+  "Send report": {
+    "tl": "Ipadala ang report",
+    "zh": "发送报告",
+    "ko": "신고 보내기",
+    "th": "ส่งการแจ้ง",
+    "de": "Bericht senden"
+  },
+  "Report sent!": {
+    "tl": "Naipadala ang report!",
+    "zh": "报告已发送！",
+    "ko": "신고가 전송되었습니다!",
+    "th": "ส่งการแจ้งแล้ว!",
+    "de": "Bericht gesendet!"
+  },
+  "Report sent. Thank you!": {
+    "tl": "Naipadala ang report. Salamat!",
+    "zh": "报告已发送，谢谢！",
+    "ko": "신고가 전송되었습니다. 감사합니다!",
+    "th": "ส่งการแจ้งแล้ว ขอบคุณ!",
+    "de": "Bericht gesendet. Vielen Dank!"
+  },
+  "Report sent. Ticket no.:": {
+    "tl": "Naipadala ang report. Ticket no.:",
+    "zh": "报告已发送。工单编号：",
+    "ko": "신고가 전송되었습니다. 티켓 번호:",
+    "th": "ส่งการแจ้งแล้ว หมายเลขตั๋ว:",
+    "de": "Bericht gesendet. Ticketnr.:"
+  },
+  "The IT team will attend to it.": {
+    "tl": "Aasikasuhin ito ng IT team.",
+    "zh": "IT 团队会处理此问题。",
+    "ko": "IT 팀이 처리할 예정입니다.",
+    "th": "ทีม IT จะดำเนินการให้",
+    "de": "Das IT-Team kümmert sich darum."
+  },
+  "Your tracking number is below. Please save or write it down so you can check the progress of your report.": {
+    "tl": "Nasa ibaba ang tracking number mo. I-save o isulat ito para ma-check mo ang progress ng report mo.",
+    "zh": "您的跟踪编号如下。请保存或记下，以便查看报告进度。",
+    "ko": "아래는 추적 번호입니다. 신고 진행 상황을 확인할 수 있도록 저장하거나 적어 두세요.",
+    "th": "หมายเลขติดตามของคุณอยู่ด้านล่าง โปรดบันทึกหรือจดไว้เพื่อตรวจสอบความคืบหน้า",
+    "de": "Ihre Verfolgungsnummer finden Sie unten. Bitte speichern oder notieren Sie sie, damit Sie den Fortschritt Ihres Berichts prüfen können."
+  },
+  "Close": {
+    "tl": "Isara",
+    "zh": "关闭",
+    "ko": "닫기",
+    "th": "ปิด",
+    "de": "Schließen"
+  },
+  "The report could not be sent. Please try again later.": {
+    "tl": "Hindi naipadala ang report. Subukan ulit mamaya.",
+    "zh": "报告无法发送，请稍后再试。",
+    "ko": "신고를 전송할 수 없습니다. 나중에 다시 시도하세요.",
+    "th": "ไม่สามารถส่งการแจ้งได้ โปรดลองอีกครั้งภายหลัง",
+    "de": "Der Bericht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut."
+  },
+  "Unified Technology Management": {
+    "tl": "Pinag-isang Pamamahala ng Teknolohiya",
+    "zh": "统一技术管理",
+    "ko": "통합 기술 관리",
+    "th": "การจัดการเทคโนโลยีแบบรวมศูนย์",
+    "de": "Einheitliches Technologiemanagement"
+  },
+  "Tech-Driven Asset Control": {
+    "tl": "Kontrol ng Asset na Pinapatakbo ng Teknolohiya",
+    "zh": "技术驱动的资产管控",
+    "ko": "기술 기반 자산 관리",
+    "th": "การควบคุมทรัพย์สินด้วยเทคโนโลยี",
+    "de": "Technologiegestützte Asset-Kontrolle"
+  },
+  "Driving operational excellence through connected IT intelligence.": {
+    "tl": "Pinapatatag ang operational excellence sa pamamagitan ng konektadong IT intelligence.",
+    "zh": "通过互联的 IT 智能推动卓越运营。",
+    "ko": "연결된 IT 인텔리전스로 운영 우수성을 실현합니다.",
+    "th": "ขับเคลื่อนความเป็นเลิศด้านการดำเนินงานผ่านปัญญา IT ที่เชื่อมโยงกัน",
+    "de": "Betriebliche Exzellenz durch vernetzte IT-Intelligenz vorantreiben."
+  },
+  "Unify hardware asset management and real-time monitoring with streamlined workflows and a dashboard designed for modern IT operations.": {
+    "tl": "Pagsamahin ang hardware asset management at real-time monitoring sa mas maayos na workflow at dashboard para sa modernong IT operations.",
+    "zh": "通过精简的工作流程和为现代 IT 运营设计的仪表板，统一硬件资产管理和实时监控。",
+    "ko": "간소화된 워크플로와 현대적인 IT 운영을 위해 설계된 대시보드로 하드웨어 자산 관리와 실시간 모니터링을 통합하세요.",
+    "th": "รวมการจัดการทรัพย์สินฮาร์ดแวร์และการตรวจสอบแบบเรียลไทม์ไว้ด้วยกัน ด้วยขั้นตอนการทำงานที่คล่องตัวและแดชบอร์ดที่ออกแบบมาเพื่อการดำเนินงาน IT ยุคใหม่",
+    "de": "Hardware-Asset-Management und Echtzeitüberwachung mit optimierten Workflows und einem Dashboard für moderne IT-Abläufe vereinen."
+  },
+  "View Dashboard": {
+    "tl": "Tingnan ang Dashboard",
+    "zh": "查看仪表板",
+    "ko": "대시보드 보기",
+    "th": "ดูแดชบอร์ด",
+    "de": "Dashboard anzeigen"
+  },
+  "Enterprise IT operations preview": {
+    "tl": "Preview ng enterprise IT operations",
+    "zh": "企业 IT 运营预览",
+    "ko": "엔터프라이즈 IT 운영 미리보기",
+    "th": "ตัวอย่างการดำเนินงาน IT ระดับองค์กร",
+    "de": "Vorschau der Unternehmens-IT-Operationen"
+  },
+  "Live dashboard widgets showcase monitoring, accountability, inventory, maintenance, alerts, and analytics in one premium view.": {
+    "tl": "Ipinapakita ng live dashboard widgets ang monitoring, accountability, inventory, maintenance, alerts, at analytics sa iisang premium view.",
+    "zh": "实时仪表板组件在一个高级视图中展示监控、问责、库存、维护、警报和分析。",
+    "ko": "실시간 대시보드 위젯이 모니터링, 책임 관리, 재고, 유지보수, 알림, 분석을 하나의 화면에 보여줍니다.",
+    "th": "วิดเจ็ตแดชบอร์ดแบบเรียลไทม์แสดงการตรวจสอบ ความรับผิดชอบ คลังสินค้า การบำรุงรักษา การแจ้งเตือน และการวิเคราะห์ในมุมมองเดียว",
+    "de": "Live-Dashboard-Widgets zeigen Überwachung, Verantwortung, Bestand, Wartung, Warnungen und Analysen in einer Ansicht."
+  },
+  "System Status": {
+    "tl": "Status ng System",
+    "zh": "系统状态",
+    "ko": "시스템 상태",
+    "th": "สถานะระบบ",
+    "de": "Systemstatus"
+  },
+  "Active Requests": {
+    "tl": "Aktibong Request",
+    "zh": "进行中的请求",
+    "ko": "진행 중인 요청",
+    "th": "คำขอที่ใช้งานอยู่",
+    "de": "Aktive Anfragen"
+  },
+  "Activity": {
+    "tl": "Aktibidad",
+    "zh": "活动",
+    "ko": "활동",
+    "th": "กิจกรรม",
+    "de": "Aktivität"
+  },
+  "FOR PO": {
+    "tl": "PARA SA PO",
+    "zh": "待 PO",
+    "ko": "PO 대기",
+    "th": "รอ PO",
+    "de": "FÜR BESTELLUNG"
+  },
+  "FOR CHEQUE": {
+    "tl": "PARA SA CHEQUE",
+    "zh": "待支票",
+    "ko": "수표 대기",
+    "th": "รอเช็ค",
+    "de": "FÜR SCHECK"
+  },
+  "Laptops": {
+    "tl": "Laptop",
+    "zh": "笔记本电脑",
+    "ko": "노트북",
+    "th": "แล็ปท็อป",
+    "de": "Laptops"
+  },
+  "Online / Active": {
+    "tl": "Online / Aktibo",
+    "zh": "在线 / 活跃",
+    "ko": "온라인 / 활성",
+    "th": "ออนไลน์ / ใช้งาน",
+    "de": "Online / Aktiv"
+  },
+  "Printers": {
+    "tl": "Printer",
+    "zh": "打印机",
+    "ko": "프린터",
+    "th": "เครื่องพิมพ์",
+    "de": "Drucker"
+  },
+  "Queue monitoring": {
+    "tl": "Pagmomonitor ng queue",
+    "zh": "队列监控",
+    "ko": "대기열 모니터링",
+    "th": "ตรวจสอบคิว",
+    "de": "Warteschlangenüberwachung"
+  },
+  "Servers": {
+    "tl": "Server",
+    "zh": "服务器",
+    "ko": "서버",
+    "th": "เซิร์ฟเวอร์",
+    "de": "Server"
+  },
+  "Performance metrics": {
+    "tl": "Performance metrics",
+    "zh": "性能指标",
+    "ko": "성능 지표",
+    "th": "ตัวชี้วัดประสิทธิภาพ",
+    "de": "Leistungskennzahlen"
+  },
+  "Network": {
+    "tl": "Network",
+    "zh": "网络",
+    "ko": "네트워크",
+    "th": "เครือข่าย",
+    "de": "Netzwerk"
+  },
+  "Connectivity status": {
+    "tl": "Status ng connectivity",
+    "zh": "连接状态",
+    "ko": "연결 상태",
+    "th": "สถานะการเชื่อมต่อ",
+    "de": "Verbindungsstatus"
+  },
+  "Active assets": {
+    "tl": "Aktibong asset",
+    "zh": "活跃资产",
+    "ko": "활성 자산",
+    "th": "ทรัพย์สินที่ใช้งาน",
+    "de": "Aktive Assets"
+  },
+  "Damaged assets": {
+    "tl": "Nasirang asset",
+    "zh": "损坏资产",
+    "ko": "손상된 자산",
+    "th": "ทรัพย์สินที่ชำรุด",
+    "de": "Beschädigte Assets"
+  },
+  "Accountability forms": {
+    "tl": "Accountability forms",
+    "zh": "责任表单",
+    "ko": "책임 양식",
+    "th": "แบบฟอร์มความรับผิดชอบ",
+    "de": "Verantwortungsformulare"
+  },
+  "Streamline Your Asset Request Workflow": {
+    "tl": "I-streamline ang Asset Request Workflow mo",
+    "zh": "简化您的资产申请流程",
+    "ko": "자산 요청 워크플로를 간소화하세요",
+    "th": "ทำให้ขั้นตอนการขอทรัพย์สินของคุณคล่องตัว",
+    "de": "Optimieren Sie Ihren Asset-Anfrage-Workflow"
+  },
+  "Manage IT hardware requests, track approvals, and optimize your procurement process with an intuitive, enterprise-grade portal.": {
+    "tl": "Pamahalaan ang IT hardware request, subaybayan ang approval, at i-optimize ang procurement process gamit ang madaling gamitin na enterprise-grade na portal.",
+    "zh": "通过直观的企业级门户管理 IT 硬件申请、跟踪审批并优化采购流程。",
+    "ko": "직관적인 엔터프라이즈급 포털에서 IT 하드웨어 요청을 관리하고, 승인을 추적하며, 구매 프로세스를 최적화하세요.",
+    "th": "จัดการคำขอฮาร์ดแวร์ IT ติดตามการอนุมัติ และปรับปรุงกระบวนการจัดซื้อด้วยพอร์ทัลระดับองค์กรที่ใช้งานง่าย",
+    "de": "IT-Hardwareanfragen verwalten, Genehmigungen verfolgen und Ihren Beschaffungsprozess mit einem intuitiven Portal auf Unternehmensniveau optimieren."
+  },
+  "Smart Request Tracking": {
+    "tl": "Smart Request Tracking",
+    "zh": "智能申请跟踪",
+    "ko": "스마트 요청 추적",
+    "th": "การติดตามคำขออัจฉริยะ",
+    "de": "Intelligente Anfrageverfolgung"
+  },
+  "Monitor asset requests through every approval stage": {
+    "tl": "Subaybayan ang asset request sa bawat yugto ng approval",
+    "zh": "在每个审批阶段监控资产申请",
+    "ko": "모든 승인 단계에서 자산 요청을 모니터링",
+    "th": "ติดตามคำขอทรัพย์สินในทุกขั้นตอนการอนุมัติ",
+    "de": "Asset-Anfragen in jeder Genehmigungsphase überwachen"
+  },
+  "Real-time Analytics": {
+    "tl": "Real-time Analytics",
+    "zh": "实时分析",
+    "ko": "실시간 분석",
+    "th": "การวิเคราะห์แบบเรียลไทม์",
+    "de": "Echtzeit-Analysen"
+  },
+  "Dashboard metrics on daily, weekly, monthly, and yearly trends": {
+    "tl": "Dashboard metrics sa araw-araw, lingguhan, buwanan, at taunang trend",
+    "zh": "按日、周、月、年趋势显示仪表板指标",
+    "ko": "일간, 주간, 월간, 연간 추세의 대시보드 지표",
+    "th": "ตัวชี้วัดแดชบอร์ดตามแนวโน้มรายวัน รายสัปดาห์ รายเดือน และรายปี",
+    "de": "Dashboard-Kennzahlen zu Tages-, Wochen-, Monats- und Jahrestrends"
+  },
+  "File Management": {
+    "tl": "File Management",
+    "zh": "文件管理",
+    "ko": "파일 관리",
+    "th": "การจัดการไฟล์",
+    "de": "Dateiverwaltung"
+  },
+  "Attach photos and approval documents": {
+    "tl": "Mag-attach ng photos at approval documents",
+    "zh": "附加照片和审批文件",
+    "ko": "사진 및 승인 문서 첨부",
+    "th": "แนบรูปภาพและเอกสารการอนุมัติ",
+    "de": "Fotos und Genehmigungsdokumente anhängen"
+  },
+  "Asset Handling": {
+    "tl": "Asset Handling",
+    "zh": "资产处理",
+    "ko": "자산 처리",
+    "th": "การจัดการทรัพย์สิน",
+    "de": "Asset-Handhabung"
+  },
+  "Accountability is easy to track and make": {
+    "tl": "Madaling subaybayan at gawin ang accountability",
+    "zh": "责任记录易于跟踪和创建",
+    "ko": "책임 기록은 추적하고 작성하기 쉽습니다",
+    "th": "การบันทึกความรับผิดชอบติดตามและจัดทำได้ง่าย",
+    "de": "Verantwortung lässt sich einfach nachverfolgen und erstellen"
+  },
+  "Update your profile and change your password.": {
+    "tl": "I-update ang profile mo at palitan ang password.",
+    "zh": "更新您的资料并更改密码。",
+    "ko": "프로필을 업데이트하고 비밀번호를 변경하세요.",
+    "th": "อัปเดตโปรไฟล์และเปลี่ยนรหัสผ่านของคุณ",
+    "de": "Profil aktualisieren und Passwort ändern."
+  },
+  "Log complaints, assign IT staff, and track repairs until resolved.": {
+    "tl": "Mag-log ng complaints, mag-assign ng IT staff, at subaybayan ang repairs hanggang ma-resolve.",
+    "zh": "登记投诉、指派 IT 人员，并跟踪维修直至解决。",
+    "ko": "불만을 등록하고, IT 직원을 지정하고, 해결될 때까지 수리를 추적하세요.",
+    "th": "บันทึกข้อร้องเรียน มอบหมายเจ้าหน้าที่ IT และติดตามการซ่อมจนกว่าจะแก้ไขแล้ว",
+    "de": "Reklamationen erfassen, IT-Personal zuweisen und Reparaturen bis zur Lösung verfolgen."
+  },
+  "IT Accounts": {
+    "tl": "Mga IT Account",
+    "zh": "IT 账户",
+    "ko": "IT 계정",
+    "th": "บัญชี IT",
+    "de": "IT-Konten"
+  },
+  "Create and manage accounts for IT staff (Super IT only).": {
+    "tl": "Gumawa at mag-manage ng account para sa IT staff (Super IT lang).",
+    "zh": "为 IT 人员创建和管理账户（仅限超级 IT）。",
+    "ko": "IT 직원 계정을 만들고 관리하세요 (슈퍼 IT만 가능).",
+    "th": "สร้างและจัดการบัญชีสำหรับเจ้าหน้าที่ IT (เฉพาะ Super IT)",
+    "de": "Konten für IT-Personal erstellen und verwalten (nur Super IT)."
+  },
+  "End your session on this computer.": {
+    "tl": "Tapusin ang session mo sa computer na ito.",
+    "zh": "结束您在此计算机上的会话。",
+    "ko": "이 컴퓨터에서 세션을 종료합니다.",
+    "th": "สิ้นสุดเซสชันของคุณบนคอมพิวเตอร์เครื่องนี้",
+    "de": "Ihre Sitzung auf diesem Computer beenden."
+  },
+  "Unified IT Access": {
+    "tl": "Pinag-isang IT Access",
+    "zh": "统一 IT 访问",
+    "ko": "통합 IT 접근",
+    "th": "การเข้าถึง IT แบบรวม",
+    "de": "Einheitlicher IT-Zugang"
+  },
+  "Welcome back,": {
+    "tl": "Maligayang pagbabalik,",
+    "zh": "欢迎回来，",
+    "ko": "다시 오신 것을 환영합니다,",
+    "th": "ยินดีต้อนรับกลับมา,",
+    "de": "Willkommen zurück,"
+  },
+  "Select the workspace you want to open. The IT request portal handles incoming requests, while the monitoring workspace keeps the asset inventory and accountability records synchronized.": {
+    "tl": "Piliin ang workspace na nais mong buksan. Hinaharap ng IT request portal ang mga papasok na request, habang pinananatiling naka-sync ng monitoring workspace ang asset inventory at mga accountability record.",
+    "zh": "请选择要打开的工作区。IT 请求门户处理收到的请求，监控工作区则保持资产清单和责任记录同步。",
+    "ko": "열고 싶은 워크스페이스를 선택하세요. IT 요청 포털은 접수된 요청을 처리하고, 모니터링 워크스페이스는 자산 목록과 책임 기록을 동기화합니다.",
+    "th": "เลือกพื้นที่ทำงานที่ต้องการเปิด พอร์ทัลคำขอ IT จัดการคำขอที่เข้ามา ส่วนพื้นที่ติดตามจะซิงค์รายการทรัพย์สินและบันทึกความรับผิดชอบ",
+    "de": "Wählen Sie den Arbeitsbereich, den Sie öffnen möchten. Das IT-Anfrageportal verarbeitet eingehende Anfragen, während der Überwachungsbereich Asset-Bestand und Verantwortungsnachweise synchron hält."
+  },
+  "Manage request workflow, approvals, processed requests, and accountability entries for the IT team.": {
+    "tl": "I-manage ang request workflow, approval, processed request, at accountability entry para sa IT team.",
+    "zh": "为 IT 团队管理申请流程、审批、已处理申请和责任记录。",
+    "ko": "IT 팀을 위해 요청 워크플로, 승인, 처리된 요청, 책임 기록을 관리합니다.",
+    "th": "จัดการขั้นตอนคำขอ การอนุมัติ คำขอที่ดำเนินการแล้ว และรายการความรับผิดชอบสำหรับทีม IT",
+    "de": "Anfrage-Workflow, Genehmigungen, bearbeitete Anfragen und Verantwortungseinträge für das IT-Team verwalten."
+  },
+  "IT Requests": {
+    "tl": "IT Requests",
+    "zh": "IT 请求",
+    "ko": "IT 요청",
+    "th": "คำขอ IT",
+    "de": "IT-Anfragen"
+  },
+  "View and manage the shared asset inventory, accountability records, and monitoring dashboard.": {
+    "tl": "Tingnan at i-manage ang shared asset inventory, accountability records, at monitoring dashboard.",
+    "zh": "查看和管理共享的资产清单、责任记录和监控仪表板。",
+    "ko": "공유 자산 목록, 책임 기록, 모니터링 대시보드를 보고 관리합니다.",
+    "th": "ดูและจัดการรายการทรัพย์สินที่ใช้ร่วมกัน บันทึกความรับผิดชอบ และแดชบอร์ดการตรวจสอบ",
+    "de": "Gemeinsamen Asset-Bestand, Verantwortungsnachweise und Überwachungs-Dashboard anzeigen und verwalten."
+  },
+  "Asset Monitoring": {
+    "tl": "Asset Monitoring",
+    "zh": "资产监控",
+    "ko": "자산 모니터링",
+    "th": "การตรวจสอบทรัพย์สิน",
+    "de": "Asset-Überwachung"
+  },
+  "Create IT staff account": {
+    "tl": "Gumawa ng IT staff account",
+    "zh": "创建 IT 人员账户",
+    "ko": "IT 직원 계정 만들기",
+    "th": "สร้างบัญชีเจ้าหน้าที่ IT",
+    "de": "IT-Personal-Konto erstellen"
+  },
+  "Create account": {
+    "tl": "Gumawa ng account",
+    "zh": "创建账户",
+    "ko": "계정 만들기",
+    "th": "สร้างบัญชี",
+    "de": "Konto erstellen"
+  },
+  "Accounts": {
+    "tl": "Mga account",
+    "zh": "账户",
+    "ko": "계정",
+    "th": "บัญชี",
+    "de": "Konten"
+  },
+  "Name / Position": {
+    "tl": "Pangalan / Posisyon",
+    "zh": "姓名 / 职位",
+    "ko": "이름 / 직책",
+    "th": "ชื่อ / ตำแหน่ง",
+    "de": "Name / Position"
+  },
+  "Role": {
+    "tl": "Role",
+    "zh": "角色",
+    "ko": "역할",
+    "th": "บทบาท",
+    "de": "Rolle"
+  },
+  "Save": {
+    "tl": "I-save",
+    "zh": "保存",
+    "ko": "저장",
+    "th": "บันทึก",
+    "de": "Speichern"
+  },
+  "Reset password": {
+    "tl": "I-reset ang password",
+    "zh": "重置密码",
+    "ko": "비밀번호 재설정",
+    "th": "รีเซ็ตรหัสผ่าน",
+    "de": "Passwort zurücksetzen"
+  },
+  "Temporary password": {
+    "tl": "Pansamantalang password",
+    "zh": "临时密码",
+    "ko": "임시 비밀번호",
+    "th": "รหัสผ่านชั่วคราว",
+    "de": "Temporäres Passwort"
+  },
+  "Not stored. Reset to make it viewable.": {
+    "tl": "Hindi naka-store. I-reset para makita.",
+    "zh": "未存储。请重置以便查看。",
+    "ko": "저장되지 않음. 확인하려면 재설정하세요.",
+    "th": "ไม่ได้เก็บไว้ รีเซ็ตเพื่อให้ดูได้",
+    "de": "Nicht gespeichert. Zum Anzeigen zurücksetzen."
+  },
+  "Changed:": {
+    "tl": "Binago:",
+    "zh": "更改时间：",
+    "ko": "변경일:",
+    "th": "เปลี่ยนเมื่อ:",
+    "de": "Geändert:"
+  },
+  "(you)": {
+    "tl": "(ikaw)",
+    "zh": "（您）",
+    "ko": "(나)",
+    "th": "(คุณ)",
+    "de": "(Sie)"
+  },
+  "The username cannot be changed.": {
+    "tl": "Hindi mababago ang username.",
+    "zh": "用户名无法更改。",
+    "ko": "사용자 이름은 변경할 수 없습니다.",
+    "th": "ไม่สามารถเปลี่ยนชื่อผู้ใช้ได้",
+    "de": "Der Benutzername kann nicht geändert werden."
+  },
+  "Super IT creates, edits, and deletes IT staff accounts here. New and reset passwords are temporary and must be changed on first login.": {
+    "tl": "Dito gumagawa, nag-e-edit, at nagbubura ng IT staff account ang Super IT. Pansamantala ang mga bagong at na-reset na password, at dapat itong palitan sa unang login.",
+    "zh": "超级 IT 可在此创建、编辑和删除 IT 人员账户。新建和重置的密码均为临时密码，首次登录时必须更改。",
+    "ko": "Super IT는 여기에서 IT 직원 계정을 만들고, 수정하고, 삭제합니다. 새 비밀번호와 재설정된 비밀번호는 임시 비밀번호이며 첫 로그인 시 변경해야 합니다.",
+    "th": "Super IT สร้าง แก้ไข และลบบัญชีเจ้าหน้าที่ IT ได้ที่นี่ รหัสผ่านใหม่และรหัสที่รีเซ็ตเป็นรหัสชั่วคราว ต้องเปลี่ยนเมื่อเข้าสู่ระบบครั้งแรก",
+    "de": "Super IT erstellt, bearbeitet und löscht hier IT-Personal-Konten. Neue und zurückgesetzte Passwörter sind temporär und müssen beim ersten Login geändert werden."
+  },
+  "Temporary password (give it to the person privately):": {
+    "tl": "Pansamantalang password (ibigay sa tao nang pribado):",
+    "zh": "临时密码（请私下交给本人）：",
+    "ko": "임시 비밀번호 (본인에게 개별적으로 전달하세요):",
+    "th": "รหัสผ่านชั่วคราว (ส่งให้ผู้นั้นเป็นการส่วนตัว):",
+    "de": "Temporäres Passwort (vertraulich an die Person übergeben):"
+  },
+  "They will be asked to change the password on first login.": {
+    "tl": "Hihilingin sa kanila na palitan ang password sa unang login.",
+    "zh": "首次登录时将要求其更改密码。",
+    "ko": "첫 로그인 시 비밀번호 변경을 요청받게 됩니다.",
+    "th": "ระบบจะขอให้เปลี่ยนรหัสผ่านเมื่อเข้าสู่ระบบครั้งแรก",
+    "de": "Die Person wird beim ersten Login aufgefordert, das Passwort zu ändern."
+  },
+  "Shown because you are Super IT. Do not share it, and leave this page once you are done.": {
+    "tl": "Ipinakita dahil Super IT ka. Huwag itong ibahagi, at umalis sa pahinang ito kapag tapos ka na.",
+    "zh": "因您是超级 IT 而显示。请勿分享，完成后请离开此页面。",
+    "ko": "슈퍼 IT이므로 표시됩니다. 공유하지 말고 작업이 끝나면 이 페이지를 떠나세요.",
+    "th": "แสดงเพราะคุณเป็น Super IT ห้ามเผยแพร่ และออกจากหน้านี้เมื่อเสร็จแล้ว",
+    "de": "Wird angezeigt, weil Sie Super IT sind. Nicht weitergeben und diese Seite nach Abschluss verlassen."
+  },
+  "New account": {
+    "tl": "Bagong account",
+    "zh": "新账户",
+    "ko": "새 계정",
+    "th": "บัญชีใหม่",
+    "de": "Neues Konto"
+  },
+  "Password reset": {
+    "tl": "Na-reset ang password",
+    "zh": "密码已重置",
+    "ko": "비밀번호 재설정",
+    "th": "รีเซ็ตรหัสผ่านแล้ว",
+    "de": "Passwort-Zurücksetzung"
+  },
+  "IT staff account": {
+    "tl": "Account ng IT staff",
+    "zh": "IT 人员账户",
+    "ko": "IT 직원 계정",
+    "th": "บัญชีเจ้าหน้าที่ IT",
+    "de": "IT-Personal-Konto"
+  },
+  "created.": {
+    "tl": "nagawa na.",
+    "zh": "已创建。",
+    "ko": "생성되었습니다.",
+    "th": "สร้างแล้ว",
+    "de": "erstellt."
+  },
+  "Details of": {
+    "tl": "Mga detalye ng",
+    "zh": "的详细信息",
+    "ko": "의 세부 정보",
+    "th": "รายละเอียดของ",
+    "de": "Details von"
+  },
+  "updated.": {
+    "tl": "na-update.",
+    "zh": "已更新。",
+    "ko": "업데이트되었습니다.",
+    "th": "อัปเดตแล้ว",
+    "de": "aktualisiert."
+  },
+  "has been activated.": {
+    "tl": "ay na-activate.",
+    "zh": "已启用。",
+    "ko": "활성화되었습니다.",
+    "th": "ถูกเปิดใช้งานแล้ว",
+    "de": "wurde aktiviert."
+  },
+  "has been deactivated.": {
+    "tl": "ay na-deactivate.",
+    "zh": "已停用。",
+    "ko": "비활성화되었습니다.",
+    "th": "ถูกปิดใช้งานแล้ว",
+    "de": "wurde deaktiviert."
+  },
+  "deleted.": {
+    "tl": "nabura.",
+    "zh": "已删除。",
+    "ko": "삭제되었습니다.",
+    "th": "ถูกลบแล้ว",
+    "de": "gelöscht."
+  },
+  "You cannot deactivate your own account.": {
+    "tl": "Hindi mo maaaring i-deactivate ang sarili mong account.",
+    "zh": "您不能停用自己的账户。",
+    "ko": "자신의 계정은 비활성화할 수 없습니다.",
+    "th": "คุณไม่สามารถปิดใช้งานบัญชีของตัวเองได้",
+    "de": "Sie können Ihr eigenes Konto nicht deaktivieren."
+  },
+  "You cannot delete your own account.": {
+    "tl": "Hindi mo maaaring burahin ang sarili mong account.",
+    "zh": "您不能删除自己的账户。",
+    "ko": "자신의 계정은 삭제할 수 없습니다.",
+    "th": "คุณไม่สามารถลบบัญชีของตัวเองได้",
+    "de": "Sie können Ihr eigenes Konto nicht löschen."
+  },
+  "There must be at least one active Super IT.": {
+    "tl": "Dapat may kahit isang aktibong Super IT.",
+    "zh": "必须至少保留一名启用的超级 IT。",
+    "ko": "활성 상태의 Super IT가 최소 한 명 있어야 합니다.",
+    "th": "ต้องมี Super IT ที่ใช้งานอยู่อย่างน้อยหนึ่งคน",
+    "de": "Es muss mindestens ein aktiver Super IT vorhanden sein."
+  },
+  "Account not found.": {
+    "tl": "Hindi nakita ang account.",
+    "zh": "未找到账户。",
+    "ko": "계정을 찾을 수 없습니다.",
+    "th": "ไม่พบบัญชี",
+    "de": "Konto nicht gefunden."
+  },
+  "No stored copy for this account. Reset the password to make it viewable.": {
+    "tl": "Walang nakaimbak na kopya para sa account na ito. I-reset ang password para makita ito.",
+    "zh": "此账户没有存储的副本。请重置密码以便查看。",
+    "ko": "이 계정에 저장된 사본이 없습니다. 확인하려면 비밀번호를 재설정하세요.",
+    "th": "ไม่มีสำเนาที่เก็บไว้สำหรับบัญชีนี้ รีเซ็ตรหัสผ่านเพื่อให้ดูได้",
+    "de": "Keine gespeicherte Kopie für dieses Konto. Passwort zurücksetzen, um es anzeigbar zu machen."
+  },
+  "The action could not be completed. Please try again.": {
+    "tl": "Hindi natapos ang aksyon. Subukan ulit.",
+    "zh": "操作无法完成，请重试。",
+    "ko": "작업을 완료할 수 없습니다. 다시 시도하세요.",
+    "th": "ไม่สามารถดำเนินการได้ โปรดลองอีกครั้ง",
+    "de": "Die Aktion konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut."
+  },
+  "Reset the password of": {
+    "tl": "I-reset ang password ng",
+    "zh": "重置以下用户的密码：",
+    "ko": "다음 계정의 비밀번호를 재설정하시겠습니까?",
+    "th": "รีเซ็ตรหัสผ่านของ",
+    "de": "Passwort zurücksetzen von"
+  },
+  "DELETE account": {
+    "tl": "BURAHIN ang account",
+    "zh": "删除账户",
+    "ko": "계정 삭제",
+    "th": "ลบบัญชี",
+    "de": "KONTO LÖSCHEN"
+  },
+  "permanently? Their login will be removed. Their tickets stay.": {
+    "tl": "permanente? Mabubura ang login nila. Mananatili ang kanilang mga ticket.",
+    "zh": "永久删除？其登录信息将被移除，其工单将保留。",
+    "ko": "영구적으로 삭제하시겠습니까? 로그인 정보는 제거되며 티켓은 유지됩니다.",
+    "th": "ถาวรใช่หรือไม่? ข้อมูลการเข้าสู่ระบบจะถูกลบ ส่วนตั๋วจะยังคงอยู่",
+    "de": "endgültig? Ihr Login wird entfernt. Ihre Tickets bleiben erhalten."
+  },
+  "Select IT employee": {
+    "tl": "Pumili ng IT employee",
+    "ceb": "Pilia ang IT employee",
+    "es": "Seleccionar empleado de TI",
+    "fr": "Sélectionner un employé IT",
+    "de": "IT-Mitarbeiter auswählen",
+    "pt": "Selecionar funcionário de TI",
+    "id": "Pilih karyawan IT",
+    "ms": "Pilih pekerja IT",
+    "vi": "Chọn nhân viên IT",
+    "ja": "IT担当者を選択",
+    "ko": "IT 직원 선택",
+    "zh-CN": "选择IT员工",
+    "zh-TW": "選擇IT員工",
+    "ar": "اختر موظف تكنولوجيا المعلومات",
+    "hi": "IT कर्मचारी चुनें"
+  }
+}
